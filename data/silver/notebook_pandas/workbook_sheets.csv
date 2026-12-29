@@ -1,0 +1,30 @@
+﻿source_file,sheet,treatment
+permits_sector_2020.xlsx,Sheet1,primary_table
+permits_sector_2021.xlsx,Sheet1,primary_table
+permits_sector_2022.xlsx,Sheet1,primary_table
+permits_sector_2023.xlsx,Sheet1,primary_table
+permits_sector_2024.xlsx,Sheet1,primary_table
+permits_sector_2025.xlsx,Sheet1,primary_table
+permits_sector_2026.xlsx,Export,primary_table
+permits_sector_2017.xlsx,Permits by Sector,primary_table
+permits_sector_2017.xlsx,Sheet2,empty_sheet_ignored
+permits_sector_2017.xlsx,Sheet3,empty_sheet_ignored
+permits_sector_2018.xlsx,Permits by Sector,primary_table
+permits_sector_2018.xlsx,Sheet1,empty_sheet_ignored
+permits_sector_2019.xlsx,Permits by Sector,primary_table
+permits_sector_2019.xlsx,Sheet1,alternate_december_view_not_appended
+permits_nationality_2017.xlsx,Nationality,primary_table
+permits_nationality_2017.xlsx,Sheet2,empty_sheet_ignored
+permits_nationality_2017.xlsx,Sheet3,empty_sheet_ignored
+permits_nationality_2018.xlsx,Nationality,primary_table
+permits_nationality_2018.xlsx,Sheet 2,empty_sheet_ignored
+permits_nationality_2019.xlsx,Permits by Nationality,primary_table
+permits_nationality_2019.xlsx,Sheet1,alternate_annual_view_not_appended
+permits_nationality_2020.xlsx,Sheet1,primary_table
+permits_nationality_2021.xlsx,Sheet1,primary_table
+permits_nationality_2022.xlsx,Sheet1,primary_table
+permits_nationality_2023.xlsx,Sheet1,primary_table
+permits_nationality_2024.xlsx,Sheet1,primary_table
+permits_nationality_2025.xlsx,Sheet1,primary_table
+permits_nationality_2026.xlsx,Export,primary_table
+permits_companies_2026.xlsx,Export,primary_table

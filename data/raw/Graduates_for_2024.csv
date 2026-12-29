@@ -1,0 +1,112 @@
+"Field of Study","Isced Discipline","(Other) EU","Great Britain","Ireland","Non-EU","Northern Ireland","Unknown","Row_Total"
+"Agriculture, forestry, fisheries and veterinary","(0811) Crop and livestock production",5,0,375,5,0,0,390
+"Agriculture, forestry, fisheries and veterinary","(0812) Horticulture",0,0,40,0,0,0,45
+"Agriculture, forestry, fisheries and veterinary","(0819) Agriculture not further defined or elsewhere classified",0,0,255,5,5,0,265
+"Agriculture, forestry, fisheries and veterinary","(0821) Forestry",0,0,25,0,0,0,25
+"Agriculture, forestry, fisheries and veterinary","(0841) Veterinary",10,5,315,40,5,0,375
+"Agriculture, forestry, fisheries and veterinary","(0888) Interdisciplinary programmes and qualifications involving agriculture, forestry, fisheries and veterinary",5,0,125,15,0,0,145
+"Agriculture, forestry, fisheries and veterinary_TOTAL",,20,5,1135,70,10,0,1240
+"Arts and humanities","(0210) Arts not further defined or elsewhere classified",65,20,2060,120,20,0,2290
+"Arts and humanities","(0211) Audio-visual techniques and media production",65,0,870,140,5,0,1085
+"Arts and humanities","(0212) Fashion, interior and industrial design",5,0,450,35,5,0,495
+"Arts and humanities","(0213) Fine arts",5,5,435,25,5,0,475
+"Arts and humanities","(0214) Handicrafts",0,0,5,0,0,0,5
+"Arts and humanities","(0215) Music and performing arts",60,10,640,75,15,0,795
+"Arts and humanities","(0220) Humanities (except languages) not further defined or elsewhere classified",30,5,570,55,5,0,665
+"Arts and humanities","(0221) Religion and theology",5,5,55,5,5,0,75
+"Arts and humanities","(0222) History and archaeology",40,20,405,115,10,0,590
+"Arts and humanities","(0223) Philosophy and ethics",10,5,45,15,0,0,75
+"Arts and humanities","(0230) Languages not further defined or elsewhere classified",15,0,160,10,0,0,195
+"Arts and humanities","(0231) Language acquisition",40,10,530,240,5,0,825
+"Arts and humanities","(0232) Literature and linguistics",70,15,410,175,10,0,680
+"Arts and humanities","(0288) Interdisciplinary programmes and qualifications involving arts and humanities",0,0,0,0,0,0,0
+"Arts and humanities_TOTAL",,415,95,6645,1010,85,0,8255
+"Business, administration and law","(0410) Business and administration not further defined or elsewhere classified",205,15,3815,855,15,0,4905
+"Business, administration and law","(0411) Accounting and taxation",10,5,915,360,0,0,1290
+"Business, administration and law","(0412) Finance, banking and insurance",45,5,680,405,5,0,1140
+"Business, administration and law","(0413) Management and administration",220,20,4235,1080,25,0,5580
+"Business, administration and law","(0414) Marketing and advertising",30,5,1225,340,5,0,1605
+"Business, administration and law","(0416) Wholesale and retail sales",0,0,145,10,0,0,155
+"Business, administration and law","(0417) Work skills",0,0,180,5,0,0,190
+"Business, administration and law","(0421) Law",190,5,1925,170,30,0,2325
+"Business, administration and law","(0488) Interdisciplinary programmes and qualifications involving business, administration and law",0,0,0,10,0,0,15
+"Business, administration and law_TOTAL",,710,50,13125,3235,80,0,17205
+"Education","(0110) Education not further defined or elsewhere classified",5,0,1615,55,0,0,1680
+"Education","(0111) Education science",10,5,1520,55,5,0,1600
+"Education","(0112) Training for pre-school teachers",10,0,285,5,0,0,300
+"Education","(0113) Teacher training without subject specialization",0,0,1400,0,0,0,1405
+"Education","(0114) Teacher training with subject specialization",10,0,1705,105,5,0,1825
+"Education_TOTAL",,35,10,6525,220,15,0,6805
+"Engineering, manufacturing and construction","(0710) Engineering and engineering trades not further defined or elsewhere classified",55,5,1050,215,15,0,1335
+"Engineering, manufacturing and construction","(0711) Chemical engineering and processes",15,5,325,85,0,0,435
+"Engineering, manufacturing and construction","(0712) Environmental protection technology",0,0,35,0,0,0,35
+"Engineering, manufacturing and construction","(0713) Electricity and energy",10,0,390,65,0,0,465
+"Engineering, manufacturing and construction","(0714) Electronics and automation",15,0,745,335,5,0,1100
+"Engineering, manufacturing and construction","(0715) Mechanics and metal trades",20,0,665,75,5,0,765
+"Engineering, manufacturing and construction","(0716) Motor vehicles, ships and aircraft",10,0,230,25,0,0,265
+"Engineering, manufacturing and construction","(0720) Manufacturing and processing not further defined or elsewhere classified",5,0,655,60,0,0,720
+"Engineering, manufacturing and construction","(0721) Food processing",5,5,205,75,0,0,290
+"Engineering, manufacturing and construction","(0722) Materials (glass, paper, plastic and wood)",0,0,65,10,0,0,80
+"Engineering, manufacturing and construction","(0730) Architecture and construction not further defined or elsewhere classified",5,0,210,10,10,0,230
+"Engineering, manufacturing and construction","(0731) Architecture and town planning",15,0,575,50,0,0,645
+"Engineering, manufacturing and construction","(0732) Building and civil engineering",10,10,1240,165,20,0,1440
+"Engineering, manufacturing and construction_TOTAL",,155,30,6395,1170,55,0,7805
+"Generic programmes and qualifications","(0011) Basic programmes and qualifications",0,0,65,0,0,0,70
+"Generic programmes and qualifications","(0021) Literacy and numeracy",0,0,10,0,0,0,10
+"Generic programmes and qualifications","(0031) Personal skills and development",5,0,190,5,0,0,205
+"Generic programmes and qualifications_TOTAL",,10,0,260,5,0,0,280
+"Health and welfare","(0910) Health not further defined or elsewhere classified",30,10,1620,190,10,0,1860
+"Health and welfare","(0911) Dental studies",0,0,160,50,0,0,215
+"Health and welfare","(0912) Medicine",75,25,1655,820,15,0,2590
+"Health and welfare","(0913) Nursing and midwifery",5,5,4170,235,25,0,4445
+"Health and welfare","(0914) Medical diagnostic and treatment technology",5,10,780,65,15,0,875
+"Health and welfare","(0915) Therapy and rehabilitation",15,5,925,130,5,0,1085
+"Health and welfare","(0916) Pharmacy",5,5,515,65,0,0,590
+"Health and welfare","(0917) Traditional and complementary medicine and therapy",0,0,25,0,0,0,30
+"Health and welfare","(0920) Welfare not further defined or elsewhere classified",0,0,45,10,0,0,60
+"Health and welfare","(0921) Care of the elderly and of disabled adults",0,0,30,10,0,0,40
+"Health and welfare","(0922) Child care and youth services",0,0,860,20,15,0,895
+"Health and welfare","(0923) Social work and counselling",10,0,1230,25,10,0,1275
+"Health and welfare","(0988) Interdisciplinary programmes and qualifications involving health and welfare",0,0,10,0,0,0,10
+"Health and welfare_TOTAL",,150,65,12025,1625,95,5,13965
+"Information and Communication Technologies (ICTs)","(0610) Information and Communication Technologies (ICTs) not further defined or elsewhere classified",60,10,1605,1710,10,0,3395
+"Information and Communication Technologies (ICTs)","(0611) Computer use",5,0,185,35,0,0,225
+"Information and Communication Technologies (ICTs)","(0612) Database and network design and administration",5,0,415,95,0,0,510
+"Information and Communication Technologies (ICTs)","(0613) Software and applications development and analysis",80,5,1815,805,5,0,2710
+"Information and Communication Technologies (ICTs)","(0688) Interdisciplinary programmes and qualifications involving Information and Communication Technologies (ICTs)",0,0,105,5,0,0,110
+"Information and Communication Technologies (ICTs)_TOTAL",,145,15,4130,2640,15,0,6950
+"Natural sciences, mathematics and statistics","(0510) Biological and related sciences not further defined or elsewhere classified",40,10,1425,200,10,0,1680
+"Natural sciences, mathematics and statistics","(0511) Biology",20,5,800,50,0,0,875
+"Natural sciences, mathematics and statistics","(0512) Biochemistry",10,5,560,155,0,0,725
+"Natural sciences, mathematics and statistics","(0520) Environment not further defined or elsewhere classified",10,0,30,15,0,0,60
+"Natural sciences, mathematics and statistics","(0521) Environmental sciences",80,5,515,125,5,0,730
+"Natural sciences, mathematics and statistics","(0522) Natural environments and wildlife",5,0,50,25,0,0,85
+"Natural sciences, mathematics and statistics","(0530) Physical sciences not further defined or elsewhere classified",10,0,110,15,0,0,135
+"Natural sciences, mathematics and statistics","(0531) Chemistry",25,5,765,75,0,0,870
+"Natural sciences, mathematics and statistics","(0532) Earth sciences",10,5,200,30,5,0,255
+"Natural sciences, mathematics and statistics","(0533) Physics",20,0,275,40,5,0,335
+"Natural sciences, mathematics and statistics","(0540) Mathematics and statistics not further defined or elsewhere classified",0,0,135,50,0,0,190
+"Natural sciences, mathematics and statistics","(0541) Mathematics",20,0,345,85,0,0,450
+"Natural sciences, mathematics and statistics","(0542) Statistics",5,0,225,45,5,0,280
+"Natural sciences, mathematics and statistics","(0588) Interdisciplinary programmes and qualifications involving natural sciences, mathematics and statistics",0,0,45,5,0,0,50
+"Natural sciences, mathematics and statistics_TOTAL",,255,40,5480,915,30,0,6720
+"Services","(1010) Personal services not further defined or elsewhere classified",0,0,0,0,0,0,0
+"Services","(1012) Hair and beauty services",0,0,20,0,0,0,20
+"Services","(1013) Hotel, restaurants and catering",10,0,290,25,0,0,325
+"Services","(1014) Sports",5,5,640,20,15,0,680
+"Services","(1015) Travel, tourism and leisure",5,0,150,15,0,0,175
+"Services","(1022) Occupational health and safety",0,0,350,25,0,0,375
+"Services","(1031) Military and defence",0,0,135,0,0,0,140
+"Services","(1032) Protection of persons and property",0,0,15,0,0,0,15
+"Services","(1041) Transport services",0,0,160,0,0,0,165
+"Services_TOTAL",,25,10,1755,90,15,0,1890
+"Social sciences, journalism and information","(0310) Social and behavioural sciences not further defined or elsewhere classified",15,5,1070,85,50,0,1225
+"Social sciences, journalism and information","(0311) Economics",15,0,340,100,5,0,460
+"Social sciences, journalism and information","(0312) Political sciences and civics",85,15,465,145,10,0,720
+"Social sciences, journalism and information","(0313) Psychology",65,10,1330,115,10,0,1530
+"Social sciences, journalism and information","(0314) Sociology and cultural studies",65,5,525,145,5,0,740
+"Social sciences, journalism and information","(0320) Journalism and information not further defined or elsewhere classified",5,0,105,15,0,0,125
+"Social sciences, journalism and information","(0321) Journalism and reporting",5,0,125,35,0,0,165
+"Social sciences, journalism and information","(0322) Library, information and archival studies",10,0,75,230,0,0,315
+"Social sciences, journalism and information_TOTAL",,265,40,4035,870,75,0,5285
+"TOTAL","TOTAL",2180,360,61515,11855,475,10,76400

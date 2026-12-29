@@ -1,0 +1,680 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Irish Job Market Prospects</title>
+<style>
+  /* Style follows the EITI data visualisation style guide (2024): Metropolis, navy text, flat white page,
+     cyan / orange for the two sides, grey bands for estimates. Fonts are local so the page works offline. */
+  @font-face { font-family: "Metropolis"; font-weight: 300; font-display: swap; src: url("fonts/metropolis-latin-300-normal.woff2") format("woff2"); }
+  @font-face { font-family: "Metropolis"; font-weight: 400; font-display: swap; src: url("fonts/metropolis-latin-400-normal.woff2") format("woff2"); }
+  @font-face { font-family: "Metropolis"; font-weight: 500; font-display: swap; src: url("fonts/metropolis-latin-500-normal.woff2") format("woff2"); }
+  @font-face { font-family: "Metropolis"; font-weight: 700; font-display: swap; src: url("fonts/metropolis-latin-700-normal.woff2") format("woff2"); }
+  :root {
+    --bg: #FFFFFF;
+    --ink: #132856;            /* EITI dark blue, 14.3:1 */
+    --muted: #5A6782;          /* 5.7:1 */
+    --faint: #6B7690;          /* 4.6:1 */
+    --hair: #E5E5E5;
+    --band: #F0F1F4;           /* receding grey for estimated years */
+    --grad: #1BC2EE;           /* EITI light blue: new graduates */
+    --permit: #F29F05;         /* EITI orange, a touch deeper: permits */
+    --card: #FFFFFF;
+    --ease: cubic-bezier(0.32, 0.72, 0, 1);
+    --sans: "Metropolis", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.45 var(--sans); }
+  main { max-width: 1160px; margin: 0 auto; padding: 28px 32px 48px; }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .fig { margin: 0; font: 400 12px/1.3 var(--sans); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+  h1 { font: 700 28px/1.2 var(--sans); margin: 0; }
+  .source { margin: 12px 0 0; font: 300 12.5px/1.5 var(--sans); color: var(--ink); max-width: 900px; }
+  :focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+
+  .controls { display: flex; align-items: center; gap: 24px; flex-wrap: wrap; padding: 14px 0; border-top: 1px solid var(--hair); border-bottom: 1px solid var(--hair); }
+  .play { width: 44px; height: 44px; border-radius: 50%; border: 0; cursor: pointer; flex: none; background: var(--ink); color: #fff;
+          display: grid; place-items: center; transition: transform 200ms var(--ease), background 200ms ease-out; }
+  .play:hover { background: #0B1A3D; }
+  .play:active { transform: scale(0.94); }
+  .play svg { width: 15px; height: 15px; fill: currentColor; }
+  .year { font: 700 38px/1 var(--sans); letter-spacing: -0.02em; font-variant-numeric: tabular-nums; min-width: 2.6em; }
+  .slider { flex: 1; min-width: 240px; }
+  .slider input { width: 100%; accent-color: var(--ink); cursor: pointer; }
+  .ticks { display: flex; justify-content: space-between; font: 500 12px/1.4 var(--sans); color: var(--muted); padding: 0 2px; }
+  .ticks span { padding: 1px 5px; border-radius: 2px; }
+  .ticks .est { background: var(--band); }
+  .totals { font-size: 14px; color: var(--ink); min-width: 300px; min-height: 61px; }
+  .totals b { font-variant-numeric: tabular-nums; font-weight: 700; }
+  .totals .g::before, .totals .p::before { content: ""; display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 5px; }
+  .totals .g::before { background: var(--grad); }
+  .totals .p::before { background: var(--permit); }
+  .totals .flag { display: block; font-weight: 700; min-height: 1.4em; }
+
+  .chart { position: relative; margin-top: 20px; }
+  @media (max-width: 760px) {
+    .chart { overflow-x: auto; margin: 20px -16px 0; padding: 0 16px; }
+    .chart svg { min-width: 760px; }
+    main { padding: 32px 16px 48px; }
+  }
+  svg { width: 100%; height: auto; display: block; overflow: visible; }
+  .head { font-size: 13px; font-weight: 500; fill: var(--ink); }
+  .row { transition: transform 750ms var(--ease), opacity 250ms ease-out; }
+  .row .bar { transform-box: fill-box; transition: transform 750ms var(--ease), fill-opacity 400ms ease-out; }
+  .row .bar.g { transform-origin: right center; fill: var(--grad); }
+  .row .bar.p { transform-origin: left center; fill: var(--permit); }
+  .row.est .bar.g { fill-opacity: 0.35; }
+  .row .val { font-size: 13px; font-weight: 500; fill: var(--ink); font-variant-numeric: tabular-nums; transition: transform 750ms var(--ease); }
+  .row .name { font-size: 14px; font-weight: 500; fill: var(--ink); }
+  .row .ratio { font-size: 12px; fill: var(--muted); font-variant-numeric: tabular-nums; }
+  .row .hit { fill: transparent; cursor: default; }
+  .row:focus { outline: none; }
+  .row:focus-visible .hit { stroke: var(--ink); stroke-width: 2; }
+  .row:focus .hit, .row.on .hit { fill: rgba(19, 40, 86, 0.04); }
+  .chart.hovering .row:not(.on) { opacity: 0.3; }
+  .rule { stroke: var(--hair); }
+  .axis { stroke: var(--ink); stroke-opacity: 0.35; }
+  .split { transition: transform 750ms var(--ease); pointer-events: none; }
+  .split line { stroke: var(--ink); stroke-opacity: 0.6; stroke-dasharray: 4 4; }
+  .split text { font-size: 12px; font-weight: 500; fill: var(--muted); }
+
+  /* legend under the chart, centred (EITI chart elements) */
+  .legend { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 22px; margin-top: 14px; font: 500 13px/1.4 var(--sans); color: var(--ink); }
+  .legend span { display: inline-flex; align-items: center; gap: 7px; }
+  .legend i { width: 11px; height: 11px; border-radius: 50%; display: inline-block; }
+  .legend i.dash { width: 18px; height: 0; border-radius: 0; border-top: 2px dashed var(--ink); opacity: 0.6; }
+
+  /* hover card: flat panel */
+  .tip { position: fixed; left: 0; top: 0; z-index: 10; pointer-events: none; width: 330px; background: var(--card);
+         border: 1px solid var(--hair); border-radius: 6px; box-shadow: 0 8px 24px rgba(19, 40, 86, 0.12);
+         opacity: 0; transform: translateY(6px); transition: opacity 180ms ease-out, transform 220ms var(--ease); }
+  .tip.show { opacity: 1; transform: none; }
+  .tip .in { padding: 14px 16px 12px; }
+  .tip .top { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+  .tip .t { font: 700 14px/1.3 var(--sans); }
+  .tip .yr { font: 500 12px/1 var(--sans); letter-spacing: 0.06em; color: var(--muted); white-space: nowrap; }
+  .tip .big { font: 700 26px/1.1 var(--sans); letter-spacing: -0.01em; margin: 10px 0 0; font-variant-numeric: tabular-nums; }
+  .tip .big div { font: 400 13px/1.4 var(--sans); letter-spacing: 0; color: var(--muted); margin-top: 2px; }
+  .tip .bars { display: grid; grid-template-columns: 74px 1fr auto; gap: 5px 8px; align-items: center; margin-top: 12px; font-size: 12.5px; font-variant-numeric: tabular-nums; }
+  .tip .bars .lab { color: var(--muted); }
+  .tip .bars .track { height: 8px; border-radius: 1px; background: var(--band); overflow: hidden; }
+  .tip .bars .fill { display: block; height: 100%; border-radius: 1px; }
+  .tip .bars .v { text-align: right; white-space: nowrap; font-weight: 500; }
+  .tip .bars .v i { font-style: normal; font-weight: 400; font-size: 11.5px; color: var(--muted); margin-left: 4px; }
+  .tip .spark { margin-top: 12px; }
+  .tip .spark svg { overflow: visible; }
+  .tip .spark text { font-size: 11px; fill: var(--muted); }
+  .tip ul { margin: 10px 0 0; padding: 0; list-style: none; font-size: 12.5px; }
+  .tip li { padding-left: 14px; position: relative; margin: 3px 0; }
+  .tip li::before { content: ""; position: absolute; left: 2px; top: 7px; width: 5px; height: 5px; border-radius: 50%; background: var(--ink); opacity: 0.5; }
+  .tip .note { margin-top: 8px; font-size: 12px; color: var(--muted); border-top: 1px solid var(--hair); padding-top: 7px; }
+  .zone { display: inline-flex; align-items: center; padding: 2px 8px; border-radius: 2px; font-size: 11.5px; font-weight: 700; margin-top: 6px; }
+
+
+  /* data table behind Figure 1: plain numbers, collapsed by default */
+  #numbers summary { font: 500 15px/1.4 var(--sans); color: var(--ink); cursor: pointer; padding: 12px 0; }
+  #numbers .seg { margin: 4px 0 12px; }
+  .seg { display: inline-flex; border: 1px solid var(--ink); border-radius: 3px; overflow: hidden; }
+  .seg button { border: 0; background: transparent; padding: 7px 14px; font: 500 12.5px/1 var(--sans); color: var(--ink); cursor: pointer;
+                transition: background 200ms ease-out, color 200ms ease-out; }
+  .seg button + button { border-left: 1px solid var(--ink); }
+  .seg button[aria-pressed="true"] { background: var(--ink); color: #fff; }
+  .seg button:focus-visible { outline-offset: -4px; outline-color: #fff; }
+  .wrap { overflow-x: auto; position: relative; }   /* keeps the hidden screen-reader text inside the scroll box */
+  table.dt { border-collapse: separate; border-spacing: 2px; width: 100%; font-variant-numeric: tabular-nums; font-size: 13px; }
+  .dt th { font-size: 12px; font-weight: 500; text-align: center; padding: 6px 4px; color: var(--ink); }
+  .dt thead th small { display: block; font-weight: 400; color: var(--muted); }
+  .dt thead th.estcol { background: var(--band); }
+  .dt thead .grp th { padding: 3px 4px; font-size: 11.5px; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; }
+  .dt thead .grp th.estband { background: var(--band); }
+  .dt thead th.cur { font-weight: 700; box-shadow: inset 0 -2px 0 var(--ink); }
+  .dt .sec { text-align: left; position: sticky; left: 0; z-index: 1; background: var(--card); min-width: 150px; padding-right: 10px; font-weight: 500; }
+  .dt td { height: 34px; width: 11%; min-width: 62px; padding: 0 6px; text-align: center; border-radius: 1px; font-weight: 500; transition: background-color 300ms ease-out; }
+  /* a white gutter before the first estimated year groups measured and estimated columns */
+  .dt .e1 { border-left: 12px solid var(--card); background-clip: padding-box; }
+  .dt td.cur { box-shadow: inset 0 0 0 2px var(--ink); font-weight: 700; }
+  .dt td.na { color: var(--faint); font-weight: 400; font-style: italic; background: var(--band); }
+  .dt tbody tr:hover th { text-decoration: underline; text-underline-offset: 3px; }
+
+
+  /* one-pager structure */
+  .mast { display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 14px 32px; padding-bottom: 14px; border-bottom: 3px solid var(--ink); }
+  .mast p { margin: 0; }
+  .project { font: 700 22px/1.15 var(--sans); letter-spacing: -0.01em; }
+  .tagline { font: 400 15px/1.4 var(--sans); color: var(--muted); margin-top: 3px !important; }
+  .who { text-align: right; font: 400 13.5px/1.55 var(--sans); }
+  .who .course { font: 500 11.5px/1.4 var(--sans); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin-bottom: 4px !important; }
+  .who b { font-weight: 700; }
+  .who a { color: var(--ink); text-decoration-color: var(--hair); text-underline-offset: 3px; }
+  .who a:hover { text-decoration-color: var(--permit); }
+  .questions { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin-top: 28px; }
+  .questions > div { border-left: 3px solid var(--grad); padding-left: 16px; }
+  .questions > div + div { border-left-color: var(--permit); }
+  .questions p { margin: 0; font-size: 15.5px; line-height: 1.55; }
+  .questions .q { font-weight: 700; font-size: 16px; margin-bottom: 6px; }
+  .lead { padding: 40px 0 8px; max-width: 980px; }
+  .lead h1 { font-size: clamp(30px, 3.6vw, 44px); line-height: 1.12; letter-spacing: -0.015em; margin: 12px 0 16px; }
+  .stand { font: 400 20px/1.5 var(--sans); max-width: 62ch; margin: 0; }
+  .block { padding-top: 48px; margin-top: 40px; border-top: 1px solid var(--hair); }
+  .block-head { display: grid; grid-template-columns: 64px 1fr; gap: 0 16px; margin-bottom: 22px; }
+  .num { font: 700 15px/1 var(--sans); color: var(--ink); padding-top: 3px; border-top: 3px solid var(--permit); width: 40px; height: fit-content; padding-top: 8px; }
+  h2 { font: 700 26px/1.2 var(--sans); letter-spacing: -0.01em; margin: 6px 0 8px; }
+  h3 { font: 700 16px/1.3 var(--sans); margin: 0 0 8px; }
+  .block-head .sub { font-size: 16px; margin: 0; max-width: 72ch; color: var(--muted); }
+  .story { margin-bottom: 16px; }
+  .steps { display: flex; flex-wrap: wrap; gap: 8px; }
+  .steps button { display: grid; gap: 2px; text-align: left; min-height: 44px; padding: 9px 14px; border: 1px solid var(--hair); border-left: 3px solid var(--hair);
+                  background: var(--card); color: var(--ink); font: 500 13px/1.3 var(--sans); cursor: pointer; transition: border-color 200ms ease-out, background 200ms ease-out; }
+  .steps button b { font-weight: 700; font-size: 14px; }
+  .steps button:hover { border-left-color: var(--permit); }
+  .steps button[aria-pressed="true"] { border-color: var(--ink); border-left-color: var(--permit); background: var(--band); }
+  .caption { min-height: 3em; margin: 12px 0 0; font-size: 16px; line-height: 1.5; max-width: 80ch; }
+  .story:not(:has([aria-pressed="true"])) .caption { color: var(--muted); }
+  .chart.pinned:not(.hovering) .row:not(.pin) { opacity: 0.3; }
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-left: 80px; }
+  .cols p, .cols li { font-size: 15px; line-height: 1.55; color: var(--ink); margin: 0 0 10px; }
+  .cols ul { margin: 0; padding-left: 18px; }
+  footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 6px 24px; margin-top: 48px; padding-top: 12px; border-top: 3px solid var(--ink);
+           font: 300 12.5px/1.5 var(--sans); color: var(--ink); max-width: none; }
+  @media (max-width: 860px) {
+    .questions { grid-template-columns: 1fr; gap: 20px; }
+    .who { text-align: left; }
+    .cols { grid-template-columns: 1fr; margin-left: 0; }
+    .block-head { grid-template-columns: 1fr; }
+    .num { margin-bottom: 10px; }
+  }
+  @media (max-width: 520px) {
+    .stand { font-size: 18px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .row, .row .bar, .row .val, .tip, .split { transition: none; }
+  }
+  @media (forced-colors: active) {
+    .zone, .dt td, .legend i { border: 1px solid CanvasText; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header class="mast">
+    <div class="brand">
+      <p class="project">Irish Job Market Prospects</p>
+      <p class="tagline">New Graduates vs Overseas Hiring</p>
+    </div>
+    <div class="who">
+      <p class="course">DCU · CSC1143 Data Visualisation · November 2026</p>
+      <p><b>Sami Haroon</b> · <a href="mailto:samiharoon.khan2@mail.dcu.ie">samiharoon.khan2@mail.dcu.ie</a></p>
+      <p><b>Zhou Hao</b> · <a href="mailto:zhou.hao@mail.dcu.ie">zhou.hao@mail.dcu.ie</a></p>
+    </div>
+  </header>
+
+  <section class="lead">
+    <p class="fig">Employment permits and new graduates · Ireland · 2020 to 2026</p>
+    <h1>Permit workers outnumber new graduates in 9 of 14 sectors, up from 4 in 2020</h1>
+    <p class="stand">In 2022 Ireland issued 39,955 employment permits, more than the 34,400 new graduates who went to work
+      that year. Sector by sector, the jobs that lean on permit workers are no longer the exception.</p>
+    <div class="questions">
+      <div>
+        <p class="q">What is the market like for new graduates compared with overseas hires?</p>
+        <p>Employers now take on more workers through employment permits than new graduates in 9 of 14 sectors (2023),
+          up from 4 in 2020. Figure 1 shows which sectors, year by year.</p>
+      </div>
+      <div>
+        <p class="q">How long do graduates take to find work?</p>
+        <p>Most are working within a year: 81% of 2019 graduates from Ireland were employed one year after graduating,
+          and 83% after two (CSO HEO18). The data does not say whether the job suited their degree.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="figure">
+    <div class="block-head">
+      <span class="num">01</span>
+      <div>
+        <p class="fig">Figure 1 · Permits issued and new graduates, by sector</p>
+        <h2>Which sectors lean on permit workers?</h2>
+        <p class="sub">Graduates on the left, permits on the right, one row per sector, sorted by permits per graduate.
+          Above the dashed line, permits outnumber new graduates. Pick a moment below, or press play.</p>
+      </div>
+    </div>
+
+    <div class="story" role="group" aria-label="Story">
+      <div class="steps" id="steps"></div>
+      <p class="caption" id="caption" aria-live="polite"></p>
+    </div>
+
+    <div class="controls">
+      <button class="play" id="play" type="button" aria-label="Play 2020 to 2026"><svg viewBox="0 0 16 16" aria-hidden="true"><path id="playIcon" d="M4.5 2.8v10.4L13 8z"/></svg></button>
+      <div class="year" id="year" aria-hidden="true">2023</div>
+      <div class="slider">
+        <input type="range" id="slider" min="2020" max="2026" step="1" value="2023" aria-label="Year">
+        <div class="ticks" id="ticks" aria-hidden="true"></div>
+      </div>
+      <div class="totals" id="totals" aria-live="polite"></div>
+    </div>
+
+    <div class="chart" id="chart">
+      <svg id="svg" role="list" aria-label="Permits issued and new graduates by sector. Use up and down arrows to move between sectors, left and right to change the year."></svg>
+    </div>
+    <div class="legend" aria-hidden="true">
+      <span><i style="background:var(--grad)"></i>New graduates (one year after graduating)</span>
+      <span><i style="background:var(--permit)"></i>Employment permits issued</span>
+      <span><i class="dash"></i>Permits equal graduates</span>
+      <span><i style="background:var(--grad);opacity:.35"></i>2024 to 2026: 2023 graduates (estimate)</span>
+    </div>
+    <p class="source">Source: DETE, employment permits issued by sector, 2020 to 2026 (2026 is January to September).
+      CSO, HEO08 graduate outcomes, NFQ level 7 to 10, published up to 2023.</p>
+  </section>
+
+  <section class="block" id="numbers">
+    <details>
+      <summary>Show the numbers behind Figure 1</summary>
+      <p class="sub">Permits issued, new graduates and permits per graduate for every sector and year.
+        From 2024 the graduate figures repeat 2023 and are marked as estimates.</p>
+      <div class="seg" role="group" aria-label="What the table shows">
+        <button type="button" data-v="ratio" aria-pressed="true">Permits per graduate</button>
+        <button type="button" data-v="permits" aria-pressed="false">Permits</button>
+        <button type="button" data-v="graduates" aria-pressed="false">Graduates</button>
+      </div>
+      <div class="wrap" id="table"></div>
+    </details>
+  </section>
+
+  <section class="block" id="notes">
+    <div class="block-head">
+      <span class="num">02</span>
+      <div>
+        <p class="fig">Method and limits</p>
+        <h2>How to read it fairly</h2>
+      </div>
+    </div>
+    <div class="cols">
+      <div>
+        <h3>How we built it</h3>
+        <p>Permits come from the Department of Enterprise (DETE), new and renewals, by sector. Graduates come from the CSO
+          (HEO08): NFQ level 7 to 10 graduates of all nationalities, counted in the sector where they work one year after
+          graduating. We matched the two on NACE sector letters, grouped to the 14 CSO sectors.</p>
+        <p>Time to find work uses CSO HEO18: graduates of 2019 domiciled in Ireland, counted as employed if they were working,
+          with or without further study, one, two and three years after graduating.</p>
+        <p>Twenty-nine raw files were cleaned in pandas into 1.32 million rows; 62 assert checks re-add every published total.</p>
+      </div>
+      <div>
+        <h3>What it does not show</h3>
+        <ul>
+          <li>The two counts are not the same people. An international graduate can also hold a permit.</li>
+          <li>Permits include renewals, so they are not all new hires.</li>
+          <li>Neither source records work experience, so overseas hires cannot be split by seniority, and HEO18 counts any job,
+            not only one that suits the degree.</li>
+          <li>CSO graduate data stops at 2023. From 2024 the chart uses 2023 graduates and marks the result as an estimate.</li>
+          <li>2026 permits cover January to September. 186 permits in 2025 and 6 in 2026 have no sector and are left out.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span>Data: DETE employment permit statistics; CSO Higher Education Outcomes (HEO08, HEO18).</span>
+    <span>Style: EITI data visualisation style guide (2024). Font: Metropolis.</span>
+  </footer>
+</main>
+<div class="tip" id="tip" aria-hidden="true"><div class="in"></div></div>
+
+<script>
+// DATA START (written by viz/build_data.py, do not edit by hand)
+// from permits_vs_graduates_by_sector_2020_2026.csv
+const SECTORS = [{"code":"A","name":"Agriculture & fishing","full":"Agriculture, Forestry and Fishing","years":{"2020":{"permits":1786,"graduates":300},"2021":{"permits":888,"graduates":310},"2022":{"permits":4311,"graduates":320},"2023":{"permits":1385,"graduates":250},"2024":{"permits":3625,"graduates":null},"2025":{"permits":1915,"graduates":null},"2026":{"permits":1959,"graduates":null}}},{"code":"B to E","name":"Industry","full":"Industry","years":{"2020":{"permits":883,"graduates":2280},"2021":{"permits":898,"graduates":2720},"2022":{"permits":2911,"graduates":2930},"2023":{"permits":3525,"graduates":2840},"2024":{"permits":3608,"graduates":null},"2025":{"permits":3631,"graduates":null},"2026":{"permits":3722,"graduates":null}}},{"code":"F","name":"Construction","full":"Construction","years":{"2020":{"permits":616,"graduates":660},"2021":{"permits":607,"graduates":810},"2022":{"permits":1474,"graduates":870},"2023":{"permits":1349,"graduates":780},"2024":{"permits":1523,"graduates":null},"2025":{"permits":2031,"graduates":null},"2026":{"permits":2014,"graduates":null}}},{"code":"G","name":"Wholesale & retail","full":"Wholesale and Retail Trade","years":{"2020":{"permits":135,"graduates":3900},"2021":{"permits":120,"graduates":4470},"2022":{"permits":324,"graduates":4230},"2023":{"permits":294,"graduates":4080},"2024":{"permits":441,"graduates":null},"2025":{"permits":622,"graduates":null},"2026":{"permits":656,"graduates":null}}},{"code":"H","name":"Transport & storage","full":"Transportation and Storage","years":{"2020":{"permits":143,"graduates":320},"2021":{"permits":265,"graduates":320},"2022":{"permits":512,"graduates":390},"2023":{"permits":907,"graduates":420},"2024":{"permits":1282,"graduates":null},"2025":{"permits":1363,"graduates":null},"2026":{"permits":1480,"graduates":null}}},{"code":"I","name":"Hospitality","full":"Accommodation & Food Service Activities","years":{"2020":{"permits":814,"graduates":1710},"2021":{"permits":786,"graduates":1710},"2022":{"permits":2720,"graduates":2200},"2023":{"permits":2606,"graduates":1890},"2024":{"permits":3358,"graduates":null},"2025":{"permits":3499,"graduates":null},"2026":{"permits":3091,"graduates":null}}},{"code":"J","name":"ICT","full":"Information and communication","years":{"2020":{"permits":4725,"graduates":1780},"2021":{"permits":4615,"graduates":2100},"2022":{"permits":10832,"graduates":2350},"2023":{"permits":5009,"graduates":1970},"2024":{"permits":6788,"graduates":null},"2025":{"permits":3630,"graduates":null},"2026":{"permits":2963,"graduates":null}}},{"code":"K,L","name":"Finance & real estate","full":"Financial & Real Estate","years":{"2020":{"permits":984,"graduates":1980},"2021":{"permits":1101,"graduates":1640},"2022":{"permits":3372,"graduates":2100},"2023":{"permits":2387,"graduates":2030},"2024":{"permits":2342,"graduates":null},"2025":{"permits":1464,"graduates":null},"2026":{"permits":1221,"graduates":null}}},{"code":"M","name":"Professional & scientific","full":"Professional, Scientific and Technical Activities","years":{"2020":{"permits":153,"graduates":4160},"2021":{"permits":236,"graduates":4950},"2022":{"permits":1460,"graduates":5920},"2023":{"permits":1293,"graduates":5360},"2024":{"permits":1092,"graduates":null},"2025":{"permits":1455,"graduates":null},"2026":{"permits":1635,"graduates":null}}},{"code":"N","name":"Admin & support","full":"Administrative and Support Service Activities","years":{"2020":{"permits":29,"graduates":2030},"2021":{"permits":21,"graduates":2190},"2022":{"permits":86,"graduates":2430},"2023":{"permits":80,"graduates":2040},"2024":{"permits":89,"graduates":null},"2025":{"permits":94,"graduates":null},"2026":{"permits":161,"graduates":null}}},{"code":"O","name":"Public administration","full":"Public Administration and Defence","years":{"2020":{"permits":1,"graduates":770},"2021":{"permits":4,"graduates":930},"2022":{"permits":41,"graduates":930},"2023":{"permits":15,"graduates":1020},"2024":{"permits":23,"graduates":null},"2025":{"permits":54,"graduates":null},"2026":{"permits":24,"graduates":null}}},{"code":"P","name":"Education","full":"Education","years":{"2020":{"permits":104,"graduates":3490},"2021":{"permits":91,"graduates":3990},"2022":{"permits":207,"graduates":4600},"2023":{"permits":246,"graduates":4520},"2024":{"permits":357,"graduates":null},"2025":{"permits":464,"graduates":null},"2026":{"permits":388,"graduates":null}}},{"code":"Q","name":"Health & social care","full":"Human Health and Social Work Activities","years":{"2020":{"permits":5197,"graduates":3360},"2021":{"permits":5793,"graduates":4060},"2022":{"permits":9791,"graduates":4170},"2023":{"permits":10037,"graduates":4210},"2024":{"permits":12501,"graduates":null},"2025":{"permits":7948,"graduates":null},"2026":{"permits":8037,"graduates":null}}},{"code":"R-U","name":"Other services","full":"Other NACE Activities","years":{"2020":{"permits":849,"graduates":730},"2021":{"permits":850,"graduates":750},"2022":{"permits":1914,"graduates":960},"2023":{"permits":1848,"graduates":970},"2024":{"permits":2361,"graduates":null},"2025":{"permits":2688,"graduates":null},"2026":{"permits":2632,"graduates":null}}}];
+// DATA END
+</script>
+<script>
+const YEARS = Object.keys(SECTORS[0].years).sort();
+const LAST = [...YEARS].reverse().find(y => SECTORS[0].years[y].graduates !== null);   // last year CSO published
+const PARTIAL = { "2026": "Jan–Sep" };
+const est = y => y > LAST;                         // graduates not published: use the last published year
+const ROW_H = 40, TOP = 44;
+const W = 1100;
+const LABEL_X = 330, LABEL_W = 230;               // centre column for sector names
+const GAP = 8;
+const G_END = LABEL_X - GAP, P_START = LABEL_X + LABEL_W + GAP;
+
+const grads = (s, y) => s.years[y].graduates ?? s.years[LAST].graduates;
+const ratioOf = (s, y) => s.years[y].permits / grads(s, y);
+const MAX = Math.max(...SECTORS.flatMap(s => YEARS.flatMap(y => [s.years[y].permits, grads(s, y)])));
+const PX = 430 / MAX;                              // same scale on both sides, fixed across years
+const fmt = n => Math.round(n).toLocaleString("en-IE");
+const fmtRatio = r => r < 0.1 ? "under 0.1" : r.toFixed(Math.abs(r - 1) < 0.05 ? 2 : 1);   // 0.99 must not read as 1.0
+const chipRatio = r => r < 0.01 ? "<0.01" : r < 0.1 ? r.toFixed(2) : r.toFixed(Math.abs(r - 1) < 0.05 ? 2 : 1);
+const nice = v => v < 10 ? v.toFixed(Math.abs(v - 1) < 0.05 ? 2 : 1) : fmt(v);   // 1.01 must not read as 1.0
+// which side of even, in the same doubling steps as the table colours
+const ZONE_LABEL = ["8× or more graduates", "4–8× more graduates", "2–4× more graduates", "Up to 2× more graduates", "About even",
+  "Up to 2× more permits", "2–4× more permits", "4–8× more permits", "8× or more permits"];
+const zone = r => { const i = bin(r); return [i, ZONE_LABEL[i]]; };
+const pct = (a, b) => (a - b) / b;
+const pctText = p => `${p >= 0 ? "+" : "−"}${Math.abs(Math.round(p * 100))}%`;
+const arrow = p => p === null ? ["flat", "·", "no comparison"] : p >= 0.1 ? ["up", "▲", "up"] : p <= -0.1 ? ["down", "▼", "down"] : ["flat", "–", "about the same"];
+const prevYear = y => YEARS[YEARS.indexOf(y) - 1];
+const comparable = y => prevYear(y) && !PARTIAL[y];          // a part year is not compared with a full one
+const yearLabel = y => PARTIAL[y] ? `${y} (${PARTIAL[y]})` : y;
+const NS = "http://www.w3.org/2000/svg";
+
+const svg = document.getElementById("svg");
+const chart = document.getElementById("chart");
+const tip = document.getElementById("tip");
+const slider = document.getElementById("slider");
+slider.min = YEARS[0]; slider.max = YEARS[YEARS.length - 1];
+document.getElementById("ticks").innerHTML = YEARS.map(y => `<span class="${est(y) ? "est" : ""}">${y}</span>`).join("");
+svg.setAttribute("viewBox", `0 0 ${W} ${TOP + SECTORS.length * ROW_H + 10}`);
+
+function el(name, attrs, parent) {
+  const e = document.createElementNS(NS, name);
+  for (const k in attrs) e.setAttribute(k, attrs[k]);
+  if (parent) parent.appendChild(e);
+  return e;
+}
+
+// column headers instead of a legend
+el("text", { x: G_END, y: 18, "text-anchor": "end", class: "head" }, svg).textContent = "← New graduates working in the sector";
+el("text", { x: P_START, y: 18, class: "head" }, svg).textContent = "Employment permits issued →";
+el("line", { x1: LABEL_X, x2: LABEL_X + LABEL_W, y1: TOP - 6, y2: TOP - 6, class: "axis" }, svg);
+
+const rows = SECTORS.map(s => {
+  const g = el("g", { class: "row", tabindex: -1, role: "listitem" }, svg);
+  el("rect", { class: "hit", x: 0, y: 0, width: W, height: ROW_H, rx: 8 }, g);
+  el("line", { x1: LABEL_X, x2: LABEL_X + LABEL_W, y1: ROW_H, y2: ROW_H, class: "rule" }, g);
+  const gb = el("rect", { class: "bar g", x: G_END - MAX * PX, y: 10, width: MAX * PX, height: ROW_H - 20, rx: 4 }, g);
+  const pb = el("rect", { class: "bar p", x: P_START, y: 10, width: MAX * PX, height: ROW_H - 20, rx: 4 }, g);
+  const gv = el("text", { class: "val", x: G_END - 6, y: ROW_H / 2 + 4, "text-anchor": "end" }, g);
+  const pv = el("text", { class: "val", x: P_START + 6, y: ROW_H / 2 + 4 }, g);
+  el("text", { class: "name", x: LABEL_X + LABEL_W / 2, y: ROW_H / 2 - 1, "text-anchor": "middle" }, g).textContent = s.name;
+  const rt = el("text", { class: "ratio", x: LABEL_X + LABEL_W / 2, y: ROW_H / 2 + 14, "text-anchor": "middle" }, g);
+  const r = { s, g, gb, pb, gv, pv, rt, shown: { permits: 0, graduates: 0 } };
+  g.addEventListener("mouseenter", () => focusRow(r));
+  g.addEventListener("mousemove", e => placeTip(e.clientX, e.clientY));
+  g.addEventListener("mouseleave", blurRows);
+  g.addEventListener("focus", () => { focusRow(r); tipUnderRow(r); });
+  g.addEventListener("blur", blurRows);
+  g.addEventListener("keydown", e => rowKey(e, r));
+  return r;
+});
+let order = rows;   // rows in the order shown, top to bottom
+
+// keyboard: Tab enters the chart once, up/down move through rows as shown, left/right change the year
+function rowKey(e, r) {
+  const i = order.indexOf(r);
+  if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+    const n = order[i + (e.key === "ArrowDown" ? 1 : -1)];
+    if (n) n.g.focus();
+  } else if (e.key === "ArrowLeft" || e.key === "ArrowRight") {
+    const y = YEARS[YEARS.indexOf(year) + (e.key === "ArrowRight" ? 1 : -1)];
+    if (y) { stop(); setYear(y); tipUnderRow(r); }
+  } else if (e.key === "Escape") { blurRows(); r.g.blur(); }
+  else return;
+  e.preventDefault();
+}
+
+// tooltip under a row's final position (not where it is mid-animation)
+function tipUnderRow(r) {
+  const b = svg.getBoundingClientRect(), k = b.width / W;
+  placeTip(b.left + b.width * 0.62, b.top + (TOP + (order.indexOf(r) + 1) * ROW_H) * k);
+}
+
+// dashed line between sectors with more permits than graduates and the rest
+const split = el("g", { class: "split" }, svg);
+el("line", { x1: 0, x2: W, y1: 0, y2: 0 }, split);
+el("text", { x: W, y: -5, "text-anchor": "end" }, split).textContent = "↑ more permits than new graduates";
+el("text", { x: W, y: 14, "text-anchor": "end" }, split).textContent = "↓ more new graduates than permits";
+
+let year = LAST, active = null;
+slider.value = year;
+
+// count numbers up/down to the new value
+function tween(r, d, tag) {
+  const from = { ...r.shown }, t0 = performance.now(), dur = 750;
+  const step = now => {
+    const t = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - t, 3);
+    r.gv.textContent = tag + fmt(from.graduates + (d.graduates - from.graduates) * e);
+    r.pv.textContent = fmt(from.permits + (d.permits - from.permits) * e);
+    if (t < 1) requestAnimationFrame(step);
+  };
+  r.shown = { permits: d.permits, graduates: d.graduates };
+  requestAnimationFrame(step);
+}
+
+function render() {
+  document.getElementById("year").textContent = year;
+  slider.setAttribute("aria-valuetext", yearLabel(year) + (est(year) ? ", graduates not published" : ""));
+  const e = est(year);
+  order = [...rows].sort((a, b) => ratioOf(b.s, year) - ratioOf(a.s, year));
+  order.forEach((r, i) => {
+    const d = { permits: r.s.years[year].permits, graduates: grads(r.s, year) };
+    r.g.classList.toggle("est", e);
+    r.g.setAttribute("tabindex", r === (active || order[0]) ? 0 : -1);
+    r.g.setAttribute("aria-label", `${r.s.full}, ${yearLabel(year)}: ${fmt(d.permits)} permits, ` +
+      (e ? `graduates not published (${LAST}: ${fmt(d.graduates)})` : `${fmt(d.graduates)} new graduates`) +
+      `, ${e ? "about " : ""}${fmtRatio(ratioOf(r.s, year))} permits per graduate`);
+    r.g.style.transform = `translateY(${TOP + i * ROW_H}px)`;
+    r.gb.style.transform = `scaleX(${d.graduates / MAX})`;
+    r.pb.style.transform = `scaleX(${d.permits / MAX})`;
+    r.gv.style.transform = `translateX(${-d.graduates * PX}px)`;
+    r.pv.style.transform = `translateX(${d.permits * PX}px)`;
+    r.rt.textContent = `${e ? "≈ " : ""}${fmtRatio(ratioOf(r.s, year))} permits per graduate`;
+    tween(r, d, e ? `${LAST}: ` : "");
+  });
+  const over = SECTORS.filter(s => ratioOf(s, year) > 1).length;
+  split.style.transform = `translateY(${TOP + over * ROW_H}px)`;
+  const tp = SECTORS.reduce((a, s) => a + s.years[year].permits, 0);
+  const tg = SECTORS.reduce((a, s) => a + grads(s, year), 0);
+  document.getElementById("totals").innerHTML = e
+    ? `<span class="flag">More permits than ${LAST}'s graduates in ${over} of ${SECTORS.length} sectors</span>` +
+      `All sectors: <b class="p">${fmt(tp)}</b> permits${PARTIAL[year] ? ` (${PARTIAL[year]} only)` : ""}` +
+      `<br>New graduates for ${year} not published yet by the CSO`
+    : `<span class="flag">More permits than new graduates in ${over} of ${SECTORS.length} sectors</span>` +
+      `All sectors: <b class="p">${fmt(tp)}</b> permits vs <b class="g">${fmt(tg)}</b> new graduates` +
+      (tp > tg ? `<br>Permits outnumbered new graduates overall` : "");
+  if (active) fillTip(active.s, year);
+  drawTable();
+}
+
+const ordinal = n => n + (["th", "st", "nd", "rd"][n % 10 > 3 || [11, 12, 13].includes(n % 100) ? 0 : n % 10]);
+
+// plain-language reading of one sector in one year, plus rule-based cues
+function fillTip(s, y) {
+  const d = s.years[y], g = grads(s, y), r = ratioOf(s, y), e = est(y);
+  const [zi, zl] = zone(r);
+  const rank = [...SECTORS].sort((a, b) => ratioOf(b, y) - ratioOf(a, y)).indexOf(s) + 1;
+  const share = d.permits / SECTORS.reduce((a, x) => a + x.years[y].permits, 0);
+  const vs = e ? ` (vs ${LAST} graduates)` : "";
+  const big = r >= 1
+    ? `${e ? "≈ " : ""}${nice(r)} permits<div>for every new graduate${vs}</div>`
+    : `1 permit<div>for every ${nice(1 / r)} new graduates${vs}</div>`;
+
+  const py = prevYear(y), cmp = comparable(y);
+  const pp = cmp ? pct(d.permits, s.years[py].permits) : null;
+  const gp = cmp && !e ? pct(d.graduates, s.years[py].graduates) : null;
+  const m = Math.max(d.permits, g);
+  const bar = (cls, label, v, p, faded) =>
+    `<span class="lab">${label}</span><span class="track"><span class="fill" style="width:${(v / m) * 100}%;background:var(--${cls});opacity:${faded ? 0.3 : 1}"></span></span>` +
+    `<span class="v">${fmt(v)}${p === null ? "" : `<i>${arrow(p)[1]} ${pctText(p)}</i>`}</span>`;
+
+  const cues = [];
+  if (py) {
+    const pr = ratioOf(s, py);
+    if (pr <= 1 && r > 1) cues.push(`Crossed the break-even line: permits now outnumber ${e ? `${LAST}'s ` : ""}new graduates.`);
+    else if (pr > 1 && r <= 1) cues.push(`Fell back below the break-even line.`);
+  }
+  if (pp !== null && gp !== null) {
+    if (pp >= 1) cues.push(`Permits ${pp >= 2 ? "more than tripled" : "more than doubled"} on ${py}; graduates ${gp >= 0 ? "rose" : "fell"} ${Math.abs(Math.round(gp * 100))}%.`);
+    else if (Math.abs(pp - gp) >= 0.2) cues.push(`Permits ${pctText(pp)} against graduates ${pctText(gp)} on ${py}.`);
+    else cues.push(`Permits and graduates moved together on ${py}.`);
+  } else if (pp !== null && Math.abs(pp) >= 0.1) cues.push(`Permits ${pp > 0 ? "up" : "down"} ${Math.abs(Math.round(pp * 100))}% on ${py}.`);
+  const full = YEARS.filter(z => !PARTIAL[z]).map(z => ratioOf(s, z));
+  if (!PARTIAL[y] && r === Math.max(...full)) cues.push(`Highest ratio for this sector in any full year since ${YEARS[0]}.`);
+  else if (!PARTIAL[y] && r === Math.min(...full)) cues.push(`Lowest ratio for this sector since ${YEARS[0]}.`);
+  const pos = rank === 1 ? "Most reliant on permits" : rank === SECTORS.length ? "Least reliant on permits" : `${ordinal(rank)} most reliant on permits`;
+  cues.push(`${pos} of ${SECTORS.length} sectors; ${share < 0.01 ? "under 1%" : Math.round(share * 100) + "%"} of all permits.`);
+
+  const notes = [];
+  if (e) notes.push(`The CSO has not published ${y} graduates yet, so the ratio uses ${LAST}.`);
+  if (PARTIAL[y]) notes.push(`Permits cover ${PARTIAL[y]} only, so ${y} is not compared with ${py}.`);
+
+  tip.querySelector(".in").innerHTML =
+    `<div class="top"><span class="t">${s.full}</span><span class="yr">${yearLabel(y)}</span></div>` +
+    `<span class="zone" style="background:${RAMP[zi]};color:${DARK.includes(zi) ? "#fff" : "var(--ink)"}">${zl}</span>` +
+    `<div class="big">${big}</div>` +
+    `<div class="bars">${bar("permit", "Permits", d.permits, pp, false)}${bar("grad", e ? `Grads ${LAST}` : "Graduates", g, gp, e)}</div>` +
+    `<div class="spark">${spark(s, y)}</div>` +
+    `<ul>${cues.slice(0, 3).map(c => `<li>${c}</li>`).join("")}</ul>` +
+    (notes.length ? `<div class="note">${notes.join(" ")}</div>` : "");
+}
+
+// permits per graduate across all years; dashed once graduates are carried over
+function spark(s, y) {
+  const w = 298, h = 46, pad = 5, vals = YEARS.map(z => ratioOf(s, z));
+  const top = Math.max(1.2, ...vals);
+  const X = i => pad + i * (w - 2 * pad) / (YEARS.length - 1), Y = v => h - 12 - (v / top) * (h - 20);
+  const pts = vals.map((v, i) => `${X(i).toFixed(1)},${Y(v).toFixed(1)}`);
+  const li = YEARS.indexOf(LAST), ci = YEARS.indexOf(y);
+  const bx = (X(li) + X(li + 1)) / 2;
+  return `<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" aria-hidden="true">` +
+    `<rect x="${bx}" y="0" width="${w - bx}" height="${h - 13}" rx="3" fill="#EBEDF1"/>` +
+    `<text x="${w - pad}" y="10" text-anchor="end" stroke="#EBEDF1" stroke-width="3" paint-order="stroke">estimate</text>` +
+    `<line x1="${pad}" x2="${w - pad}" y1="${Y(1)}" y2="${Y(1)}" stroke="var(--ink)" stroke-opacity=".35" stroke-dasharray="3 3"/>` +
+        `<polyline points="${pts.slice(0, li + 1).join(" ")}" fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linejoin="round"/>` +
+    `<polyline points="${pts.slice(li).join(" ")}" fill="none" stroke="var(--ink)" stroke-opacity=".5" stroke-width="1.6" stroke-dasharray="3 3"/>` +
+    vals.map((v, i) => i === ci
+      ? `<circle cx="${X(i)}" cy="${Y(v)}" r="5" fill="${RAMP[bin(v)]}" stroke="var(--ink)" stroke-width="1.5"/>`
+      : `<circle cx="${X(i)}" cy="${Y(v)}" r="2" fill="var(--faint)"/>`).join("") +
+    `<text x="${X(0)}" y="${h}">${YEARS[0]}</text><text x="${w / 2}" y="${h}" text-anchor="middle">dashed line: 1 permit per graduate</text>` +
+    `<text x="${X(YEARS.length - 1)}" y="${h}" text-anchor="end">${YEARS[YEARS.length - 1]}</text>` +
+    `</svg>`;
+}
+
+function focusRow(r) {
+  active = r;
+  rows.forEach(x => x.g.classList.toggle("on", x === r));
+  chart.classList.add("hovering");
+  showTip(r.s, year);
+}
+
+function blurRows() {
+  active = null;
+  rows.forEach(x => x.g.classList.remove("on"));
+  chart.classList.remove("hovering");
+  tip.classList.remove("show");
+}
+
+function showTip(s, y) { fillTip(s, y); tip.classList.add("show"); }
+
+function placeTip(cx, cy) {
+  const w = tip.offsetWidth, h = tip.offsetHeight;
+  let x = cx + 18, y = cy + 18;
+  if (x + w > innerWidth - 8) x = cx - w - 18;
+  if (y + h > innerHeight - 8) y = Math.max(8, cy - h - 18);
+  tip.style.left = x + "px";
+  tip.style.top = y + "px";
+}
+
+slider.addEventListener("input", () => { stop(); year = slider.value; render(); });
+document.addEventListener("keydown", e => { if (e.key === "Escape") tip.classList.remove("show"); });
+
+// play: step through the years once, starting from the first year if we are already at the end
+const play = document.getElementById("play"), playIcon = document.getElementById("playIcon");
+const PLAY = "M4.5 2.8v10.4L13 8z", PAUSE = "M4 3h3v10H4zM9 3h3v10H9z";
+let timer = null;
+function setYear(y) { year = y; slider.value = y; render(); }
+function stop() {
+  clearInterval(timer); timer = null;
+  playIcon.setAttribute("d", PLAY);
+  play.setAttribute("aria-label", `Play ${YEARS[0]} to ${YEARS[YEARS.length - 1]}`);
+}
+play.addEventListener("click", () => {
+  if (timer) return stop();
+  if (year === YEARS[YEARS.length - 1]) setYear(YEARS[0]);
+  playIcon.setAttribute("d", PAUSE);
+  play.setAttribute("aria-label", "Pause");
+  timer = setInterval(() => {
+    const i = YEARS.indexOf(year) + 1;
+    setYear(YEARS[i]);
+    if (i === YEARS.length - 1) stop();
+  }, 1600);
+});
+
+// zone colours for the hover card: a diverging scale around 1, each step doubles
+const RAMP = ["#132856", "#165B89", "#4FB3DD", "#87E3FA", "#E5E5E5", "#FBD27A", "#EE8A12", "#D24228", "#8A2318"];   // EITI blues, grey, orange to red
+const EDGES = [1 / 8, 1 / 4, 1 / 2, 0.9, 1.1, 2, 4, 8];
+const DARK = [0, 1, 7, 8];                               // steps that take white text
+const bin = r => EDGES.filter(e => r >= e).length;
+let view = "ratio";
+const table = document.getElementById("table");
+
+
+
+
+function drawTable() {
+  const shade = view !== "permits";                           // grey band = years without published graduates
+  const e1 = y => y === YEARS.find(est) ? "e1" : "";            // first estimated year starts a new group
+  const head = YEARS.map(y => `<th scope="col" class="${y === year ? "cur" : ""} ${shade && est(y) ? "estcol" : ""} ${e1(y)}">${y}` +
+    `<small>${PARTIAL[y] || "&nbsp;"}</small></th>`).join("");
+  const nEst = YEARS.filter(est).length;
+  const band = `<tr class="grp" aria-hidden="true"><th class="sec"></th><th colspan="${YEARS.length - nEst}"></th>` +
+    `<th colspan="${nEst}" class="e1 ${shade ? "estband" : ""}">${shade ? (view === "ratio" ? `Estimate · ${LAST} graduates` : `Not published · ${LAST} shown`) : ""}</th></tr>`;
+  const body = order.map(({ s }) => `<tr><th class="sec" scope="row">${s.name}</th>` + YEARS.map(y => {
+    const cls = `${y === year ? "cur" : ""} ${e1(y)}`, attrs = `data-s="${s.code}" data-y="${y}"`;
+    if (view === "ratio") {
+      const r = ratioOf(s, y), e = est(y);
+      return `<td class="${cls} ${e ? "est" : ""}" ${attrs}>${e ? "≈" : ""}${chipRatio(r)}` +
+        `<span class="sr"> permits per graduate, ${zone(r)[1].toLowerCase()}${e ? `, estimated with ${LAST} graduates` : ""}</span></td>`;
+    }
+    const v = s.years[y][view];
+    // not published yet: show the last published figure, faded, like the chart's faded bars
+    return v === null ? `<td class="${cls} na" ${attrs}>${fmt(s.years[LAST].graduates)}<span class="sr">, not published; ${LAST} figure shown</span></td>`
+      : `<td class="${cls}" ${attrs}>${fmt(v)}</td>`;
+  }).join("") + `</tr>`).join("");
+  table.innerHTML = `<table class="dt"><caption class="sr">${view === "ratio" ? "Permits per new graduate" : view === "permits" ? "Permits issued" : "New graduates"} by sector and year</caption>` +
+    `<thead>${band}<tr><th scope="col" class="sec">Sector</th>${head}</tr></thead><tbody>${body}</tbody></table>`;
+}
+document.querySelector(".seg").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  view = b.dataset.v;
+  document.querySelectorAll(".seg button").forEach(x => x.setAttribute("aria-pressed", x === b));
+  drawTable();
+});
+
+// story: four moments that set the year and pick out the sectors that matter
+const STORY = [
+  { y: "2020", label: "Four sectors", pick: ["A", "J", "Q", "R-U"],
+    text: "In 2020 only four sectors had more permit workers than new graduates: agriculture, ICT, health and other services." },
+  { y: "2022", label: "The peak", pick: ["J", "F", "I", "K,L", "H"],
+    text: "Permits more than doubled to 39,955 in 2022 and eight sectors were now above the line. ICT alone took 10,832, or 4.6 for every new graduate." },
+  { y: "2023", label: "Nine sectors", pick: ["Q", "B to E"],
+    text: "By 2023 nine sectors were above the line, with industry crossing for the first time. Health took 10,037 permits against 4,210 new graduates." },
+  { y: "2025", label: "Still rising", pick: ["H", "F"],
+    text: "Against 2023 graduates, eight sectors still lean on permits in 2025. Transport (3.2 per graduate) and construction (2.6) keep climbing. These are estimates." },
+];
+const steps = document.getElementById("steps"), caption = document.getElementById("caption");
+const HINT = "Pick a moment above to see what changed, or press play to run 2020 to 2026.";
+caption.textContent = HINT;
+steps.innerHTML = STORY.map((st, i) => `<button type="button" data-i="${i}" aria-pressed="false"><b>${st.y}</b>${st.label}</button>`).join("");
+function showStory(i) {
+  const st = STORY[i];
+  stop(); setYear(st.y);
+  rows.forEach(r => r.g.classList.toggle("pin", st.pick.includes(r.s.code)));
+  chart.classList.add("pinned");
+  caption.textContent = st.text;
+  steps.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.i == i));
+}
+function clearStory() {
+  chart.classList.remove("pinned");
+  rows.forEach(r => r.g.classList.remove("pin"));
+  steps.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", "false"));
+  caption.textContent = HINT;
+}
+steps.addEventListener("click", e => { const b = e.target.closest("button"); if (b) showStory(+b.dataset.i); });
+slider.addEventListener("input", clearStory);
+play.addEventListener("click", clearStory);
+
+render();
+</script>
+</body>
+</html>

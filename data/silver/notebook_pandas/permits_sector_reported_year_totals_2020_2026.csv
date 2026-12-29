@@ -1,0 +1,8 @@
+﻿year,source_file,source_row,reported_total,coverage_end_month,is_partial_year
+2020,permits_sector_2020.xlsx,28,16419,12,False
+2021,permits_sector_2021.xlsx,28,16275,12,False
+2022,permits_sector_2022.xlsx,4,39955,12,False
+2023,permits_sector_2023.xlsx,4,30981,12,False
+2024,permits_sector_2024.xlsx,3,39390,12,False
+2025,permits_sector_2025.xlsx,28,31044,12,False
+2026,permits_sector_2026.xlsx,28,29989,9,True

@@ -1,0 +1,99 @@
+year,sector_group,permits,graduates,permits_per_graduate,is_partial_year
+2020,Accommodation & Food Service Activities (I),814,1710,0.48,False
+2020,Administrative and Support Service Activities (N),29,2030,0.01,False
+2020,"Agriculture, Forestry and Fishing (A)",1786,300,5.95,False
+2020,Construction (F),616,660,0.93,False
+2020,Education (P),104,3490,0.03,False
+2020,"Financial & Real Estate (K,L)",984,1980,0.5,False
+2020,Human Health and Social Work Activities (Q),5197,3360,1.55,False
+2020,Industry (B to E),883,2280,0.39,False
+2020,Information and communication (J),4725,1780,2.65,False
+2020,Other NACE Activities (R-U),849,730,1.16,False
+2020,"Professional, Scientific and Technical Activities (M)",153,4160,0.04,False
+2020,Public Administration and Defence (O),1,770,0.0,False
+2020,Transportation and Storage (H),143,320,0.45,False
+2020,Wholesale and Retail Trade (G),135,3900,0.03,False
+2021,Accommodation & Food Service Activities (I),786,1710,0.46,False
+2021,Administrative and Support Service Activities (N),21,2190,0.01,False
+2021,"Agriculture, Forestry and Fishing (A)",888,310,2.86,False
+2021,Construction (F),607,810,0.75,False
+2021,Education (P),91,3990,0.02,False
+2021,"Financial & Real Estate (K,L)",1101,1640,0.67,False
+2021,Human Health and Social Work Activities (Q),5793,4060,1.43,False
+2021,Industry (B to E),898,2720,0.33,False
+2021,Information and communication (J),4615,2100,2.2,False
+2021,Other NACE Activities (R-U),850,750,1.13,False
+2021,"Professional, Scientific and Technical Activities (M)",236,4950,0.05,False
+2021,Public Administration and Defence (O),4,930,0.0,False
+2021,Transportation and Storage (H),265,320,0.83,False
+2021,Wholesale and Retail Trade (G),120,4470,0.03,False
+2022,Accommodation & Food Service Activities (I),2720,2200,1.24,False
+2022,Administrative and Support Service Activities (N),86,2430,0.04,False
+2022,"Agriculture, Forestry and Fishing (A)",4311,320,13.47,False
+2022,Construction (F),1474,870,1.69,False
+2022,Education (P),207,4600,0.04,False
+2022,"Financial & Real Estate (K,L)",3372,2100,1.61,False
+2022,Human Health and Social Work Activities (Q),9791,4170,2.35,False
+2022,Industry (B to E),2911,2930,0.99,False
+2022,Information and communication (J),10832,2350,4.61,False
+2022,Other NACE Activities (R-U),1914,960,1.99,False
+2022,"Professional, Scientific and Technical Activities (M)",1460,5920,0.25,False
+2022,Public Administration and Defence (O),41,930,0.04,False
+2022,Transportation and Storage (H),512,390,1.31,False
+2022,Wholesale and Retail Trade (G),324,4230,0.08,False
+2023,Accommodation & Food Service Activities (I),2606,1890,1.38,False
+2023,Administrative and Support Service Activities (N),80,2040,0.04,False
+2023,"Agriculture, Forestry and Fishing (A)",1385,250,5.54,False
+2023,Construction (F),1349,780,1.73,False
+2023,Education (P),246,4520,0.05,False
+2023,"Financial & Real Estate (K,L)",2387,2030,1.18,False
+2023,Human Health and Social Work Activities (Q),10037,4210,2.38,False
+2023,Industry (B to E),3525,2840,1.24,False
+2023,Information and communication (J),5009,1970,2.54,False
+2023,Other NACE Activities (R-U),1848,970,1.91,False
+2023,"Professional, Scientific and Technical Activities (M)",1293,5360,0.24,False
+2023,Public Administration and Defence (O),15,1020,0.01,False
+2023,Transportation and Storage (H),907,420,2.16,False
+2023,Wholesale and Retail Trade (G),294,4080,0.07,False
+2024,Accommodation & Food Service Activities (I),3358,,,False
+2024,Administrative and Support Service Activities (N),89,,,False
+2024,"Agriculture, Forestry and Fishing (A)",3625,,,False
+2024,Construction (F),1523,,,False
+2024,Education (P),357,,,False
+2024,"Financial & Real Estate (K,L)",2342,,,False
+2024,Human Health and Social Work Activities (Q),12501,,,False
+2024,Industry (B to E),3608,,,False
+2024,Information and communication (J),6788,,,False
+2024,Other NACE Activities (R-U),2361,,,False
+2024,"Professional, Scientific and Technical Activities (M)",1092,,,False
+2024,Public Administration and Defence (O),23,,,False
+2024,Transportation and Storage (H),1282,,,False
+2024,Wholesale and Retail Trade (G),441,,,False
+2025,Accommodation & Food Service Activities (I),3499,,,False
+2025,Administrative and Support Service Activities (N),94,,,False
+2025,"Agriculture, Forestry and Fishing (A)",1915,,,False
+2025,Construction (F),2031,,,False
+2025,Education (P),464,,,False
+2025,"Financial & Real Estate (K,L)",1464,,,False
+2025,Human Health and Social Work Activities (Q),7948,,,False
+2025,Industry (B to E),3631,,,False
+2025,Information and communication (J),3630,,,False
+2025,Other NACE Activities (R-U),2688,,,False
+2025,"Professional, Scientific and Technical Activities (M)",1455,,,False
+2025,Public Administration and Defence (O),54,,,False
+2025,Transportation and Storage (H),1363,,,False
+2025,Wholesale and Retail Trade (G),622,,,False
+2026,Accommodation & Food Service Activities (I),3091,,,True
+2026,Administrative and Support Service Activities (N),161,,,True
+2026,"Agriculture, Forestry and Fishing (A)",1959,,,True
+2026,Construction (F),2014,,,True
+2026,Education (P),388,,,True
+2026,"Financial & Real Estate (K,L)",1221,,,True
+2026,Human Health and Social Work Activities (Q),8037,,,True
+2026,Industry (B to E),3722,,,True
+2026,Information and communication (J),2963,,,True
+2026,Other NACE Activities (R-U),2632,,,True
+2026,"Professional, Scientific and Technical Activities (M)",1635,,,True
+2026,Public Administration and Defence (O),24,,,True
+2026,Transportation and Storage (H),1480,,,True
+2026,Wholesale and Retail Trade (G),656,,,True

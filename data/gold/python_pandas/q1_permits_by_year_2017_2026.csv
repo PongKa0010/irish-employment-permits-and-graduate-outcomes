@@ -1,0 +1,11 @@
+year,issued,refused,withdrawn,coverage_end_month,is_partial_year,issued_full_year_pace
+2017,11361,1458,319,12,False,
+2018,13398,1247,542,12,False,
+2019,16383,1364,848,12,False,
+2020,16419,956,660,12,False,
+2021,16275,957,736,12,False,
+2022,39955,3476,1705,12,False,
+2023,30981,1575,641,12,False,
+2024,39390,2456,1064,12,False,
+2025,31044,3432,,12,False,
+2026,29989,3348,,9,True,39985

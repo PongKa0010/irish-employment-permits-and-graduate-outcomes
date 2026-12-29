@@ -1,0 +1,1786 @@
+﻿year,month,sector,sector_raw,source_file,source_row,measure,value,value_status,classification,review_source
+2017,1,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,4,new,3,reported,legacy,True
+2017,1,Catering,Catering,permits_sector_2017.xlsx,5,new,6,reported,legacy,True
+2017,1,Education,Education,permits_sector_2017.xlsx,6,new,1,reported,legacy,True
+2017,1,Industry,Industry,permits_sector_2017.xlsx,7,new,52,reported,legacy,True
+2017,1,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,8,new,394,reported,legacy,True
+2017,1,Unknown Sector,None specified,permits_sector_2017.xlsx,9,new,1,reported,legacy,True
+2017,1,Service Industry,Service Industry,permits_sector_2017.xlsx,10,new,223,reported,legacy,True
+2017,2,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,12,new,12,reported,legacy,False
+2017,2,Catering,Catering,permits_sector_2017.xlsx,13,new,13,reported,legacy,False
+2017,2,Domestic,Domestic,permits_sector_2017.xlsx,14,new,0,reported,legacy,False
+2017,2,Education,Education,permits_sector_2017.xlsx,15,new,5,reported,legacy,False
+2017,2,Entertainment,Entertainment,permits_sector_2017.xlsx,16,new,1,reported,legacy,False
+2017,2,Exchange Agreements,Exchange Agreements,permits_sector_2017.xlsx,17,new,1,reported,legacy,False
+2017,2,Industry,Industry,permits_sector_2017.xlsx,18,new,82,reported,legacy,False
+2017,2,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,19,new,160,reported,legacy,False
+2017,2,Unknown Sector,None specified,permits_sector_2017.xlsx,20,new,13,reported,legacy,False
+2017,2,Service Industry,Service Industry,permits_sector_2017.xlsx,21,new,288,reported,legacy,False
+2017,2,Sport,Sport,permits_sector_2017.xlsx,22,new,2,reported,legacy,False
+2017,3,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,24,new,7,reported,legacy,False
+2017,3,Catering,Catering,permits_sector_2017.xlsx,25,new,16,reported,legacy,False
+2017,3,Domestic,Domestic,permits_sector_2017.xlsx,26,new,0,reported,legacy,False
+2017,3,Education,Education,permits_sector_2017.xlsx,27,new,3,reported,legacy,False
+2017,3,Entertainment,Entertainment,permits_sector_2017.xlsx,28,new,2,reported,legacy,False
+2017,3,Industry,Industry,permits_sector_2017.xlsx,29,new,110,reported,legacy,False
+2017,3,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,30,new,199,reported,legacy,False
+2017,3,Unknown Sector,None specified,permits_sector_2017.xlsx,31,new,6,reported,legacy,False
+2017,3,Service Industry,Service Industry,permits_sector_2017.xlsx,32,new,379,reported,legacy,False
+2017,3,Sport,Sport,permits_sector_2017.xlsx,33,new,6,reported,legacy,False
+2017,4,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,35,new,6,reported,legacy,False
+2017,4,Catering,Catering,permits_sector_2017.xlsx,36,new,16,reported,legacy,False
+2017,4,Domestic,Domestic,permits_sector_2017.xlsx,37,new,0,reported,legacy,False
+2017,4,Education,Education,permits_sector_2017.xlsx,38,new,5,reported,legacy,False
+2017,4,Entertainment,Entertainment,permits_sector_2017.xlsx,39,new,1,reported,legacy,False
+2017,4,Industry,Industry,permits_sector_2017.xlsx,40,new,79,reported,legacy,False
+2017,4,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,41,new,172,reported,legacy,False
+2017,4,Unknown Sector,None specified,permits_sector_2017.xlsx,42,new,12,reported,legacy,False
+2017,4,Service Industry,Service Industry,permits_sector_2017.xlsx,43,new,199,reported,legacy,False
+2017,4,Sport,Sport,permits_sector_2017.xlsx,44,new,3,reported,legacy,False
+2017,5,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,46,new,9,reported,legacy,False
+2017,5,Catering,Catering,permits_sector_2017.xlsx,47,new,14,reported,legacy,False
+2017,5,Domestic,Domestic,permits_sector_2017.xlsx,48,new,0,reported,legacy,False
+2017,5,Education,Education,permits_sector_2017.xlsx,49,new,6,reported,legacy,False
+2017,5,Entertainment,Entertainment,permits_sector_2017.xlsx,50,new,2,reported,legacy,False
+2017,5,Industry,Industry,permits_sector_2017.xlsx,51,new,136,reported,legacy,False
+2017,5,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,52,new,411,reported,legacy,False
+2017,5,Unknown Sector,None specified,permits_sector_2017.xlsx,53,new,20,reported,legacy,False
+2017,5,Service Industry,Service Industry,permits_sector_2017.xlsx,54,new,369,reported,legacy,False
+2017,5,Sport,Sport,permits_sector_2017.xlsx,55,new,5,reported,legacy,False
+2017,6,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,57,new,8,reported,legacy,False
+2017,6,Catering,Catering,permits_sector_2017.xlsx,58,new,11,reported,legacy,False
+2017,6,Education,Education,permits_sector_2017.xlsx,59,new,4,reported,legacy,False
+2017,6,Entertainment,Entertainment,permits_sector_2017.xlsx,60,new,3,reported,legacy,False
+2017,6,Exchange Agreements,Exchange Agreements,permits_sector_2017.xlsx,61,new,1,reported,legacy,False
+2017,6,Industry,Industry,permits_sector_2017.xlsx,62,new,89,reported,legacy,False
+2017,6,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,63,new,506,reported,legacy,False
+2017,6,Unknown Sector,None specified,permits_sector_2017.xlsx,64,new,7,reported,legacy,False
+2017,6,Service Industry,Service Industry,permits_sector_2017.xlsx,65,new,376,reported,legacy,False
+2017,6,Sport,Sport,permits_sector_2017.xlsx,66,new,4,reported,legacy,False
+2017,7,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,68,new,35,reported,legacy,False
+2017,7,Catering,Catering,permits_sector_2017.xlsx,69,new,29,reported,legacy,False
+2017,7,Education,Education,permits_sector_2017.xlsx,70,new,6,reported,legacy,False
+2017,7,Entertainment,Entertainment,permits_sector_2017.xlsx,71,new,6,reported,legacy,False
+2017,7,Exchange Agreements,Exchange Agreements,permits_sector_2017.xlsx,72,new,5,reported,legacy,False
+2017,7,Industry,Industry,permits_sector_2017.xlsx,73,new,127,reported,legacy,False
+2017,7,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,74,new,390,reported,legacy,False
+2017,7,Unknown Sector,None specified,permits_sector_2017.xlsx,75,new,13,reported,legacy,False
+2017,7,Service Industry,Service Industry,permits_sector_2017.xlsx,76,new,425,reported,legacy,False
+2017,7,Sport,Sport,permits_sector_2017.xlsx,77,new,2,reported,legacy,False
+2017,8,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,79,new,14,reported,legacy,False
+2017,8,Catering,Catering,permits_sector_2017.xlsx,80,new,22,reported,legacy,False
+2017,8,Education,Education,permits_sector_2017.xlsx,81,new,7,reported,legacy,False
+2017,8,Entertainment,Entertainment,permits_sector_2017.xlsx,82,new,7,reported,legacy,False
+2017,8,Exchange Agreements,Exchange Agreements,permits_sector_2017.xlsx,83,new,1,reported,legacy,False
+2017,8,Industry,Industry,permits_sector_2017.xlsx,84,new,102,reported,legacy,False
+2017,8,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,85,new,183,reported,legacy,False
+2017,8,Unknown Sector,None specified,permits_sector_2017.xlsx,86,new,26,reported,legacy,False
+2017,8,Service Industry,Service Industry,permits_sector_2017.xlsx,87,new,364,reported,legacy,False
+2017,8,Sport,Sport,permits_sector_2017.xlsx,88,new,4,reported,legacy,False
+2017,9,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,90,new,24,reported,legacy,False
+2017,9,Catering,Catering,permits_sector_2017.xlsx,91,new,25,reported,legacy,False
+2017,9,Education,Education,permits_sector_2017.xlsx,92,new,4,reported,legacy,False
+2017,9,Entertainment,Entertainment,permits_sector_2017.xlsx,93,new,2,reported,legacy,False
+2017,9,Exchange Agreements,Exchange Agreements,permits_sector_2017.xlsx,94,new,0,reported,legacy,False
+2017,9,Industry,Industry,permits_sector_2017.xlsx,95,new,98,reported,legacy,False
+2017,9,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,96,new,175,reported,legacy,False
+2017,9,Unknown Sector,None specified,permits_sector_2017.xlsx,97,new,15,reported,legacy,False
+2017,9,Service Industry,Service Industry,permits_sector_2017.xlsx,98,new,432,reported,legacy,False
+2017,9,Sport,Sport,permits_sector_2017.xlsx,99,new,2,reported,legacy,False
+2017,10,Catering,Catering,permits_sector_2017.xlsx,101,new,8,reported,legacy,True
+2017,10,Education,Education,permits_sector_2017.xlsx,102,new,19,reported,legacy,True
+2017,10,Entertainment,Entertainment,permits_sector_2017.xlsx,103,new,8,reported,legacy,True
+2017,10,Exchange Agreements,Exchange Agreements,permits_sector_2017.xlsx,104,new,2,reported,legacy,True
+2017,10,Industry,Industry,permits_sector_2017.xlsx,105,new,3,reported,legacy,True
+2017,10,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,106,new,146,reported,legacy,True
+2017,10,Unknown Sector,None specified,permits_sector_2017.xlsx,107,new,196,reported,legacy,True
+2017,10,Service Industry,Service Industry,permits_sector_2017.xlsx,108,new,27,reported,legacy,True
+2017,10,Sport,Sport,permits_sector_2017.xlsx,109,new,519,reported,legacy,True
+2017,11,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,111,new,2,reported,legacy,False
+2017,11,Catering,Catering,permits_sector_2017.xlsx,112,new,17,reported,legacy,False
+2017,11,Education,Education,permits_sector_2017.xlsx,113,new,6,reported,legacy,False
+2017,11,Entertainment,Entertainment,permits_sector_2017.xlsx,114,new,4,reported,legacy,False
+2017,11,Exchange Agreements,Exchange Agreements,permits_sector_2017.xlsx,115,new,1,reported,legacy,False
+2017,11,Industry,Industry,permits_sector_2017.xlsx,116,new,118,reported,legacy,False
+2017,11,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,117,new,198,reported,legacy,False
+2017,11,Unknown Sector,None specified,permits_sector_2017.xlsx,118,new,23,reported,legacy,False
+2017,11,Service Industry,Service Industry,permits_sector_2017.xlsx,119,new,459,reported,legacy,False
+2017,11,Sport,Sport,permits_sector_2017.xlsx,120,new,5,reported,legacy,False
+2017,12,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,122,new,20,reported,legacy,False
+2017,12,Catering,Catering,permits_sector_2017.xlsx,123,new,13,reported,legacy,False
+2017,12,Domestic,Domestic,permits_sector_2017.xlsx,124,new,0,reported,legacy,False
+2017,12,Education,Education,permits_sector_2017.xlsx,125,new,1,reported,legacy,False
+2017,12,Entertainment,Entertainment,permits_sector_2017.xlsx,126,new,4,reported,legacy,False
+2017,12,Exchange Agreements,Exchange Agreements,permits_sector_2017.xlsx,127,new,3,reported,legacy,False
+2017,12,Industry,Industry,permits_sector_2017.xlsx,128,new,78,reported,legacy,False
+2017,12,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,129,new,241,reported,legacy,False
+2017,12,Unknown Sector,None specified,permits_sector_2017.xlsx,130,new,8,reported,legacy,False
+2017,12,Service Industry,Service Industry,permits_sector_2017.xlsx,131,new,253,reported,legacy,False
+2017,12,Sport,Sport,permits_sector_2017.xlsx,132,new,2,reported,legacy,False
+2018,1,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,4,new,4,reported,legacy,False
+2018,1,Catering,Catering,permits_sector_2018.xlsx,5,new,17,reported,legacy,False
+2018,1,Domestic,Domestic,permits_sector_2018.xlsx,6,new,1,reported,legacy,False
+2018,1,Education,Education,permits_sector_2018.xlsx,7,new,5,reported,legacy,False
+2018,1,Entertainment,Entertainment,permits_sector_2018.xlsx,8,new,8,reported,legacy,False
+2018,1,Industry,Industry,permits_sector_2018.xlsx,9,new,151,reported,legacy,False
+2018,1,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,10,new,367,reported,legacy,False
+2018,1,Unknown Sector,None specified,permits_sector_2018.xlsx,11,new,21,reported,legacy,False
+2018,1,Service Industry,Service Industry,permits_sector_2018.xlsx,12,new,513,reported,legacy,False
+2018,1,Sport,Sport,permits_sector_2018.xlsx,13,new,2,reported,legacy,False
+2018,2,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,15,new,1,reported,legacy,False
+2018,2,Catering,Catering,permits_sector_2018.xlsx,16,new,20,reported,legacy,False
+2018,2,Education,Education,permits_sector_2018.xlsx,17,new,7,reported,legacy,False
+2018,2,Entertainment,Entertainment,permits_sector_2018.xlsx,18,new,9,reported,legacy,False
+2018,2,Exchange Agreements,Exchange Agreements,permits_sector_2018.xlsx,19,new,1,reported,legacy,False
+2018,2,Industry,Industry,permits_sector_2018.xlsx,20,new,84,reported,legacy,False
+2018,2,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,21,new,160,reported,legacy,False
+2018,2,Unknown Sector,None specified,permits_sector_2018.xlsx,22,new,18,reported,legacy,False
+2018,2,Service Industry,Service Industry,permits_sector_2018.xlsx,23,new,332,reported,legacy,False
+2018,2,Sport,Sport,permits_sector_2018.xlsx,24,new,1,reported,legacy,False
+2018,3,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,26,new,3,reported,legacy,False
+2018,3,Catering,Catering,permits_sector_2018.xlsx,27,new,41,reported,legacy,False
+2018,3,Domestic,Domestic,permits_sector_2018.xlsx,28,new,1,reported,legacy,False
+2018,3,Education,Education,permits_sector_2018.xlsx,29,new,0,reported,legacy,False
+2018,3,Entertainment,Entertainment,permits_sector_2018.xlsx,30,new,7,reported,legacy,False
+2018,3,Industry,Industry,permits_sector_2018.xlsx,31,new,102,reported,legacy,False
+2018,3,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,32,new,163,reported,legacy,False
+2018,3,Unknown Sector,None specified,permits_sector_2018.xlsx,33,new,10,reported,legacy,False
+2018,3,Service Industry,Service Industry,permits_sector_2018.xlsx,34,new,351,reported,legacy,False
+2018,3,Sport,Sport,permits_sector_2018.xlsx,35,new,4,reported,legacy,False
+2018,4,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,37,new,3,reported,legacy,False
+2018,4,Catering,Catering,permits_sector_2018.xlsx,38,new,17,reported,legacy,False
+2018,4,Education,Education,permits_sector_2018.xlsx,39,new,5,reported,legacy,False
+2018,4,Entertainment,Entertainment,permits_sector_2018.xlsx,40,new,7,reported,legacy,False
+2018,4,Exchange Agreements,Exchange Agreements,permits_sector_2018.xlsx,41,new,1,reported,legacy,False
+2018,4,Industry,Industry,permits_sector_2018.xlsx,42,new,105,reported,legacy,False
+2018,4,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,43,new,179,reported,legacy,False
+2018,4,Unknown Sector,None specified,permits_sector_2018.xlsx,44,new,13,reported,legacy,False
+2018,4,Service Industry,Service Industry,permits_sector_2018.xlsx,45,new,326,reported,legacy,False
+2018,4,Sport,Sport,permits_sector_2018.xlsx,46,new,2,reported,legacy,False
+2018,5,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,48,new,4,reported,legacy,False
+2018,5,Catering,Catering,permits_sector_2018.xlsx,49,new,13,reported,legacy,False
+2018,5,Domestic,Domestic,permits_sector_2018.xlsx,50,new,1,reported,legacy,False
+2018,5,Education,Education,permits_sector_2018.xlsx,51,new,7,reported,legacy,False
+2018,5,Entertainment,Entertainment,permits_sector_2018.xlsx,52,new,5,reported,legacy,False
+2018,5,Exchange Agreements,Exchange Agreements,permits_sector_2018.xlsx,53,new,1,reported,legacy,False
+2018,5,Industry,Industry,permits_sector_2018.xlsx,54,new,129,reported,legacy,False
+2018,5,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,55,new,335,reported,legacy,False
+2018,5,Unknown Sector,None specified,permits_sector_2018.xlsx,56,new,15,reported,legacy,False
+2018,5,Service Industry,Service Industry,permits_sector_2018.xlsx,57,new,346,reported,legacy,False
+2018,5,Sport,Sport,permits_sector_2018.xlsx,58,new,4,reported,legacy,False
+2018,6,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,60,new,1,reported,legacy,False
+2018,6,Catering,Catering,permits_sector_2018.xlsx,61,new,12,reported,legacy,False
+2018,6,Education,Education,permits_sector_2018.xlsx,62,new,5,reported,legacy,False
+2018,6,Entertainment,Entertainment,permits_sector_2018.xlsx,63,new,3,reported,legacy,False
+2018,6,Industry,Industry,permits_sector_2018.xlsx,64,new,59,reported,legacy,False
+2018,6,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,65,new,550,reported,legacy,False
+2018,6,Unknown Sector,None specified,permits_sector_2018.xlsx,66,new,6,reported,legacy,False
+2018,6,Service Industry,Service Industry,permits_sector_2018.xlsx,67,new,214,reported,legacy,False
+2018,6,Sport,Sport,permits_sector_2018.xlsx,68,new,2,reported,legacy,False
+2018,7,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,70,new,137,reported,legacy,False
+2018,7,Catering,Catering,permits_sector_2018.xlsx,71,new,47,reported,legacy,False
+2018,7,Domestic,Domestic,permits_sector_2018.xlsx,72,new,1,reported,legacy,False
+2018,7,Education,Education,permits_sector_2018.xlsx,73,new,3,reported,legacy,False
+2018,7,Entertainment,Entertainment,permits_sector_2018.xlsx,74,new,2,reported,legacy,False
+2018,7,Exchange Agreements,Exchange Agreements,permits_sector_2018.xlsx,75,new,2,reported,legacy,False
+2018,7,Industry,Industry,permits_sector_2018.xlsx,76,new,104,reported,legacy,False
+2018,7,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,77,new,321,reported,legacy,False
+2018,7,Unknown Sector,None specified,permits_sector_2018.xlsx,78,new,30,reported,legacy,False
+2018,7,Service Industry,Service Industry,permits_sector_2018.xlsx,79,new,426,reported,legacy,False
+2018,7,Sport,Sport,permits_sector_2018.xlsx,80,new,6,reported,legacy,False
+2018,8,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,82,new,6,reported,legacy,False
+2018,8,Catering,Catering,permits_sector_2018.xlsx,83,new,40,reported,legacy,False
+2018,8,Domestic,Domestic,permits_sector_2018.xlsx,84,new,1,reported,legacy,False
+2018,8,Education,Education,permits_sector_2018.xlsx,85,new,6,reported,legacy,False
+2018,8,Entertainment,Entertainment,permits_sector_2018.xlsx,86,new,5,reported,legacy,False
+2018,8,Exchange Agreements,Exchange Agreements,permits_sector_2018.xlsx,87,new,6,reported,legacy,False
+2018,8,Industry,Industry,permits_sector_2018.xlsx,88,new,120,reported,legacy,False
+2018,8,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,89,new,179,reported,legacy,False
+2018,8,Unknown Sector,None specified,permits_sector_2018.xlsx,90,new,35,reported,legacy,False
+2018,8,Service Industry,Service Industry,permits_sector_2018.xlsx,91,new,478,reported,legacy,False
+2018,8,Sport,Sport,permits_sector_2018.xlsx,92,new,2,reported,legacy,False
+2018,9,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,94,new,91,reported,legacy,False
+2018,9,Catering,Catering,permits_sector_2018.xlsx,95,new,9,reported,legacy,False
+2018,9,Education,Education,permits_sector_2018.xlsx,96,new,3,reported,legacy,False
+2018,9,Entertainment,Entertainment,permits_sector_2018.xlsx,97,new,9,reported,legacy,False
+2018,9,Exchange Agreements,Exchange Agreements,permits_sector_2018.xlsx,98,new,2,reported,legacy,False
+2018,9,Industry,Industry,permits_sector_2018.xlsx,99,new,157,reported,legacy,False
+2018,9,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,100,new,196,reported,legacy,False
+2018,9,Unknown Sector,None specified,permits_sector_2018.xlsx,101,new,18,reported,legacy,False
+2018,9,Service Industry,Service Industry,permits_sector_2018.xlsx,102,new,622,reported,legacy,False
+2018,9,Sport,Sport,permits_sector_2018.xlsx,103,new,2,reported,legacy,False
+2018,10,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,105,new,211,reported,legacy,False
+2018,10,Catering,Catering,permits_sector_2018.xlsx,106,new,15,reported,legacy,False
+2018,10,Education,Education,permits_sector_2018.xlsx,107,new,8,reported,legacy,False
+2018,10,Entertainment,Entertainment,permits_sector_2018.xlsx,108,new,12,reported,legacy,False
+2018,10,Industry,Industry,permits_sector_2018.xlsx,109,new,176,reported,legacy,False
+2018,10,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,110,new,251,reported,legacy,False
+2018,10,Unknown Sector,None specified,permits_sector_2018.xlsx,111,new,18,reported,legacy,False
+2018,10,Service Industry,Service Industry,permits_sector_2018.xlsx,112,new,707,reported,legacy,False
+2018,10,Sport,Sport,permits_sector_2018.xlsx,113,new,2,reported,legacy,False
+2018,11,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,115,new,53,reported,legacy,False
+2018,11,Catering,Catering,permits_sector_2018.xlsx,116,new,29,reported,legacy,False
+2018,11,Education,Education,permits_sector_2018.xlsx,117,new,5,reported,legacy,False
+2018,11,Entertainment,Entertainment,permits_sector_2018.xlsx,118,new,6,reported,legacy,False
+2018,11,Exchange Agreements,Exchange Agreements,permits_sector_2018.xlsx,119,new,2,reported,legacy,False
+2018,11,Industry,Industry,permits_sector_2018.xlsx,120,new,203,reported,legacy,False
+2018,11,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,121,new,298,reported,legacy,False
+2018,11,Unknown Sector,None specified,permits_sector_2018.xlsx,122,new,39,reported,legacy,False
+2018,11,Service Industry,Service Industry,permits_sector_2018.xlsx,123,new,620,reported,legacy,False
+2018,11,Sport,Sport,permits_sector_2018.xlsx,124,new,2,reported,legacy,False
+2018,12,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,126,new,89,reported,legacy,False
+2018,12,Catering,Catering,permits_sector_2018.xlsx,127,new,12,reported,legacy,False
+2018,12,Education,Education,permits_sector_2018.xlsx,128,new,5,reported,legacy,False
+2018,12,Entertainment,Entertainment,permits_sector_2018.xlsx,129,new,4,reported,legacy,False
+2018,12,Exchange Agreements,Exchange Agreements,permits_sector_2018.xlsx,130,new,1,reported,legacy,False
+2018,12,Industry,Industry,permits_sector_2018.xlsx,131,new,101,reported,legacy,False
+2018,12,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,132,new,294,reported,legacy,False
+2018,12,Unknown Sector,None specified,permits_sector_2018.xlsx,133,new,21,reported,legacy,False
+2018,12,Service Industry,Service Industry,permits_sector_2018.xlsx,134,new,278,reported,legacy,False
+2018,12,Sport,Sport,permits_sector_2018.xlsx,135,new,2,reported,legacy,False
+2019,1,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,5,new,60,reported,legacy,False
+2019,1,Catering,Catering,permits_sector_2019.xlsx,6,new,37,reported,legacy,False
+2019,1,Education,Education,permits_sector_2019.xlsx,7,new,11,reported,legacy,False
+2019,1,Entertainment,Entertainment,permits_sector_2019.xlsx,8,new,5,reported,legacy,False
+2019,1,Exchange Agreements,Exchange Agreements,permits_sector_2019.xlsx,9,new,1,reported,legacy,False
+2019,1,Industry,Industry,permits_sector_2019.xlsx,10,new,237,reported,legacy,False
+2019,1,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,11,new,279,reported,legacy,False
+2019,1,Unknown Sector,None specified,permits_sector_2019.xlsx,12,new,24,reported,legacy,False
+2019,1,Service Industry,Service Industry,permits_sector_2019.xlsx,13,new,716,reported,legacy,False
+2019,1,Sport,Sport,permits_sector_2019.xlsx,14,new,4,reported,legacy,False
+2019,2,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,16,new,34,reported,legacy,False
+2019,2,Catering,Catering,permits_sector_2019.xlsx,17,new,33,reported,legacy,False
+2019,2,Education,Education,permits_sector_2019.xlsx,18,new,11,reported,legacy,False
+2019,2,Entertainment,Entertainment,permits_sector_2019.xlsx,19,new,3,reported,legacy,False
+2019,2,Industry,Industry,permits_sector_2019.xlsx,20,new,171,reported,legacy,False
+2019,2,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,21,new,195,reported,legacy,False
+2019,2,Unknown Sector,None specified,permits_sector_2019.xlsx,22,new,28,reported,legacy,False
+2019,2,Service Industry,Service Industry,permits_sector_2019.xlsx,23,new,596,reported,legacy,False
+2019,2,Sport,Sport,permits_sector_2019.xlsx,24,new,3,reported,legacy,False
+2019,3,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,26,new,155,reported,legacy,False
+2019,3,Catering,Catering,permits_sector_2019.xlsx,27,new,43,reported,legacy,False
+2019,3,Education,Education,permits_sector_2019.xlsx,28,new,2,reported,legacy,False
+2019,3,Entertainment,Entertainment,permits_sector_2019.xlsx,29,new,3,reported,legacy,False
+2019,3,Exchange Agreements,Exchange Agreements,permits_sector_2019.xlsx,30,new,2,reported,legacy,False
+2019,3,Industry,Industry,permits_sector_2019.xlsx,31,new,140,reported,legacy,False
+2019,3,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,32,new,129,reported,legacy,False
+2019,3,Unknown Sector,None specified,permits_sector_2019.xlsx,33,new,27,reported,legacy,False
+2019,3,Service Industry,Service Industry,permits_sector_2019.xlsx,34,new,553,reported,legacy,False
+2019,3,Sport,Sport,permits_sector_2019.xlsx,35,new,4,reported,legacy,False
+2019,4,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,37,new,112,reported,legacy,False
+2019,4,Catering,Catering,permits_sector_2019.xlsx,38,new,25,reported,legacy,False
+2019,4,Domestic,Domestic,permits_sector_2019.xlsx,39,new,0,reported,legacy,False
+2019,4,Education,Education,permits_sector_2019.xlsx,40,new,4,reported,legacy,False
+2019,4,Entertainment,Entertainment,permits_sector_2019.xlsx,41,new,5,reported,legacy,False
+2019,4,Industry,Industry,permits_sector_2019.xlsx,42,new,131,reported,legacy,False
+2019,4,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,43,new,134,reported,legacy,False
+2019,4,Unknown Sector,None specified,permits_sector_2019.xlsx,44,new,22,reported,legacy,False
+2019,4,Service Industry,Service Industry,permits_sector_2019.xlsx,45,new,527,reported,legacy,False
+2019,4,Sport,Sport,permits_sector_2019.xlsx,46,new,3,reported,legacy,False
+2019,5,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,48,new,55,reported,legacy,True
+2019,5,Catering,Catering,permits_sector_2019.xlsx,49,new,33,reported,legacy,True
+2019,5,Education,Education,permits_sector_2019.xlsx,50,new,8,reported,legacy,True
+2019,5,Entertainment,Entertainment,permits_sector_2019.xlsx,51,new,,missing_in_source,legacy,True
+2019,5,Industry,Industry,permits_sector_2019.xlsx,52,new,129,reported,legacy,True
+2019,5,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,53,new,282,reported,legacy,True
+2019,5,Unknown Sector,None specified,permits_sector_2019.xlsx,54,new,26,reported,legacy,True
+2019,5,Service Industry,Service Industry,permits_sector_2019.xlsx,55,new,511,reported,legacy,True
+2019,5,Sport,Sport,permits_sector_2019.xlsx,56,new,2,reported,legacy,True
+2019,6,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,58,new,50,reported,legacy,False
+2019,6,Catering,Catering,permits_sector_2019.xlsx,59,new,9,reported,legacy,False
+2019,6,Education,Education,permits_sector_2019.xlsx,60,new,3,reported,legacy,False
+2019,6,Entertainment,Entertainment,permits_sector_2019.xlsx,61,new,7,reported,legacy,False
+2019,6,Industry,Industry,permits_sector_2019.xlsx,62,new,143,reported,legacy,False
+2019,6,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,63,new,591,reported,legacy,False
+2019,6,Unknown Sector,None specified,permits_sector_2019.xlsx,64,new,14,reported,legacy,False
+2019,6,Service Industry,Service Industry,permits_sector_2019.xlsx,65,new,416,reported,legacy,False
+2019,6,Sport,Sport,permits_sector_2019.xlsx,66,new,1,reported,legacy,False
+2019,7,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,68,new,86,reported,legacy,False
+2019,7,Catering,Catering,permits_sector_2019.xlsx,69,new,31,reported,legacy,False
+2019,7,Education,Education,permits_sector_2019.xlsx,70,new,16,reported,legacy,False
+2019,7,Entertainment,Entertainment,permits_sector_2019.xlsx,71,new,7,reported,legacy,False
+2019,7,Exchange Agreements,Exchange Agreements,permits_sector_2019.xlsx,72,new,3,reported,legacy,False
+2019,7,Industry,Industry,permits_sector_2019.xlsx,73,new,200,reported,legacy,False
+2019,7,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,74,new,455,reported,legacy,False
+2019,7,Unknown Sector,None specified,permits_sector_2019.xlsx,75,new,29,reported,legacy,False
+2019,7,Service Industry,Service Industry,permits_sector_2019.xlsx,76,new,666,reported,legacy,False
+2019,7,Sport,Sport,permits_sector_2019.xlsx,77,new,3,reported,legacy,False
+2019,8,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,79,new,93,reported,legacy,False
+2019,8,Catering,Catering,permits_sector_2019.xlsx,80,new,32,reported,legacy,False
+2019,8,Education,Education,permits_sector_2019.xlsx,81,new,14,reported,legacy,False
+2019,8,Entertainment,Entertainment,permits_sector_2019.xlsx,82,new,13,reported,legacy,False
+2019,8,Exchange Agreements,Exchange Agreements,permits_sector_2019.xlsx,83,new,2,reported,legacy,False
+2019,8,Industry,Industry,permits_sector_2019.xlsx,84,new,238,reported,legacy,False
+2019,8,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,85,new,242,reported,legacy,False
+2019,8,Unknown Sector,None specified,permits_sector_2019.xlsx,86,new,22,reported,legacy,False
+2019,8,Service Industry,Service Industry,permits_sector_2019.xlsx,87,new,741,reported,legacy,False
+2019,8,Sport,Sport,permits_sector_2019.xlsx,88,new,1,reported,legacy,False
+2019,9,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,90,new,74,reported,legacy,False
+2019,9,Catering,Catering,permits_sector_2019.xlsx,91,new,35,reported,legacy,False
+2019,9,Domestic,Domestic,permits_sector_2019.xlsx,92,new,1,reported,legacy,False
+2019,9,Education,Education,permits_sector_2019.xlsx,93,new,10,reported,legacy,False
+2019,9,Entertainment,Entertainment,permits_sector_2019.xlsx,94,new,9,reported,legacy,False
+2019,9,Industry,Industry,permits_sector_2019.xlsx,95,new,191,reported,legacy,False
+2019,9,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,96,new,224,reported,legacy,False
+2019,9,Unknown Sector,None specified,permits_sector_2019.xlsx,97,new,22,reported,legacy,False
+2019,9,Service Industry,Service Industry,permits_sector_2019.xlsx,98,new,619,reported,legacy,False
+2019,9,Sport,Sport,permits_sector_2019.xlsx,99,new,2,reported,legacy,False
+2019,10,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,101,new,138,reported,legacy,False
+2019,10,Catering,Catering,permits_sector_2019.xlsx,102,new,41,reported,legacy,False
+2019,10,Domestic,Domestic,permits_sector_2019.xlsx,103,new,0,reported,legacy,False
+2019,10,Education,Education,permits_sector_2019.xlsx,104,new,15,reported,legacy,False
+2019,10,Entertainment,Entertainment,permits_sector_2019.xlsx,105,new,21,reported,legacy,False
+2019,10,Industry,Industry,permits_sector_2019.xlsx,106,new,224,reported,legacy,False
+2019,10,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,107,new,232,reported,legacy,False
+2019,10,Unknown Sector,None specified,permits_sector_2019.xlsx,108,new,33,reported,legacy,False
+2019,10,Service Industry,Service Industry,permits_sector_2019.xlsx,109,new,701,reported,legacy,False
+2019,10,Sport,Sport,permits_sector_2019.xlsx,110,new,2,reported,legacy,False
+2019,11,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,112,new,68,reported,legacy,False
+2019,11,Catering,Catering,permits_sector_2019.xlsx,113,new,21,reported,legacy,False
+2019,11,Domestic,Domestic,permits_sector_2019.xlsx,114,new,0,reported,legacy,False
+2019,11,Education,Education,permits_sector_2019.xlsx,115,new,12,reported,legacy,False
+2019,11,Entertainment,Entertainment,permits_sector_2019.xlsx,116,new,8,reported,legacy,False
+2019,11,Exchange Agreements,Exchange Agreements,permits_sector_2019.xlsx,117,new,6,reported,legacy,False
+2019,11,Industry,Industry,permits_sector_2019.xlsx,118,new,204,reported,legacy,False
+2019,11,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,119,new,260,reported,legacy,False
+2019,11,Unknown Sector,None specified,permits_sector_2019.xlsx,120,new,33,reported,legacy,False
+2019,11,Service Industry,Service Industry,permits_sector_2019.xlsx,121,new,557,reported,legacy,False
+2019,11,Sport,Sport,permits_sector_2019.xlsx,122,new,0,reported,legacy,False
+2019,12,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,124,new,15,reported,legacy,False
+2019,12,Catering,Catering,permits_sector_2019.xlsx,125,new,9,reported,legacy,False
+2019,12,Education,Education,permits_sector_2019.xlsx,126,new,7,reported,legacy,False
+2019,12,Entertainment,Entertainment,permits_sector_2019.xlsx,127,new,6,reported,legacy,False
+2019,12,Exchange Agreements,Exchange Agreements,permits_sector_2019.xlsx,128,new,1,reported,legacy,False
+2019,12,Industry,Industry,permits_sector_2019.xlsx,129,new,92,reported,legacy,False
+2019,12,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,130,new,306,reported,legacy,False
+2019,12,Unknown Sector,None specified,permits_sector_2019.xlsx,131,new,0,reported,legacy,False
+2019,12,Service Industry,Service Industry,permits_sector_2019.xlsx,132,new,317,reported,legacy,False
+2019,12,Sport,Sport,permits_sector_2019.xlsx,133,new,1,reported,legacy,False
+2017,1,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,4,renewal,0,reported,legacy,True
+2017,1,Catering,Catering,permits_sector_2017.xlsx,5,renewal,1,reported,legacy,True
+2017,1,Education,Education,permits_sector_2017.xlsx,6,renewal,1,reported,legacy,True
+2017,1,Industry,Industry,permits_sector_2017.xlsx,7,renewal,24,reported,legacy,True
+2017,1,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,8,renewal,115,reported,legacy,True
+2017,1,Unknown Sector,None specified,permits_sector_2017.xlsx,9,renewal,0,reported,legacy,True
+2017,1,Service Industry,Service Industry,permits_sector_2017.xlsx,10,renewal,20,reported,legacy,True
+2017,2,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,12,renewal,0,reported,legacy,False
+2017,2,Catering,Catering,permits_sector_2017.xlsx,13,renewal,2,reported,legacy,False
+2017,2,Domestic,Domestic,permits_sector_2017.xlsx,14,renewal,0,reported,legacy,False
+2017,2,Education,Education,permits_sector_2017.xlsx,15,renewal,3,reported,legacy,False
+2017,2,Entertainment,Entertainment,permits_sector_2017.xlsx,16,renewal,1,reported,legacy,False
+2017,2,Exchange Agreements,Exchange Agreements,permits_sector_2017.xlsx,17,renewal,1,reported,legacy,False
+2017,2,Industry,Industry,permits_sector_2017.xlsx,18,renewal,9,reported,legacy,False
+2017,2,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,19,renewal,11,reported,legacy,False
+2017,2,Unknown Sector,None specified,permits_sector_2017.xlsx,20,renewal,1,reported,legacy,False
+2017,2,Service Industry,Service Industry,permits_sector_2017.xlsx,21,renewal,53,reported,legacy,False
+2017,2,Sport,Sport,permits_sector_2017.xlsx,22,renewal,0,reported,legacy,False
+2017,3,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,24,renewal,0,reported,legacy,False
+2017,3,Catering,Catering,permits_sector_2017.xlsx,25,renewal,7,reported,legacy,False
+2017,3,Domestic,Domestic,permits_sector_2017.xlsx,26,renewal,0,reported,legacy,False
+2017,3,Education,Education,permits_sector_2017.xlsx,27,renewal,1,reported,legacy,False
+2017,3,Entertainment,Entertainment,permits_sector_2017.xlsx,28,renewal,3,reported,legacy,False
+2017,3,Industry,Industry,permits_sector_2017.xlsx,29,renewal,25,reported,legacy,False
+2017,3,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,30,renewal,35,reported,legacy,False
+2017,3,Unknown Sector,None specified,permits_sector_2017.xlsx,31,renewal,0,reported,legacy,False
+2017,3,Service Industry,Service Industry,permits_sector_2017.xlsx,32,renewal,71,reported,legacy,False
+2017,3,Sport,Sport,permits_sector_2017.xlsx,33,renewal,1,reported,legacy,False
+2017,4,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,35,renewal,0,reported,legacy,False
+2017,4,Catering,Catering,permits_sector_2017.xlsx,36,renewal,2,reported,legacy,False
+2017,4,Domestic,Domestic,permits_sector_2017.xlsx,37,renewal,0,reported,legacy,False
+2017,4,Education,Education,permits_sector_2017.xlsx,38,renewal,2,reported,legacy,False
+2017,4,Entertainment,Entertainment,permits_sector_2017.xlsx,39,renewal,0,reported,legacy,False
+2017,4,Industry,Industry,permits_sector_2017.xlsx,40,renewal,9,reported,legacy,False
+2017,4,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,41,renewal,61,reported,legacy,False
+2017,4,Unknown Sector,None specified,permits_sector_2017.xlsx,42,renewal,0,reported,legacy,False
+2017,4,Service Industry,Service Industry,permits_sector_2017.xlsx,43,renewal,26,reported,legacy,False
+2017,4,Sport,Sport,permits_sector_2017.xlsx,44,renewal,1,reported,legacy,False
+2017,5,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,46,renewal,1,reported,legacy,False
+2017,5,Catering,Catering,permits_sector_2017.xlsx,47,renewal,0,reported,legacy,False
+2017,5,Domestic,Domestic,permits_sector_2017.xlsx,48,renewal,0,reported,legacy,False
+2017,5,Education,Education,permits_sector_2017.xlsx,49,renewal,3,reported,legacy,False
+2017,5,Entertainment,Entertainment,permits_sector_2017.xlsx,50,renewal,4,reported,legacy,False
+2017,5,Industry,Industry,permits_sector_2017.xlsx,51,renewal,57,reported,legacy,False
+2017,5,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,52,renewal,239,reported,legacy,False
+2017,5,Unknown Sector,None specified,permits_sector_2017.xlsx,53,renewal,1,reported,legacy,False
+2017,5,Service Industry,Service Industry,permits_sector_2017.xlsx,54,renewal,38,reported,legacy,False
+2017,5,Sport,Sport,permits_sector_2017.xlsx,55,renewal,0,reported,legacy,False
+2017,6,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,57,renewal,0,reported,legacy,False
+2017,6,Catering,Catering,permits_sector_2017.xlsx,58,renewal,3,reported,legacy,False
+2017,6,Education,Education,permits_sector_2017.xlsx,59,renewal,2,reported,legacy,False
+2017,6,Entertainment,Entertainment,permits_sector_2017.xlsx,60,renewal,3,reported,legacy,False
+2017,6,Exchange Agreements,Exchange Agreements,permits_sector_2017.xlsx,61,renewal,0,reported,legacy,False
+2017,6,Industry,Industry,permits_sector_2017.xlsx,62,renewal,10,reported,legacy,False
+2017,6,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,63,renewal,213,reported,legacy,False
+2017,6,Unknown Sector,None specified,permits_sector_2017.xlsx,64,renewal,0,reported,legacy,False
+2017,6,Service Industry,Service Industry,permits_sector_2017.xlsx,65,renewal,47,reported,legacy,False
+2017,6,Sport,Sport,permits_sector_2017.xlsx,66,renewal,1,reported,legacy,False
+2017,7,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,68,renewal,1,reported,legacy,False
+2017,7,Catering,Catering,permits_sector_2017.xlsx,69,renewal,13,reported,legacy,False
+2017,7,Education,Education,permits_sector_2017.xlsx,70,renewal,2,reported,legacy,False
+2017,7,Entertainment,Entertainment,permits_sector_2017.xlsx,71,renewal,0,reported,legacy,False
+2017,7,Exchange Agreements,Exchange Agreements,permits_sector_2017.xlsx,72,renewal,1,reported,legacy,False
+2017,7,Industry,Industry,permits_sector_2017.xlsx,73,renewal,19,reported,legacy,False
+2017,7,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,74,renewal,78,reported,legacy,False
+2017,7,Unknown Sector,None specified,permits_sector_2017.xlsx,75,renewal,1,reported,legacy,False
+2017,7,Service Industry,Service Industry,permits_sector_2017.xlsx,76,renewal,46,reported,legacy,False
+2017,7,Sport,Sport,permits_sector_2017.xlsx,77,renewal,0,reported,legacy,False
+2017,8,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,79,renewal,1,reported,legacy,False
+2017,8,Catering,Catering,permits_sector_2017.xlsx,80,renewal,5,reported,legacy,False
+2017,8,Education,Education,permits_sector_2017.xlsx,81,renewal,0,reported,legacy,False
+2017,8,Entertainment,Entertainment,permits_sector_2017.xlsx,82,renewal,1,reported,legacy,False
+2017,8,Exchange Agreements,Exchange Agreements,permits_sector_2017.xlsx,83,renewal,0,reported,legacy,False
+2017,8,Industry,Industry,permits_sector_2017.xlsx,84,renewal,23,reported,legacy,False
+2017,8,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,85,renewal,16,reported,legacy,False
+2017,8,Unknown Sector,None specified,permits_sector_2017.xlsx,86,renewal,0,reported,legacy,False
+2017,8,Service Industry,Service Industry,permits_sector_2017.xlsx,87,renewal,36,reported,legacy,False
+2017,8,Sport,Sport,permits_sector_2017.xlsx,88,renewal,0,reported,legacy,False
+2017,9,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,90,renewal,1,reported,legacy,False
+2017,9,Catering,Catering,permits_sector_2017.xlsx,91,renewal,9,reported,legacy,False
+2017,9,Education,Education,permits_sector_2017.xlsx,92,renewal,1,reported,legacy,False
+2017,9,Entertainment,Entertainment,permits_sector_2017.xlsx,93,renewal,0,reported,legacy,False
+2017,9,Exchange Agreements,Exchange Agreements,permits_sector_2017.xlsx,94,renewal,0,reported,legacy,False
+2017,9,Industry,Industry,permits_sector_2017.xlsx,95,renewal,17,reported,legacy,False
+2017,9,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,96,renewal,11,reported,legacy,False
+2017,9,Unknown Sector,None specified,permits_sector_2017.xlsx,97,renewal,0,reported,legacy,False
+2017,9,Service Industry,Service Industry,permits_sector_2017.xlsx,98,renewal,53,reported,legacy,False
+2017,9,Sport,Sport,permits_sector_2017.xlsx,99,renewal,0,reported,legacy,False
+2017,10,Catering,Catering,permits_sector_2017.xlsx,101,renewal,0,reported,legacy,True
+2017,10,Education,Education,permits_sector_2017.xlsx,102,renewal,7,reported,legacy,True
+2017,10,Entertainment,Entertainment,permits_sector_2017.xlsx,103,renewal,1,reported,legacy,True
+2017,10,Exchange Agreements,Exchange Agreements,permits_sector_2017.xlsx,104,renewal,2,reported,legacy,True
+2017,10,Industry,Industry,permits_sector_2017.xlsx,105,renewal,0,reported,legacy,True
+2017,10,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,106,renewal,32,reported,legacy,True
+2017,10,Unknown Sector,None specified,permits_sector_2017.xlsx,107,renewal,51,reported,legacy,True
+2017,10,Service Industry,Service Industry,permits_sector_2017.xlsx,108,renewal,0,reported,legacy,True
+2017,10,Sport,Sport,permits_sector_2017.xlsx,109,renewal,61,reported,legacy,True
+2017,11,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,111,renewal,0,reported,legacy,False
+2017,11,Catering,Catering,permits_sector_2017.xlsx,112,renewal,6,reported,legacy,False
+2017,11,Education,Education,permits_sector_2017.xlsx,113,renewal,5,reported,legacy,False
+2017,11,Entertainment,Entertainment,permits_sector_2017.xlsx,114,renewal,1,reported,legacy,False
+2017,11,Exchange Agreements,Exchange Agreements,permits_sector_2017.xlsx,115,renewal,0,reported,legacy,False
+2017,11,Industry,Industry,permits_sector_2017.xlsx,116,renewal,20,reported,legacy,False
+2017,11,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,117,renewal,138,reported,legacy,False
+2017,11,Unknown Sector,None specified,permits_sector_2017.xlsx,118,renewal,0,reported,legacy,False
+2017,11,Service Industry,Service Industry,permits_sector_2017.xlsx,119,renewal,51,reported,legacy,False
+2017,11,Sport,Sport,permits_sector_2017.xlsx,120,renewal,0,reported,legacy,False
+2017,12,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,122,renewal,0,reported,legacy,False
+2017,12,Catering,Catering,permits_sector_2017.xlsx,123,renewal,4,reported,legacy,False
+2017,12,Domestic,Domestic,permits_sector_2017.xlsx,124,renewal,0,reported,legacy,False
+2017,12,Education,Education,permits_sector_2017.xlsx,125,renewal,2,reported,legacy,False
+2017,12,Entertainment,Entertainment,permits_sector_2017.xlsx,126,renewal,0,reported,legacy,False
+2017,12,Exchange Agreements,Exchange Agreements,permits_sector_2017.xlsx,127,renewal,0,reported,legacy,False
+2017,12,Industry,Industry,permits_sector_2017.xlsx,128,renewal,8,reported,legacy,False
+2017,12,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,129,renewal,93,reported,legacy,False
+2017,12,Unknown Sector,None specified,permits_sector_2017.xlsx,130,renewal,0,reported,legacy,False
+2017,12,Service Industry,Service Industry,permits_sector_2017.xlsx,131,renewal,35,reported,legacy,False
+2017,12,Sport,Sport,permits_sector_2017.xlsx,132,renewal,0,reported,legacy,False
+2018,1,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,4,renewal,1,reported,legacy,False
+2018,1,Catering,Catering,permits_sector_2018.xlsx,5,renewal,4,reported,legacy,False
+2018,1,Domestic,Domestic,permits_sector_2018.xlsx,6,renewal,0,reported,legacy,False
+2018,1,Education,Education,permits_sector_2018.xlsx,7,renewal,0,reported,legacy,False
+2018,1,Entertainment,Entertainment,permits_sector_2018.xlsx,8,renewal,0,reported,legacy,False
+2018,1,Industry,Industry,permits_sector_2018.xlsx,9,renewal,26,reported,legacy,False
+2018,1,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,10,renewal,55,reported,legacy,False
+2018,1,Unknown Sector,None specified,permits_sector_2018.xlsx,11,renewal,0,reported,legacy,False
+2018,1,Service Industry,Service Industry,permits_sector_2018.xlsx,12,renewal,64,reported,legacy,False
+2018,1,Sport,Sport,permits_sector_2018.xlsx,13,renewal,1,reported,legacy,False
+2018,2,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,15,renewal,1,reported,legacy,False
+2018,2,Catering,Catering,permits_sector_2018.xlsx,16,renewal,4,reported,legacy,False
+2018,2,Education,Education,permits_sector_2018.xlsx,17,renewal,2,reported,legacy,False
+2018,2,Entertainment,Entertainment,permits_sector_2018.xlsx,18,renewal,0,reported,legacy,False
+2018,2,Exchange Agreements,Exchange Agreements,permits_sector_2018.xlsx,19,renewal,0,reported,legacy,False
+2018,2,Industry,Industry,permits_sector_2018.xlsx,20,renewal,11,reported,legacy,False
+2018,2,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,21,renewal,14,reported,legacy,False
+2018,2,Unknown Sector,None specified,permits_sector_2018.xlsx,22,renewal,0,reported,legacy,False
+2018,2,Service Industry,Service Industry,permits_sector_2018.xlsx,23,renewal,44,reported,legacy,False
+2018,2,Sport,Sport,permits_sector_2018.xlsx,24,renewal,0,reported,legacy,False
+2018,3,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,26,renewal,8,reported,legacy,False
+2018,3,Catering,Catering,permits_sector_2018.xlsx,27,renewal,11,reported,legacy,False
+2018,3,Domestic,Domestic,permits_sector_2018.xlsx,28,renewal,0,reported,legacy,False
+2018,3,Education,Education,permits_sector_2018.xlsx,29,renewal,2,reported,legacy,False
+2018,3,Entertainment,Entertainment,permits_sector_2018.xlsx,30,renewal,0,reported,legacy,False
+2018,3,Industry,Industry,permits_sector_2018.xlsx,31,renewal,13,reported,legacy,False
+2018,3,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,32,renewal,17,reported,legacy,False
+2018,3,Unknown Sector,None specified,permits_sector_2018.xlsx,33,renewal,0,reported,legacy,False
+2018,3,Service Industry,Service Industry,permits_sector_2018.xlsx,34,renewal,40,reported,legacy,False
+2018,3,Sport,Sport,permits_sector_2018.xlsx,35,renewal,1,reported,legacy,False
+2018,4,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,37,renewal,1,reported,legacy,False
+2018,4,Catering,Catering,permits_sector_2018.xlsx,38,renewal,4,reported,legacy,False
+2018,4,Education,Education,permits_sector_2018.xlsx,39,renewal,3,reported,legacy,False
+2018,4,Entertainment,Entertainment,permits_sector_2018.xlsx,40,renewal,1,reported,legacy,False
+2018,4,Exchange Agreements,Exchange Agreements,permits_sector_2018.xlsx,41,renewal,0,reported,legacy,False
+2018,4,Industry,Industry,permits_sector_2018.xlsx,42,renewal,18,reported,legacy,False
+2018,4,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,43,renewal,82,reported,legacy,False
+2018,4,Unknown Sector,None specified,permits_sector_2018.xlsx,44,renewal,0,reported,legacy,False
+2018,4,Service Industry,Service Industry,permits_sector_2018.xlsx,45,renewal,46,reported,legacy,False
+2018,4,Sport,Sport,permits_sector_2018.xlsx,46,renewal,0,reported,legacy,False
+2018,5,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,48,renewal,7,reported,legacy,False
+2018,5,Catering,Catering,permits_sector_2018.xlsx,49,renewal,3,reported,legacy,False
+2018,5,Domestic,Domestic,permits_sector_2018.xlsx,50,renewal,0,reported,legacy,False
+2018,5,Education,Education,permits_sector_2018.xlsx,51,renewal,0,reported,legacy,False
+2018,5,Entertainment,Entertainment,permits_sector_2018.xlsx,52,renewal,0,reported,legacy,False
+2018,5,Exchange Agreements,Exchange Agreements,permits_sector_2018.xlsx,53,renewal,0,reported,legacy,False
+2018,5,Industry,Industry,permits_sector_2018.xlsx,54,renewal,16,reported,legacy,False
+2018,5,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,55,renewal,235,reported,legacy,False
+2018,5,Unknown Sector,None specified,permits_sector_2018.xlsx,56,renewal,0,reported,legacy,False
+2018,5,Service Industry,Service Industry,permits_sector_2018.xlsx,57,renewal,46,reported,legacy,False
+2018,5,Sport,Sport,permits_sector_2018.xlsx,58,renewal,2,reported,legacy,False
+2018,6,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,60,renewal,2,reported,legacy,False
+2018,6,Catering,Catering,permits_sector_2018.xlsx,61,renewal,6,reported,legacy,False
+2018,6,Education,Education,permits_sector_2018.xlsx,62,renewal,2,reported,legacy,False
+2018,6,Entertainment,Entertainment,permits_sector_2018.xlsx,63,renewal,0,reported,legacy,False
+2018,6,Industry,Industry,permits_sector_2018.xlsx,64,renewal,10,reported,legacy,False
+2018,6,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,65,renewal,243,reported,legacy,False
+2018,6,Unknown Sector,None specified,permits_sector_2018.xlsx,66,renewal,0,reported,legacy,False
+2018,6,Service Industry,Service Industry,permits_sector_2018.xlsx,67,renewal,31,reported,legacy,False
+2018,6,Sport,Sport,permits_sector_2018.xlsx,68,renewal,0,reported,legacy,False
+2018,7,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,70,renewal,3,reported,legacy,False
+2018,7,Catering,Catering,permits_sector_2018.xlsx,71,renewal,3,reported,legacy,False
+2018,7,Domestic,Domestic,permits_sector_2018.xlsx,72,renewal,1,reported,legacy,False
+2018,7,Education,Education,permits_sector_2018.xlsx,73,renewal,3,reported,legacy,False
+2018,7,Entertainment,Entertainment,permits_sector_2018.xlsx,74,renewal,0,reported,legacy,False
+2018,7,Exchange Agreements,Exchange Agreements,permits_sector_2018.xlsx,75,renewal,0,reported,legacy,False
+2018,7,Industry,Industry,permits_sector_2018.xlsx,76,renewal,6,reported,legacy,False
+2018,7,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,77,renewal,59,reported,legacy,False
+2018,7,Unknown Sector,None specified,permits_sector_2018.xlsx,78,renewal,1,reported,legacy,False
+2018,7,Service Industry,Service Industry,permits_sector_2018.xlsx,79,renewal,41,reported,legacy,False
+2018,7,Sport,Sport,permits_sector_2018.xlsx,80,renewal,3,reported,legacy,False
+2018,8,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,82,renewal,3,reported,legacy,False
+2018,8,Catering,Catering,permits_sector_2018.xlsx,83,renewal,14,reported,legacy,False
+2018,8,Domestic,Domestic,permits_sector_2018.xlsx,84,renewal,1,reported,legacy,False
+2018,8,Education,Education,permits_sector_2018.xlsx,85,renewal,3,reported,legacy,False
+2018,8,Entertainment,Entertainment,permits_sector_2018.xlsx,86,renewal,1,reported,legacy,False
+2018,8,Exchange Agreements,Exchange Agreements,permits_sector_2018.xlsx,87,renewal,0,reported,legacy,False
+2018,8,Industry,Industry,permits_sector_2018.xlsx,88,renewal,12,reported,legacy,False
+2018,8,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,89,renewal,23,reported,legacy,False
+2018,8,Unknown Sector,None specified,permits_sector_2018.xlsx,90,renewal,0,reported,legacy,False
+2018,8,Service Industry,Service Industry,permits_sector_2018.xlsx,91,renewal,58,reported,legacy,False
+2018,8,Sport,Sport,permits_sector_2018.xlsx,92,renewal,0,reported,legacy,False
+2018,9,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,94,renewal,3,reported,legacy,False
+2018,9,Catering,Catering,permits_sector_2018.xlsx,95,renewal,8,reported,legacy,False
+2018,9,Education,Education,permits_sector_2018.xlsx,96,renewal,1,reported,legacy,False
+2018,9,Entertainment,Entertainment,permits_sector_2018.xlsx,97,renewal,3,reported,legacy,False
+2018,9,Exchange Agreements,Exchange Agreements,permits_sector_2018.xlsx,98,renewal,0,reported,legacy,False
+2018,9,Industry,Industry,permits_sector_2018.xlsx,99,renewal,39,reported,legacy,False
+2018,9,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,100,renewal,14,reported,legacy,False
+2018,9,Unknown Sector,None specified,permits_sector_2018.xlsx,101,renewal,1,reported,legacy,False
+2018,9,Service Industry,Service Industry,permits_sector_2018.xlsx,102,renewal,62,reported,legacy,False
+2018,9,Sport,Sport,permits_sector_2018.xlsx,103,renewal,1,reported,legacy,False
+2018,10,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,105,renewal,7,reported,legacy,False
+2018,10,Catering,Catering,permits_sector_2018.xlsx,106,renewal,10,reported,legacy,False
+2018,10,Education,Education,permits_sector_2018.xlsx,107,renewal,4,reported,legacy,False
+2018,10,Entertainment,Entertainment,permits_sector_2018.xlsx,108,renewal,2,reported,legacy,False
+2018,10,Industry,Industry,permits_sector_2018.xlsx,109,renewal,11,reported,legacy,False
+2018,10,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,110,renewal,17,reported,legacy,False
+2018,10,Unknown Sector,None specified,permits_sector_2018.xlsx,111,renewal,0,reported,legacy,False
+2018,10,Service Industry,Service Industry,permits_sector_2018.xlsx,112,renewal,67,reported,legacy,False
+2018,10,Sport,Sport,permits_sector_2018.xlsx,113,renewal,4,reported,legacy,False
+2018,11,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,115,renewal,5,reported,legacy,False
+2018,11,Catering,Catering,permits_sector_2018.xlsx,116,renewal,15,reported,legacy,False
+2018,11,Education,Education,permits_sector_2018.xlsx,117,renewal,2,reported,legacy,False
+2018,11,Entertainment,Entertainment,permits_sector_2018.xlsx,118,renewal,1,reported,legacy,False
+2018,11,Exchange Agreements,Exchange Agreements,permits_sector_2018.xlsx,119,renewal,0,reported,legacy,False
+2018,11,Industry,Industry,permits_sector_2018.xlsx,120,renewal,18,reported,legacy,False
+2018,11,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,121,renewal,113,reported,legacy,False
+2018,11,Unknown Sector,None specified,permits_sector_2018.xlsx,122,renewal,0,reported,legacy,False
+2018,11,Service Industry,Service Industry,permits_sector_2018.xlsx,123,renewal,94,reported,legacy,False
+2018,11,Sport,Sport,permits_sector_2018.xlsx,124,renewal,0,reported,legacy,False
+2018,12,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,126,renewal,3,reported,legacy,False
+2018,12,Catering,Catering,permits_sector_2018.xlsx,127,renewal,5,reported,legacy,False
+2018,12,Education,Education,permits_sector_2018.xlsx,128,renewal,3,reported,legacy,False
+2018,12,Entertainment,Entertainment,permits_sector_2018.xlsx,129,renewal,0,reported,legacy,False
+2018,12,Exchange Agreements,Exchange Agreements,permits_sector_2018.xlsx,130,renewal,0,reported,legacy,False
+2018,12,Industry,Industry,permits_sector_2018.xlsx,131,renewal,13,reported,legacy,False
+2018,12,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,132,renewal,225,reported,legacy,False
+2018,12,Unknown Sector,None specified,permits_sector_2018.xlsx,133,renewal,0,reported,legacy,False
+2018,12,Service Industry,Service Industry,permits_sector_2018.xlsx,134,renewal,31,reported,legacy,False
+2018,12,Sport,Sport,permits_sector_2018.xlsx,135,renewal,0,reported,legacy,False
+2019,1,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,5,renewal,10,reported,legacy,False
+2019,1,Catering,Catering,permits_sector_2019.xlsx,6,renewal,10,reported,legacy,False
+2019,1,Education,Education,permits_sector_2019.xlsx,7,renewal,2,reported,legacy,False
+2019,1,Entertainment,Entertainment,permits_sector_2019.xlsx,8,renewal,3,reported,legacy,False
+2019,1,Exchange Agreements,Exchange Agreements,permits_sector_2019.xlsx,9,renewal,0,reported,legacy,False
+2019,1,Industry,Industry,permits_sector_2019.xlsx,10,renewal,17,reported,legacy,False
+2019,1,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,11,renewal,55,reported,legacy,False
+2019,1,Unknown Sector,None specified,permits_sector_2019.xlsx,12,renewal,0,reported,legacy,False
+2019,1,Service Industry,Service Industry,permits_sector_2019.xlsx,13,renewal,87,reported,legacy,False
+2019,1,Sport,Sport,permits_sector_2019.xlsx,14,renewal,0,reported,legacy,False
+2019,2,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,16,renewal,6,reported,legacy,False
+2019,2,Catering,Catering,permits_sector_2019.xlsx,17,renewal,3,reported,legacy,False
+2019,2,Education,Education,permits_sector_2019.xlsx,18,renewal,2,reported,legacy,False
+2019,2,Entertainment,Entertainment,permits_sector_2019.xlsx,19,renewal,0,reported,legacy,False
+2019,2,Industry,Industry,permits_sector_2019.xlsx,20,renewal,20,reported,legacy,False
+2019,2,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,21,renewal,37,reported,legacy,False
+2019,2,Unknown Sector,None specified,permits_sector_2019.xlsx,22,renewal,0,reported,legacy,False
+2019,2,Service Industry,Service Industry,permits_sector_2019.xlsx,23,renewal,58,reported,legacy,False
+2019,2,Sport,Sport,permits_sector_2019.xlsx,24,renewal,2,reported,legacy,False
+2019,3,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,26,renewal,3,reported,legacy,False
+2019,3,Catering,Catering,permits_sector_2019.xlsx,27,renewal,8,reported,legacy,False
+2019,3,Education,Education,permits_sector_2019.xlsx,28,renewal,1,reported,legacy,False
+2019,3,Entertainment,Entertainment,permits_sector_2019.xlsx,29,renewal,4,reported,legacy,False
+2019,3,Exchange Agreements,Exchange Agreements,permits_sector_2019.xlsx,30,renewal,0,reported,legacy,False
+2019,3,Industry,Industry,permits_sector_2019.xlsx,31,renewal,13,reported,legacy,False
+2019,3,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,32,renewal,21,reported,legacy,False
+2019,3,Unknown Sector,None specified,permits_sector_2019.xlsx,33,renewal,0,reported,legacy,False
+2019,3,Service Industry,Service Industry,permits_sector_2019.xlsx,34,renewal,48,reported,legacy,False
+2019,3,Sport,Sport,permits_sector_2019.xlsx,35,renewal,0,reported,legacy,False
+2019,4,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,37,renewal,2,reported,legacy,False
+2019,4,Catering,Catering,permits_sector_2019.xlsx,38,renewal,12,reported,legacy,False
+2019,4,Domestic,Domestic,permits_sector_2019.xlsx,39,renewal,0,reported,legacy,False
+2019,4,Education,Education,permits_sector_2019.xlsx,40,renewal,1,reported,legacy,False
+2019,4,Entertainment,Entertainment,permits_sector_2019.xlsx,41,renewal,5,reported,legacy,False
+2019,4,Industry,Industry,permits_sector_2019.xlsx,42,renewal,23,reported,legacy,False
+2019,4,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,43,renewal,52,reported,legacy,False
+2019,4,Unknown Sector,None specified,permits_sector_2019.xlsx,44,renewal,0,reported,legacy,False
+2019,4,Service Industry,Service Industry,permits_sector_2019.xlsx,45,renewal,56,reported,legacy,False
+2019,4,Sport,Sport,permits_sector_2019.xlsx,46,renewal,0,reported,legacy,False
+2019,5,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,48,renewal,5,reported,legacy,True
+2019,5,Catering,Catering,permits_sector_2019.xlsx,49,renewal,13,reported,legacy,True
+2019,5,Education,Education,permits_sector_2019.xlsx,50,renewal,0,reported,legacy,True
+2019,5,Entertainment,Entertainment,permits_sector_2019.xlsx,51,renewal,3,reported,legacy,True
+2019,5,Industry,Industry,permits_sector_2019.xlsx,52,renewal,16,reported,legacy,True
+2019,5,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,53,renewal,228,reported,legacy,True
+2019,5,Unknown Sector,None specified,permits_sector_2019.xlsx,54,renewal,0,reported,legacy,True
+2019,5,Service Industry,Service Industry,permits_sector_2019.xlsx,55,renewal,39,reported,legacy,True
+2019,5,Sport,Sport,permits_sector_2019.xlsx,56,renewal,3,reported,legacy,True
+2019,6,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,58,renewal,1,reported,legacy,False
+2019,6,Catering,Catering,permits_sector_2019.xlsx,59,renewal,8,reported,legacy,False
+2019,6,Education,Education,permits_sector_2019.xlsx,60,renewal,3,reported,legacy,False
+2019,6,Entertainment,Entertainment,permits_sector_2019.xlsx,61,renewal,1,reported,legacy,False
+2019,6,Industry,Industry,permits_sector_2019.xlsx,62,renewal,10,reported,legacy,False
+2019,6,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,63,renewal,284,reported,legacy,False
+2019,6,Unknown Sector,None specified,permits_sector_2019.xlsx,64,renewal,0,reported,legacy,False
+2019,6,Service Industry,Service Industry,permits_sector_2019.xlsx,65,renewal,44,reported,legacy,False
+2019,6,Sport,Sport,permits_sector_2019.xlsx,66,renewal,3,reported,legacy,False
+2019,7,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,68,renewal,8,reported,legacy,False
+2019,7,Catering,Catering,permits_sector_2019.xlsx,69,renewal,19,reported,legacy,False
+2019,7,Education,Education,permits_sector_2019.xlsx,70,renewal,2,reported,legacy,False
+2019,7,Entertainment,Entertainment,permits_sector_2019.xlsx,71,renewal,2,reported,legacy,False
+2019,7,Exchange Agreements,Exchange Agreements,permits_sector_2019.xlsx,72,renewal,0,reported,legacy,False
+2019,7,Industry,Industry,permits_sector_2019.xlsx,73,renewal,19,reported,legacy,False
+2019,7,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,74,renewal,58,reported,legacy,False
+2019,7,Unknown Sector,None specified,permits_sector_2019.xlsx,75,renewal,0,reported,legacy,False
+2019,7,Service Industry,Service Industry,permits_sector_2019.xlsx,76,renewal,52,reported,legacy,False
+2019,7,Sport,Sport,permits_sector_2019.xlsx,77,renewal,5,reported,legacy,False
+2019,8,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,79,renewal,11,reported,legacy,False
+2019,8,Catering,Catering,permits_sector_2019.xlsx,80,renewal,12,reported,legacy,False
+2019,8,Education,Education,permits_sector_2019.xlsx,81,renewal,1,reported,legacy,False
+2019,8,Entertainment,Entertainment,permits_sector_2019.xlsx,82,renewal,7,reported,legacy,False
+2019,8,Exchange Agreements,Exchange Agreements,permits_sector_2019.xlsx,83,renewal,0,reported,legacy,False
+2019,8,Industry,Industry,permits_sector_2019.xlsx,84,renewal,18,reported,legacy,False
+2019,8,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,85,renewal,13,reported,legacy,False
+2019,8,Unknown Sector,None specified,permits_sector_2019.xlsx,86,renewal,0,reported,legacy,False
+2019,8,Service Industry,Service Industry,permits_sector_2019.xlsx,87,renewal,71,reported,legacy,False
+2019,8,Sport,Sport,permits_sector_2019.xlsx,88,renewal,2,reported,legacy,False
+2019,9,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,90,renewal,0,reported,legacy,False
+2019,9,Catering,Catering,permits_sector_2019.xlsx,91,renewal,14,reported,legacy,False
+2019,9,Domestic,Domestic,permits_sector_2019.xlsx,92,renewal,0,reported,legacy,False
+2019,9,Education,Education,permits_sector_2019.xlsx,93,renewal,1,reported,legacy,False
+2019,9,Entertainment,Entertainment,permits_sector_2019.xlsx,94,renewal,4,reported,legacy,False
+2019,9,Industry,Industry,permits_sector_2019.xlsx,95,renewal,15,reported,legacy,False
+2019,9,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,96,renewal,10,reported,legacy,False
+2019,9,Unknown Sector,None specified,permits_sector_2019.xlsx,97,renewal,1,reported,legacy,False
+2019,9,Service Industry,Service Industry,permits_sector_2019.xlsx,98,renewal,51,reported,legacy,False
+2019,9,Sport,Sport,permits_sector_2019.xlsx,99,renewal,2,reported,legacy,False
+2019,10,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,101,renewal,19,reported,legacy,False
+2019,10,Catering,Catering,permits_sector_2019.xlsx,102,renewal,19,reported,legacy,False
+2019,10,Domestic,Domestic,permits_sector_2019.xlsx,103,renewal,0,reported,legacy,False
+2019,10,Education,Education,permits_sector_2019.xlsx,104,renewal,1,reported,legacy,False
+2019,10,Entertainment,Entertainment,permits_sector_2019.xlsx,105,renewal,8,reported,legacy,False
+2019,10,Industry,Industry,permits_sector_2019.xlsx,106,renewal,12,reported,legacy,False
+2019,10,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,107,renewal,33,reported,legacy,False
+2019,10,Unknown Sector,None specified,permits_sector_2019.xlsx,108,renewal,0,reported,legacy,False
+2019,10,Service Industry,Service Industry,permits_sector_2019.xlsx,109,renewal,60,reported,legacy,False
+2019,10,Sport,Sport,permits_sector_2019.xlsx,110,renewal,3,reported,legacy,False
+2019,11,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,112,renewal,4,reported,legacy,False
+2019,11,Catering,Catering,permits_sector_2019.xlsx,113,renewal,24,reported,legacy,False
+2019,11,Domestic,Domestic,permits_sector_2019.xlsx,114,renewal,0,reported,legacy,False
+2019,11,Education,Education,permits_sector_2019.xlsx,115,renewal,1,reported,legacy,False
+2019,11,Entertainment,Entertainment,permits_sector_2019.xlsx,116,renewal,3,reported,legacy,False
+2019,11,Exchange Agreements,Exchange Agreements,permits_sector_2019.xlsx,117,renewal,0,reported,legacy,False
+2019,11,Industry,Industry,permits_sector_2019.xlsx,118,renewal,7,reported,legacy,False
+2019,11,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,119,renewal,115,reported,legacy,False
+2019,11,Unknown Sector,None specified,permits_sector_2019.xlsx,120,renewal,1,reported,legacy,False
+2019,11,Service Industry,Service Industry,permits_sector_2019.xlsx,121,renewal,41,reported,legacy,False
+2019,11,Sport,Sport,permits_sector_2019.xlsx,122,renewal,2,reported,legacy,False
+2019,12,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,124,renewal,0,reported,legacy,False
+2019,12,Catering,Catering,permits_sector_2019.xlsx,125,renewal,8,reported,legacy,False
+2019,12,Education,Education,permits_sector_2019.xlsx,126,renewal,0,reported,legacy,False
+2019,12,Entertainment,Entertainment,permits_sector_2019.xlsx,127,renewal,1,reported,legacy,False
+2019,12,Exchange Agreements,Exchange Agreements,permits_sector_2019.xlsx,128,renewal,0,reported,legacy,False
+2019,12,Industry,Industry,permits_sector_2019.xlsx,129,renewal,5,reported,legacy,False
+2019,12,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,130,renewal,206,reported,legacy,False
+2019,12,Unknown Sector,None specified,permits_sector_2019.xlsx,131,renewal,0,reported,legacy,False
+2019,12,Service Industry,Service Industry,permits_sector_2019.xlsx,132,renewal,27,reported,legacy,False
+2019,12,Sport,Sport,permits_sector_2019.xlsx,133,renewal,1,reported,legacy,False
+2017,1,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,4,issued,3,reported,legacy,True
+2017,1,Catering,Catering,permits_sector_2017.xlsx,5,issued,7,reported,legacy,True
+2017,1,Education,Education,permits_sector_2017.xlsx,6,issued,2,reported,legacy,True
+2017,1,Industry,Industry,permits_sector_2017.xlsx,7,issued,76,reported,legacy,True
+2017,1,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,8,issued,509,reported,legacy,True
+2017,1,Unknown Sector,None specified,permits_sector_2017.xlsx,9,issued,1,reported,legacy,True
+2017,1,Service Industry,Service Industry,permits_sector_2017.xlsx,10,issued,243,reported,legacy,True
+2017,2,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,12,issued,12,reported,legacy,False
+2017,2,Catering,Catering,permits_sector_2017.xlsx,13,issued,15,reported,legacy,False
+2017,2,Domestic,Domestic,permits_sector_2017.xlsx,14,issued,0,reported,legacy,False
+2017,2,Education,Education,permits_sector_2017.xlsx,15,issued,8,reported,legacy,False
+2017,2,Entertainment,Entertainment,permits_sector_2017.xlsx,16,issued,2,reported,legacy,False
+2017,2,Exchange Agreements,Exchange Agreements,permits_sector_2017.xlsx,17,issued,2,reported,legacy,False
+2017,2,Industry,Industry,permits_sector_2017.xlsx,18,issued,91,reported,legacy,False
+2017,2,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,19,issued,171,reported,legacy,False
+2017,2,Unknown Sector,None specified,permits_sector_2017.xlsx,20,issued,14,reported,legacy,False
+2017,2,Service Industry,Service Industry,permits_sector_2017.xlsx,21,issued,341,reported,legacy,False
+2017,2,Sport,Sport,permits_sector_2017.xlsx,22,issued,2,reported,legacy,False
+2017,3,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,24,issued,7,reported,legacy,False
+2017,3,Catering,Catering,permits_sector_2017.xlsx,25,issued,23,reported,legacy,False
+2017,3,Domestic,Domestic,permits_sector_2017.xlsx,26,issued,0,reported,legacy,False
+2017,3,Education,Education,permits_sector_2017.xlsx,27,issued,4,reported,legacy,False
+2017,3,Entertainment,Entertainment,permits_sector_2017.xlsx,28,issued,5,reported,legacy,False
+2017,3,Industry,Industry,permits_sector_2017.xlsx,29,issued,135,reported,legacy,False
+2017,3,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,30,issued,234,reported,legacy,False
+2017,3,Unknown Sector,None specified,permits_sector_2017.xlsx,31,issued,6,reported,legacy,False
+2017,3,Service Industry,Service Industry,permits_sector_2017.xlsx,32,issued,450,reported,legacy,False
+2017,3,Sport,Sport,permits_sector_2017.xlsx,33,issued,7,reported,legacy,False
+2017,4,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,35,issued,6,reported,legacy,False
+2017,4,Catering,Catering,permits_sector_2017.xlsx,36,issued,18,reported,legacy,False
+2017,4,Domestic,Domestic,permits_sector_2017.xlsx,37,issued,0,reported,legacy,False
+2017,4,Education,Education,permits_sector_2017.xlsx,38,issued,7,reported,legacy,False
+2017,4,Entertainment,Entertainment,permits_sector_2017.xlsx,39,issued,1,reported,legacy,False
+2017,4,Industry,Industry,permits_sector_2017.xlsx,40,issued,88,reported,legacy,False
+2017,4,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,41,issued,233,reported,legacy,False
+2017,4,Unknown Sector,None specified,permits_sector_2017.xlsx,42,issued,12,reported,legacy,False
+2017,4,Service Industry,Service Industry,permits_sector_2017.xlsx,43,issued,225,reported,legacy,False
+2017,4,Sport,Sport,permits_sector_2017.xlsx,44,issued,4,reported,legacy,False
+2017,5,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,46,issued,10,reported,legacy,False
+2017,5,Catering,Catering,permits_sector_2017.xlsx,47,issued,14,reported,legacy,False
+2017,5,Domestic,Domestic,permits_sector_2017.xlsx,48,issued,0,reported,legacy,False
+2017,5,Education,Education,permits_sector_2017.xlsx,49,issued,9,reported,legacy,False
+2017,5,Entertainment,Entertainment,permits_sector_2017.xlsx,50,issued,6,reported,legacy,False
+2017,5,Industry,Industry,permits_sector_2017.xlsx,51,issued,193,reported,legacy,False
+2017,5,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,52,issued,650,reported,legacy,False
+2017,5,Unknown Sector,None specified,permits_sector_2017.xlsx,53,issued,21,reported,legacy,False
+2017,5,Service Industry,Service Industry,permits_sector_2017.xlsx,54,issued,407,reported,legacy,False
+2017,5,Sport,Sport,permits_sector_2017.xlsx,55,issued,5,reported,legacy,False
+2017,6,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,57,issued,8,reported,legacy,False
+2017,6,Catering,Catering,permits_sector_2017.xlsx,58,issued,14,reported,legacy,False
+2017,6,Education,Education,permits_sector_2017.xlsx,59,issued,6,reported,legacy,False
+2017,6,Entertainment,Entertainment,permits_sector_2017.xlsx,60,issued,6,reported,legacy,False
+2017,6,Exchange Agreements,Exchange Agreements,permits_sector_2017.xlsx,61,issued,1,reported,legacy,False
+2017,6,Industry,Industry,permits_sector_2017.xlsx,62,issued,99,reported,legacy,False
+2017,6,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,63,issued,719,reported,legacy,False
+2017,6,Unknown Sector,None specified,permits_sector_2017.xlsx,64,issued,7,reported,legacy,False
+2017,6,Service Industry,Service Industry,permits_sector_2017.xlsx,65,issued,423,reported,legacy,False
+2017,6,Sport,Sport,permits_sector_2017.xlsx,66,issued,5,reported,legacy,False
+2017,7,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,68,issued,36,reported,legacy,False
+2017,7,Catering,Catering,permits_sector_2017.xlsx,69,issued,42,reported,legacy,False
+2017,7,Education,Education,permits_sector_2017.xlsx,70,issued,8,reported,legacy,False
+2017,7,Entertainment,Entertainment,permits_sector_2017.xlsx,71,issued,6,reported,legacy,False
+2017,7,Exchange Agreements,Exchange Agreements,permits_sector_2017.xlsx,72,issued,6,reported,legacy,False
+2017,7,Industry,Industry,permits_sector_2017.xlsx,73,issued,146,reported,legacy,False
+2017,7,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,74,issued,468,reported,legacy,False
+2017,7,Unknown Sector,None specified,permits_sector_2017.xlsx,75,issued,14,reported,legacy,False
+2017,7,Service Industry,Service Industry,permits_sector_2017.xlsx,76,issued,471,reported,legacy,False
+2017,7,Sport,Sport,permits_sector_2017.xlsx,77,issued,2,reported,legacy,False
+2017,8,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,79,issued,15,reported,legacy,False
+2017,8,Catering,Catering,permits_sector_2017.xlsx,80,issued,27,reported,legacy,False
+2017,8,Education,Education,permits_sector_2017.xlsx,81,issued,7,reported,legacy,False
+2017,8,Entertainment,Entertainment,permits_sector_2017.xlsx,82,issued,8,reported,legacy,False
+2017,8,Exchange Agreements,Exchange Agreements,permits_sector_2017.xlsx,83,issued,1,reported,legacy,False
+2017,8,Industry,Industry,permits_sector_2017.xlsx,84,issued,125,reported,legacy,False
+2017,8,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,85,issued,199,reported,legacy,False
+2017,8,Unknown Sector,None specified,permits_sector_2017.xlsx,86,issued,26,reported,legacy,False
+2017,8,Service Industry,Service Industry,permits_sector_2017.xlsx,87,issued,400,reported,legacy,False
+2017,8,Sport,Sport,permits_sector_2017.xlsx,88,issued,4,reported,legacy,False
+2017,9,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,90,issued,25,reported,legacy,False
+2017,9,Catering,Catering,permits_sector_2017.xlsx,91,issued,34,reported,legacy,False
+2017,9,Education,Education,permits_sector_2017.xlsx,92,issued,5,reported,legacy,False
+2017,9,Entertainment,Entertainment,permits_sector_2017.xlsx,93,issued,2,reported,legacy,False
+2017,9,Exchange Agreements,Exchange Agreements,permits_sector_2017.xlsx,94,issued,0,reported,legacy,False
+2017,9,Industry,Industry,permits_sector_2017.xlsx,95,issued,115,reported,legacy,False
+2017,9,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,96,issued,186,reported,legacy,False
+2017,9,Unknown Sector,None specified,permits_sector_2017.xlsx,97,issued,15,reported,legacy,False
+2017,9,Service Industry,Service Industry,permits_sector_2017.xlsx,98,issued,485,reported,legacy,False
+2017,9,Sport,Sport,permits_sector_2017.xlsx,99,issued,2,reported,legacy,False
+2017,10,Catering,Catering,permits_sector_2017.xlsx,101,issued,8,reported,legacy,True
+2017,10,Education,Education,permits_sector_2017.xlsx,102,issued,26,reported,legacy,True
+2017,10,Entertainment,Entertainment,permits_sector_2017.xlsx,103,issued,9,reported,legacy,True
+2017,10,Exchange Agreements,Exchange Agreements,permits_sector_2017.xlsx,104,issued,4,reported,legacy,True
+2017,10,Industry,Industry,permits_sector_2017.xlsx,105,issued,3,reported,legacy,True
+2017,10,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,106,issued,178,reported,legacy,True
+2017,10,Unknown Sector,None specified,permits_sector_2017.xlsx,107,issued,247,reported,legacy,True
+2017,10,Service Industry,Service Industry,permits_sector_2017.xlsx,108,issued,27,reported,legacy,True
+2017,10,Sport,Sport,permits_sector_2017.xlsx,109,issued,580,reported,legacy,True
+2017,11,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,111,issued,2,reported,legacy,False
+2017,11,Catering,Catering,permits_sector_2017.xlsx,112,issued,23,reported,legacy,False
+2017,11,Education,Education,permits_sector_2017.xlsx,113,issued,11,reported,legacy,False
+2017,11,Entertainment,Entertainment,permits_sector_2017.xlsx,114,issued,5,reported,legacy,False
+2017,11,Exchange Agreements,Exchange Agreements,permits_sector_2017.xlsx,115,issued,1,reported,legacy,False
+2017,11,Industry,Industry,permits_sector_2017.xlsx,116,issued,138,reported,legacy,False
+2017,11,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,117,issued,336,reported,legacy,False
+2017,11,Unknown Sector,None specified,permits_sector_2017.xlsx,118,issued,23,reported,legacy,False
+2017,11,Service Industry,Service Industry,permits_sector_2017.xlsx,119,issued,510,reported,legacy,False
+2017,11,Sport,Sport,permits_sector_2017.xlsx,120,issued,5,reported,legacy,False
+2017,12,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,122,issued,20,reported,legacy,False
+2017,12,Catering,Catering,permits_sector_2017.xlsx,123,issued,17,reported,legacy,False
+2017,12,Domestic,Domestic,permits_sector_2017.xlsx,124,issued,0,reported,legacy,False
+2017,12,Education,Education,permits_sector_2017.xlsx,125,issued,3,reported,legacy,False
+2017,12,Entertainment,Entertainment,permits_sector_2017.xlsx,126,issued,4,reported,legacy,False
+2017,12,Exchange Agreements,Exchange Agreements,permits_sector_2017.xlsx,127,issued,3,reported,legacy,False
+2017,12,Industry,Industry,permits_sector_2017.xlsx,128,issued,86,reported,legacy,False
+2017,12,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,129,issued,334,reported,legacy,False
+2017,12,Unknown Sector,None specified,permits_sector_2017.xlsx,130,issued,8,reported,legacy,False
+2017,12,Service Industry,Service Industry,permits_sector_2017.xlsx,131,issued,288,reported,legacy,False
+2017,12,Sport,Sport,permits_sector_2017.xlsx,132,issued,2,reported,legacy,False
+2018,1,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,4,issued,5,reported,legacy,False
+2018,1,Catering,Catering,permits_sector_2018.xlsx,5,issued,21,reported,legacy,False
+2018,1,Domestic,Domestic,permits_sector_2018.xlsx,6,issued,1,reported,legacy,False
+2018,1,Education,Education,permits_sector_2018.xlsx,7,issued,5,reported,legacy,False
+2018,1,Entertainment,Entertainment,permits_sector_2018.xlsx,8,issued,8,reported,legacy,False
+2018,1,Industry,Industry,permits_sector_2018.xlsx,9,issued,177,reported,legacy,False
+2018,1,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,10,issued,422,reported,legacy,False
+2018,1,Unknown Sector,None specified,permits_sector_2018.xlsx,11,issued,21,reported,legacy,False
+2018,1,Service Industry,Service Industry,permits_sector_2018.xlsx,12,issued,577,reported,legacy,False
+2018,1,Sport,Sport,permits_sector_2018.xlsx,13,issued,3,reported,legacy,False
+2018,2,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,15,issued,2,reported,legacy,False
+2018,2,Catering,Catering,permits_sector_2018.xlsx,16,issued,24,reported,legacy,False
+2018,2,Education,Education,permits_sector_2018.xlsx,17,issued,9,reported,legacy,False
+2018,2,Entertainment,Entertainment,permits_sector_2018.xlsx,18,issued,9,reported,legacy,False
+2018,2,Exchange Agreements,Exchange Agreements,permits_sector_2018.xlsx,19,issued,1,reported,legacy,False
+2018,2,Industry,Industry,permits_sector_2018.xlsx,20,issued,95,reported,legacy,False
+2018,2,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,21,issued,174,reported,legacy,False
+2018,2,Unknown Sector,None specified,permits_sector_2018.xlsx,22,issued,18,reported,legacy,False
+2018,2,Service Industry,Service Industry,permits_sector_2018.xlsx,23,issued,376,reported,legacy,False
+2018,2,Sport,Sport,permits_sector_2018.xlsx,24,issued,1,reported,legacy,False
+2018,3,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,26,issued,11,reported,legacy,False
+2018,3,Catering,Catering,permits_sector_2018.xlsx,27,issued,52,reported,legacy,False
+2018,3,Domestic,Domestic,permits_sector_2018.xlsx,28,issued,1,reported,legacy,False
+2018,3,Education,Education,permits_sector_2018.xlsx,29,issued,2,reported,legacy,False
+2018,3,Entertainment,Entertainment,permits_sector_2018.xlsx,30,issued,7,reported,legacy,False
+2018,3,Industry,Industry,permits_sector_2018.xlsx,31,issued,115,reported,legacy,False
+2018,3,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,32,issued,180,reported,legacy,False
+2018,3,Unknown Sector,None specified,permits_sector_2018.xlsx,33,issued,10,reported,legacy,False
+2018,3,Service Industry,Service Industry,permits_sector_2018.xlsx,34,issued,391,reported,legacy,False
+2018,3,Sport,Sport,permits_sector_2018.xlsx,35,issued,5,reported,legacy,False
+2018,4,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,37,issued,4,reported,legacy,False
+2018,4,Catering,Catering,permits_sector_2018.xlsx,38,issued,21,reported,legacy,False
+2018,4,Education,Education,permits_sector_2018.xlsx,39,issued,8,reported,legacy,False
+2018,4,Entertainment,Entertainment,permits_sector_2018.xlsx,40,issued,8,reported,legacy,False
+2018,4,Exchange Agreements,Exchange Agreements,permits_sector_2018.xlsx,41,issued,1,reported,legacy,False
+2018,4,Industry,Industry,permits_sector_2018.xlsx,42,issued,123,reported,legacy,False
+2018,4,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,43,issued,261,reported,legacy,False
+2018,4,Unknown Sector,None specified,permits_sector_2018.xlsx,44,issued,13,reported,legacy,False
+2018,4,Service Industry,Service Industry,permits_sector_2018.xlsx,45,issued,372,reported,legacy,False
+2018,4,Sport,Sport,permits_sector_2018.xlsx,46,issued,2,reported,legacy,False
+2018,5,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,48,issued,11,reported,legacy,False
+2018,5,Catering,Catering,permits_sector_2018.xlsx,49,issued,16,reported,legacy,False
+2018,5,Domestic,Domestic,permits_sector_2018.xlsx,50,issued,1,reported,legacy,False
+2018,5,Education,Education,permits_sector_2018.xlsx,51,issued,7,reported,legacy,False
+2018,5,Entertainment,Entertainment,permits_sector_2018.xlsx,52,issued,5,reported,legacy,False
+2018,5,Exchange Agreements,Exchange Agreements,permits_sector_2018.xlsx,53,issued,1,reported,legacy,False
+2018,5,Industry,Industry,permits_sector_2018.xlsx,54,issued,145,reported,legacy,False
+2018,5,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,55,issued,570,reported,legacy,False
+2018,5,Unknown Sector,None specified,permits_sector_2018.xlsx,56,issued,15,reported,legacy,False
+2018,5,Service Industry,Service Industry,permits_sector_2018.xlsx,57,issued,392,reported,legacy,False
+2018,5,Sport,Sport,permits_sector_2018.xlsx,58,issued,6,reported,legacy,False
+2018,6,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,60,issued,3,reported,legacy,False
+2018,6,Catering,Catering,permits_sector_2018.xlsx,61,issued,18,reported,legacy,False
+2018,6,Education,Education,permits_sector_2018.xlsx,62,issued,7,reported,legacy,False
+2018,6,Entertainment,Entertainment,permits_sector_2018.xlsx,63,issued,3,reported,legacy,False
+2018,6,Industry,Industry,permits_sector_2018.xlsx,64,issued,69,reported,legacy,False
+2018,6,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,65,issued,793,reported,legacy,False
+2018,6,Unknown Sector,None specified,permits_sector_2018.xlsx,66,issued,6,reported,legacy,False
+2018,6,Service Industry,Service Industry,permits_sector_2018.xlsx,67,issued,245,reported,legacy,False
+2018,6,Sport,Sport,permits_sector_2018.xlsx,68,issued,2,reported,legacy,False
+2018,7,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,70,issued,140,reported,legacy,False
+2018,7,Catering,Catering,permits_sector_2018.xlsx,71,issued,50,reported,legacy,False
+2018,7,Domestic,Domestic,permits_sector_2018.xlsx,72,issued,2,reported,legacy,False
+2018,7,Education,Education,permits_sector_2018.xlsx,73,issued,6,reported,legacy,False
+2018,7,Entertainment,Entertainment,permits_sector_2018.xlsx,74,issued,2,reported,legacy,False
+2018,7,Exchange Agreements,Exchange Agreements,permits_sector_2018.xlsx,75,issued,2,reported,legacy,False
+2018,7,Industry,Industry,permits_sector_2018.xlsx,76,issued,110,reported,legacy,False
+2018,7,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,77,issued,380,reported,legacy,False
+2018,7,Unknown Sector,None specified,permits_sector_2018.xlsx,78,issued,31,reported,legacy,False
+2018,7,Service Industry,Service Industry,permits_sector_2018.xlsx,79,issued,467,reported,legacy,False
+2018,7,Sport,Sport,permits_sector_2018.xlsx,80,issued,9,reported,legacy,False
+2018,8,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,82,issued,9,reported,legacy,False
+2018,8,Catering,Catering,permits_sector_2018.xlsx,83,issued,54,reported,legacy,False
+2018,8,Domestic,Domestic,permits_sector_2018.xlsx,84,issued,2,reported,legacy,False
+2018,8,Education,Education,permits_sector_2018.xlsx,85,issued,9,reported,legacy,False
+2018,8,Entertainment,Entertainment,permits_sector_2018.xlsx,86,issued,6,reported,legacy,False
+2018,8,Exchange Agreements,Exchange Agreements,permits_sector_2018.xlsx,87,issued,6,reported,legacy,False
+2018,8,Industry,Industry,permits_sector_2018.xlsx,88,issued,132,reported,legacy,False
+2018,8,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,89,issued,202,reported,legacy,False
+2018,8,Unknown Sector,None specified,permits_sector_2018.xlsx,90,issued,35,reported,legacy,False
+2018,8,Service Industry,Service Industry,permits_sector_2018.xlsx,91,issued,536,reported,legacy,False
+2018,8,Sport,Sport,permits_sector_2018.xlsx,92,issued,2,reported,legacy,False
+2018,9,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,94,issued,94,reported,legacy,False
+2018,9,Catering,Catering,permits_sector_2018.xlsx,95,issued,17,reported,legacy,False
+2018,9,Education,Education,permits_sector_2018.xlsx,96,issued,4,reported,legacy,False
+2018,9,Entertainment,Entertainment,permits_sector_2018.xlsx,97,issued,12,reported,legacy,False
+2018,9,Exchange Agreements,Exchange Agreements,permits_sector_2018.xlsx,98,issued,2,reported,legacy,False
+2018,9,Industry,Industry,permits_sector_2018.xlsx,99,issued,196,reported,legacy,False
+2018,9,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,100,issued,210,reported,legacy,False
+2018,9,Unknown Sector,None specified,permits_sector_2018.xlsx,101,issued,19,reported,legacy,False
+2018,9,Service Industry,Service Industry,permits_sector_2018.xlsx,102,issued,684,reported,legacy,False
+2018,9,Sport,Sport,permits_sector_2018.xlsx,103,issued,3,reported,legacy,False
+2018,10,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,105,issued,218,reported,legacy,False
+2018,10,Catering,Catering,permits_sector_2018.xlsx,106,issued,25,reported,legacy,False
+2018,10,Education,Education,permits_sector_2018.xlsx,107,issued,12,reported,legacy,False
+2018,10,Entertainment,Entertainment,permits_sector_2018.xlsx,108,issued,14,reported,legacy,False
+2018,10,Industry,Industry,permits_sector_2018.xlsx,109,issued,187,reported,legacy,False
+2018,10,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,110,issued,268,reported,legacy,False
+2018,10,Unknown Sector,None specified,permits_sector_2018.xlsx,111,issued,18,reported,legacy,False
+2018,10,Service Industry,Service Industry,permits_sector_2018.xlsx,112,issued,774,reported,legacy,False
+2018,10,Sport,Sport,permits_sector_2018.xlsx,113,issued,6,reported,legacy,False
+2018,11,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,115,issued,58,reported,legacy,False
+2018,11,Catering,Catering,permits_sector_2018.xlsx,116,issued,44,reported,legacy,False
+2018,11,Education,Education,permits_sector_2018.xlsx,117,issued,7,reported,legacy,False
+2018,11,Entertainment,Entertainment,permits_sector_2018.xlsx,118,issued,7,reported,legacy,False
+2018,11,Exchange Agreements,Exchange Agreements,permits_sector_2018.xlsx,119,issued,2,reported,legacy,False
+2018,11,Industry,Industry,permits_sector_2018.xlsx,120,issued,221,reported,legacy,False
+2018,11,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,121,issued,411,reported,legacy,False
+2018,11,Unknown Sector,None specified,permits_sector_2018.xlsx,122,issued,39,reported,legacy,False
+2018,11,Service Industry,Service Industry,permits_sector_2018.xlsx,123,issued,714,reported,legacy,False
+2018,11,Sport,Sport,permits_sector_2018.xlsx,124,issued,2,reported,legacy,False
+2018,12,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,126,issued,92,reported,legacy,False
+2018,12,Catering,Catering,permits_sector_2018.xlsx,127,issued,17,reported,legacy,False
+2018,12,Education,Education,permits_sector_2018.xlsx,128,issued,8,reported,legacy,False
+2018,12,Entertainment,Entertainment,permits_sector_2018.xlsx,129,issued,4,reported,legacy,False
+2018,12,Exchange Agreements,Exchange Agreements,permits_sector_2018.xlsx,130,issued,1,reported,legacy,False
+2018,12,Industry,Industry,permits_sector_2018.xlsx,131,issued,114,reported,legacy,False
+2018,12,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,132,issued,519,reported,legacy,False
+2018,12,Unknown Sector,None specified,permits_sector_2018.xlsx,133,issued,21,reported,legacy,False
+2018,12,Service Industry,Service Industry,permits_sector_2018.xlsx,134,issued,309,reported,legacy,False
+2018,12,Sport,Sport,permits_sector_2018.xlsx,135,issued,2,reported,legacy,False
+2019,1,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,5,issued,70,reported,legacy,False
+2019,1,Catering,Catering,permits_sector_2019.xlsx,6,issued,47,reported,legacy,False
+2019,1,Education,Education,permits_sector_2019.xlsx,7,issued,13,reported,legacy,False
+2019,1,Entertainment,Entertainment,permits_sector_2019.xlsx,8,issued,8,reported,legacy,False
+2019,1,Exchange Agreements,Exchange Agreements,permits_sector_2019.xlsx,9,issued,1,reported,legacy,False
+2019,1,Industry,Industry,permits_sector_2019.xlsx,10,issued,254,reported,legacy,False
+2019,1,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,11,issued,334,reported,legacy,False
+2019,1,Unknown Sector,None specified,permits_sector_2019.xlsx,12,issued,24,reported,legacy,False
+2019,1,Service Industry,Service Industry,permits_sector_2019.xlsx,13,issued,803,reported,legacy,False
+2019,1,Sport,Sport,permits_sector_2019.xlsx,14,issued,4,reported,legacy,False
+2019,2,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,16,issued,40,reported,legacy,False
+2019,2,Catering,Catering,permits_sector_2019.xlsx,17,issued,36,reported,legacy,False
+2019,2,Education,Education,permits_sector_2019.xlsx,18,issued,13,reported,legacy,False
+2019,2,Entertainment,Entertainment,permits_sector_2019.xlsx,19,issued,3,reported,legacy,False
+2019,2,Industry,Industry,permits_sector_2019.xlsx,20,issued,191,reported,legacy,False
+2019,2,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,21,issued,232,reported,legacy,False
+2019,2,Unknown Sector,None specified,permits_sector_2019.xlsx,22,issued,28,reported,legacy,False
+2019,2,Service Industry,Service Industry,permits_sector_2019.xlsx,23,issued,654,reported,legacy,False
+2019,2,Sport,Sport,permits_sector_2019.xlsx,24,issued,5,reported,legacy,False
+2019,3,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,26,issued,158,reported,legacy,False
+2019,3,Catering,Catering,permits_sector_2019.xlsx,27,issued,51,reported,legacy,False
+2019,3,Education,Education,permits_sector_2019.xlsx,28,issued,3,reported,legacy,False
+2019,3,Entertainment,Entertainment,permits_sector_2019.xlsx,29,issued,7,reported,legacy,False
+2019,3,Exchange Agreements,Exchange Agreements,permits_sector_2019.xlsx,30,issued,2,reported,legacy,False
+2019,3,Industry,Industry,permits_sector_2019.xlsx,31,issued,153,reported,legacy,False
+2019,3,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,32,issued,150,reported,legacy,False
+2019,3,Unknown Sector,None specified,permits_sector_2019.xlsx,33,issued,27,reported,legacy,False
+2019,3,Service Industry,Service Industry,permits_sector_2019.xlsx,34,issued,601,reported,legacy,False
+2019,3,Sport,Sport,permits_sector_2019.xlsx,35,issued,4,reported,legacy,False
+2019,4,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,37,issued,114,reported,legacy,False
+2019,4,Catering,Catering,permits_sector_2019.xlsx,38,issued,37,reported,legacy,False
+2019,4,Domestic,Domestic,permits_sector_2019.xlsx,39,issued,0,reported,legacy,False
+2019,4,Education,Education,permits_sector_2019.xlsx,40,issued,5,reported,legacy,False
+2019,4,Entertainment,Entertainment,permits_sector_2019.xlsx,41,issued,10,reported,legacy,False
+2019,4,Industry,Industry,permits_sector_2019.xlsx,42,issued,154,reported,legacy,False
+2019,4,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,43,issued,186,reported,legacy,False
+2019,4,Unknown Sector,None specified,permits_sector_2019.xlsx,44,issued,22,reported,legacy,False
+2019,4,Service Industry,Service Industry,permits_sector_2019.xlsx,45,issued,583,reported,legacy,False
+2019,4,Sport,Sport,permits_sector_2019.xlsx,46,issued,3,reported,legacy,False
+2019,5,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,48,issued,60,reported,legacy,True
+2019,5,Catering,Catering,permits_sector_2019.xlsx,49,issued,46,reported,legacy,True
+2019,5,Education,Education,permits_sector_2019.xlsx,50,issued,8,reported,legacy,True
+2019,5,Entertainment,Entertainment,permits_sector_2019.xlsx,51,issued,10,reported,legacy,True
+2019,5,Industry,Industry,permits_sector_2019.xlsx,52,issued,145,reported,legacy,True
+2019,5,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,53,issued,510,reported,legacy,True
+2019,5,Unknown Sector,None specified,permits_sector_2019.xlsx,54,issued,26,reported,legacy,True
+2019,5,Service Industry,Service Industry,permits_sector_2019.xlsx,55,issued,550,reported,legacy,True
+2019,5,Sport,Sport,permits_sector_2019.xlsx,56,issued,5,reported,legacy,True
+2019,6,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,58,issued,51,reported,legacy,False
+2019,6,Catering,Catering,permits_sector_2019.xlsx,59,issued,17,reported,legacy,False
+2019,6,Education,Education,permits_sector_2019.xlsx,60,issued,6,reported,legacy,False
+2019,6,Entertainment,Entertainment,permits_sector_2019.xlsx,61,issued,8,reported,legacy,False
+2019,6,Industry,Industry,permits_sector_2019.xlsx,62,issued,153,reported,legacy,False
+2019,6,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,63,issued,875,reported,legacy,False
+2019,6,Unknown Sector,None specified,permits_sector_2019.xlsx,64,issued,14,reported,legacy,False
+2019,6,Service Industry,Service Industry,permits_sector_2019.xlsx,65,issued,460,reported,legacy,False
+2019,6,Sport,Sport,permits_sector_2019.xlsx,66,issued,4,reported,legacy,False
+2019,7,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,68,issued,94,reported,legacy,False
+2019,7,Catering,Catering,permits_sector_2019.xlsx,69,issued,50,reported,legacy,False
+2019,7,Education,Education,permits_sector_2019.xlsx,70,issued,18,reported,legacy,False
+2019,7,Entertainment,Entertainment,permits_sector_2019.xlsx,71,issued,9,reported,legacy,False
+2019,7,Exchange Agreements,Exchange Agreements,permits_sector_2019.xlsx,72,issued,3,reported,legacy,False
+2019,7,Industry,Industry,permits_sector_2019.xlsx,73,issued,219,reported,legacy,False
+2019,7,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,74,issued,513,reported,legacy,False
+2019,7,Unknown Sector,None specified,permits_sector_2019.xlsx,75,issued,29,reported,legacy,False
+2019,7,Service Industry,Service Industry,permits_sector_2019.xlsx,76,issued,718,reported,legacy,False
+2019,7,Sport,Sport,permits_sector_2019.xlsx,77,issued,8,reported,legacy,False
+2019,8,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,79,issued,104,reported,legacy,False
+2019,8,Catering,Catering,permits_sector_2019.xlsx,80,issued,44,reported,legacy,False
+2019,8,Education,Education,permits_sector_2019.xlsx,81,issued,15,reported,legacy,False
+2019,8,Entertainment,Entertainment,permits_sector_2019.xlsx,82,issued,20,reported,legacy,False
+2019,8,Exchange Agreements,Exchange Agreements,permits_sector_2019.xlsx,83,issued,2,reported,legacy,False
+2019,8,Industry,Industry,permits_sector_2019.xlsx,84,issued,256,reported,legacy,False
+2019,8,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,85,issued,255,reported,legacy,False
+2019,8,Unknown Sector,None specified,permits_sector_2019.xlsx,86,issued,22,reported,legacy,False
+2019,8,Service Industry,Service Industry,permits_sector_2019.xlsx,87,issued,812,reported,legacy,False
+2019,8,Sport,Sport,permits_sector_2019.xlsx,88,issued,3,reported,legacy,False
+2019,9,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,90,issued,74,reported,legacy,False
+2019,9,Catering,Catering,permits_sector_2019.xlsx,91,issued,49,reported,legacy,False
+2019,9,Domestic,Domestic,permits_sector_2019.xlsx,92,issued,1,reported,legacy,False
+2019,9,Education,Education,permits_sector_2019.xlsx,93,issued,11,reported,legacy,False
+2019,9,Entertainment,Entertainment,permits_sector_2019.xlsx,94,issued,13,reported,legacy,False
+2019,9,Industry,Industry,permits_sector_2019.xlsx,95,issued,206,reported,legacy,False
+2019,9,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,96,issued,234,reported,legacy,False
+2019,9,Unknown Sector,None specified,permits_sector_2019.xlsx,97,issued,23,reported,legacy,False
+2019,9,Service Industry,Service Industry,permits_sector_2019.xlsx,98,issued,670,reported,legacy,False
+2019,9,Sport,Sport,permits_sector_2019.xlsx,99,issued,4,reported,legacy,False
+2019,10,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,101,issued,157,reported,legacy,False
+2019,10,Catering,Catering,permits_sector_2019.xlsx,102,issued,60,reported,legacy,False
+2019,10,Domestic,Domestic,permits_sector_2019.xlsx,103,issued,0,reported,legacy,False
+2019,10,Education,Education,permits_sector_2019.xlsx,104,issued,16,reported,legacy,False
+2019,10,Entertainment,Entertainment,permits_sector_2019.xlsx,105,issued,29,reported,legacy,False
+2019,10,Industry,Industry,permits_sector_2019.xlsx,106,issued,236,reported,legacy,False
+2019,10,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,107,issued,265,reported,legacy,False
+2019,10,Unknown Sector,None specified,permits_sector_2019.xlsx,108,issued,33,reported,legacy,False
+2019,10,Service Industry,Service Industry,permits_sector_2019.xlsx,109,issued,761,reported,legacy,False
+2019,10,Sport,Sport,permits_sector_2019.xlsx,110,issued,5,reported,legacy,False
+2019,11,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,112,issued,72,reported,legacy,False
+2019,11,Catering,Catering,permits_sector_2019.xlsx,113,issued,45,reported,legacy,False
+2019,11,Domestic,Domestic,permits_sector_2019.xlsx,114,issued,0,reported,legacy,False
+2019,11,Education,Education,permits_sector_2019.xlsx,115,issued,13,reported,legacy,False
+2019,11,Entertainment,Entertainment,permits_sector_2019.xlsx,116,issued,11,reported,legacy,False
+2019,11,Exchange Agreements,Exchange Agreements,permits_sector_2019.xlsx,117,issued,6,reported,legacy,False
+2019,11,Industry,Industry,permits_sector_2019.xlsx,118,issued,211,reported,legacy,False
+2019,11,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,119,issued,375,reported,legacy,False
+2019,11,Unknown Sector,None specified,permits_sector_2019.xlsx,120,issued,34,reported,legacy,False
+2019,11,Service Industry,Service Industry,permits_sector_2019.xlsx,121,issued,598,reported,legacy,False
+2019,11,Sport,Sport,permits_sector_2019.xlsx,122,issued,2,reported,legacy,False
+2019,12,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,124,issued,15,reported,legacy,False
+2019,12,Catering,Catering,permits_sector_2019.xlsx,125,issued,17,reported,legacy,False
+2019,12,Education,Education,permits_sector_2019.xlsx,126,issued,7,reported,legacy,False
+2019,12,Entertainment,Entertainment,permits_sector_2019.xlsx,127,issued,7,reported,legacy,False
+2019,12,Exchange Agreements,Exchange Agreements,permits_sector_2019.xlsx,128,issued,1,reported,legacy,False
+2019,12,Industry,Industry,permits_sector_2019.xlsx,129,issued,97,reported,legacy,False
+2019,12,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,130,issued,512,reported,legacy,False
+2019,12,Unknown Sector,None specified,permits_sector_2019.xlsx,131,issued,0,reported,legacy,False
+2019,12,Service Industry,Service Industry,permits_sector_2019.xlsx,132,issued,344,reported,legacy,False
+2019,12,Sport,Sport,permits_sector_2019.xlsx,133,issued,2,reported,legacy,False
+2017,1,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,4,refused,1,reported,legacy,True
+2017,1,Catering,Catering,permits_sector_2017.xlsx,5,refused,11,reported,legacy,True
+2017,1,Education,Education,permits_sector_2017.xlsx,6,refused,2,reported,legacy,True
+2017,1,Industry,Industry,permits_sector_2017.xlsx,7,refused,7,reported,legacy,True
+2017,1,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,8,refused,18,reported,legacy,True
+2017,1,Unknown Sector,None specified,permits_sector_2017.xlsx,9,refused,10,reported,legacy,True
+2017,1,Service Industry,Service Industry,permits_sector_2017.xlsx,10,refused,25,reported,legacy,True
+2017,2,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,12,refused,7,reported,legacy,False
+2017,2,Catering,Catering,permits_sector_2017.xlsx,13,refused,28,reported,legacy,False
+2017,2,Domestic,Domestic,permits_sector_2017.xlsx,14,refused,1,reported,legacy,False
+2017,2,Education,Education,permits_sector_2017.xlsx,15,refused,5,reported,legacy,False
+2017,2,Entertainment,Entertainment,permits_sector_2017.xlsx,16,refused,3,reported,legacy,False
+2017,2,Exchange Agreements,Exchange Agreements,permits_sector_2017.xlsx,17,refused,0,reported,legacy,False
+2017,2,Industry,Industry,permits_sector_2017.xlsx,18,refused,15,reported,legacy,False
+2017,2,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,19,refused,16,reported,legacy,False
+2017,2,Unknown Sector,None specified,permits_sector_2017.xlsx,20,refused,27,reported,legacy,False
+2017,2,Service Industry,Service Industry,permits_sector_2017.xlsx,21,refused,89,reported,legacy,False
+2017,2,Sport,Sport,permits_sector_2017.xlsx,22,refused,1,reported,legacy,False
+2017,3,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,24,refused,2,reported,legacy,False
+2017,3,Catering,Catering,permits_sector_2017.xlsx,25,refused,13,reported,legacy,False
+2017,3,Domestic,Domestic,permits_sector_2017.xlsx,26,refused,0,reported,legacy,False
+2017,3,Education,Education,permits_sector_2017.xlsx,27,refused,2,reported,legacy,False
+2017,3,Entertainment,Entertainment,permits_sector_2017.xlsx,28,refused,0,reported,legacy,False
+2017,3,Industry,Industry,permits_sector_2017.xlsx,29,refused,19,reported,legacy,False
+2017,3,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,30,refused,22,reported,legacy,False
+2017,3,Unknown Sector,None specified,permits_sector_2017.xlsx,31,refused,16,reported,legacy,False
+2017,3,Service Industry,Service Industry,permits_sector_2017.xlsx,32,refused,55,reported,legacy,False
+2017,3,Sport,Sport,permits_sector_2017.xlsx,33,refused,0,reported,legacy,False
+2017,4,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,35,refused,0,reported,legacy,False
+2017,4,Catering,Catering,permits_sector_2017.xlsx,36,refused,9,reported,legacy,False
+2017,4,Domestic,Domestic,permits_sector_2017.xlsx,37,refused,1,reported,legacy,False
+2017,4,Education,Education,permits_sector_2017.xlsx,38,refused,1,reported,legacy,False
+2017,4,Entertainment,Entertainment,permits_sector_2017.xlsx,39,refused,1,reported,legacy,False
+2017,4,Industry,Industry,permits_sector_2017.xlsx,40,refused,7,reported,legacy,False
+2017,4,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,41,refused,13,reported,legacy,False
+2017,4,Unknown Sector,None specified,permits_sector_2017.xlsx,42,refused,11,reported,legacy,False
+2017,4,Service Industry,Service Industry,permits_sector_2017.xlsx,43,refused,29,reported,legacy,False
+2017,4,Sport,Sport,permits_sector_2017.xlsx,44,refused,0,reported,legacy,False
+2017,5,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,46,refused,1,reported,legacy,False
+2017,5,Catering,Catering,permits_sector_2017.xlsx,47,refused,24,reported,legacy,False
+2017,5,Domestic,Domestic,permits_sector_2017.xlsx,48,refused,1,reported,legacy,False
+2017,5,Education,Education,permits_sector_2017.xlsx,49,refused,0,reported,legacy,False
+2017,5,Entertainment,Entertainment,permits_sector_2017.xlsx,50,refused,1,reported,legacy,False
+2017,5,Industry,Industry,permits_sector_2017.xlsx,51,refused,10,reported,legacy,False
+2017,5,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,52,refused,34,reported,legacy,False
+2017,5,Unknown Sector,None specified,permits_sector_2017.xlsx,53,refused,13,reported,legacy,False
+2017,5,Service Industry,Service Industry,permits_sector_2017.xlsx,54,refused,43,reported,legacy,False
+2017,5,Sport,Sport,permits_sector_2017.xlsx,55,refused,1,reported,legacy,False
+2017,6,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,57,refused,2,reported,legacy,False
+2017,6,Catering,Catering,permits_sector_2017.xlsx,58,refused,11,reported,legacy,False
+2017,6,Education,Education,permits_sector_2017.xlsx,59,refused,0,reported,legacy,False
+2017,6,Entertainment,Entertainment,permits_sector_2017.xlsx,60,refused,0,reported,legacy,False
+2017,6,Exchange Agreements,Exchange Agreements,permits_sector_2017.xlsx,61,refused,0,reported,legacy,False
+2017,6,Industry,Industry,permits_sector_2017.xlsx,62,refused,6,reported,legacy,False
+2017,6,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,63,refused,29,reported,legacy,False
+2017,6,Unknown Sector,None specified,permits_sector_2017.xlsx,64,refused,15,reported,legacy,False
+2017,6,Service Industry,Service Industry,permits_sector_2017.xlsx,65,refused,48,reported,legacy,False
+2017,6,Sport,Sport,permits_sector_2017.xlsx,66,refused,0,reported,legacy,False
+2017,7,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,68,refused,8,reported,legacy,False
+2017,7,Catering,Catering,permits_sector_2017.xlsx,69,refused,20,reported,legacy,False
+2017,7,Education,Education,permits_sector_2017.xlsx,70,refused,0,reported,legacy,False
+2017,7,Entertainment,Entertainment,permits_sector_2017.xlsx,71,refused,0,reported,legacy,False
+2017,7,Exchange Agreements,Exchange Agreements,permits_sector_2017.xlsx,72,refused,1,reported,legacy,False
+2017,7,Industry,Industry,permits_sector_2017.xlsx,73,refused,31,reported,legacy,False
+2017,7,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,74,refused,33,reported,legacy,False
+2017,7,Unknown Sector,None specified,permits_sector_2017.xlsx,75,refused,25,reported,legacy,False
+2017,7,Service Industry,Service Industry,permits_sector_2017.xlsx,76,refused,77,reported,legacy,False
+2017,7,Sport,Sport,permits_sector_2017.xlsx,77,refused,4,reported,legacy,False
+2017,8,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,79,refused,9,reported,legacy,False
+2017,8,Catering,Catering,permits_sector_2017.xlsx,80,refused,14,reported,legacy,False
+2017,8,Education,Education,permits_sector_2017.xlsx,81,refused,1,reported,legacy,False
+2017,8,Entertainment,Entertainment,permits_sector_2017.xlsx,82,refused,0,reported,legacy,False
+2017,8,Exchange Agreements,Exchange Agreements,permits_sector_2017.xlsx,83,refused,0,reported,legacy,False
+2017,8,Industry,Industry,permits_sector_2017.xlsx,84,refused,16,reported,legacy,False
+2017,8,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,85,refused,14,reported,legacy,False
+2017,8,Unknown Sector,None specified,permits_sector_2017.xlsx,86,refused,18,reported,legacy,False
+2017,8,Service Industry,Service Industry,permits_sector_2017.xlsx,87,refused,57,reported,legacy,False
+2017,8,Sport,Sport,permits_sector_2017.xlsx,88,refused,2,reported,legacy,False
+2017,9,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,90,refused,3,reported,legacy,False
+2017,9,Catering,Catering,permits_sector_2017.xlsx,91,refused,19,reported,legacy,False
+2017,9,Education,Education,permits_sector_2017.xlsx,92,refused,3,reported,legacy,False
+2017,9,Entertainment,Entertainment,permits_sector_2017.xlsx,93,refused,0,reported,legacy,False
+2017,9,Exchange Agreements,Exchange Agreements,permits_sector_2017.xlsx,94,refused,1,reported,legacy,False
+2017,9,Industry,Industry,permits_sector_2017.xlsx,95,refused,7,reported,legacy,False
+2017,9,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,96,refused,23,reported,legacy,False
+2017,9,Unknown Sector,None specified,permits_sector_2017.xlsx,97,refused,23,reported,legacy,False
+2017,9,Service Industry,Service Industry,permits_sector_2017.xlsx,98,refused,58,reported,legacy,False
+2017,9,Sport,Sport,permits_sector_2017.xlsx,99,refused,0,reported,legacy,False
+2017,10,Catering,Catering,permits_sector_2017.xlsx,101,refused,3,reported,legacy,True
+2017,10,Education,Education,permits_sector_2017.xlsx,102,refused,12,reported,legacy,True
+2017,10,Entertainment,Entertainment,permits_sector_2017.xlsx,103,refused,1,reported,legacy,True
+2017,10,Exchange Agreements,Exchange Agreements,permits_sector_2017.xlsx,104,refused,1,reported,legacy,True
+2017,10,Industry,Industry,permits_sector_2017.xlsx,105,refused,0,reported,legacy,True
+2017,10,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,106,refused,16,reported,legacy,True
+2017,10,Unknown Sector,None specified,permits_sector_2017.xlsx,107,refused,20,reported,legacy,True
+2017,10,Service Industry,Service Industry,permits_sector_2017.xlsx,108,refused,15,reported,legacy,True
+2017,10,Sport,Sport,permits_sector_2017.xlsx,109,refused,59,reported,legacy,True
+2017,11,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,111,refused,1,reported,legacy,False
+2017,11,Catering,Catering,permits_sector_2017.xlsx,112,refused,14,reported,legacy,False
+2017,11,Education,Education,permits_sector_2017.xlsx,113,refused,3,reported,legacy,False
+2017,11,Entertainment,Entertainment,permits_sector_2017.xlsx,114,refused,2,reported,legacy,False
+2017,11,Exchange Agreements,Exchange Agreements,permits_sector_2017.xlsx,115,refused,0,reported,legacy,False
+2017,11,Industry,Industry,permits_sector_2017.xlsx,116,refused,7,reported,legacy,False
+2017,11,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,117,refused,16,reported,legacy,False
+2017,11,Unknown Sector,None specified,permits_sector_2017.xlsx,118,refused,16,reported,legacy,False
+2017,11,Service Industry,Service Industry,permits_sector_2017.xlsx,119,refused,50,reported,legacy,False
+2017,11,Sport,Sport,permits_sector_2017.xlsx,120,refused,1,reported,legacy,False
+2017,12,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,122,refused,3,reported,legacy,False
+2017,12,Catering,Catering,permits_sector_2017.xlsx,123,refused,8,reported,legacy,False
+2017,12,Domestic,Domestic,permits_sector_2017.xlsx,124,refused,1,reported,legacy,False
+2017,12,Education,Education,permits_sector_2017.xlsx,125,refused,1,reported,legacy,False
+2017,12,Entertainment,Entertainment,permits_sector_2017.xlsx,126,refused,0,reported,legacy,False
+2017,12,Exchange Agreements,Exchange Agreements,permits_sector_2017.xlsx,127,refused,0,reported,legacy,False
+2017,12,Industry,Industry,permits_sector_2017.xlsx,128,refused,5,reported,legacy,False
+2017,12,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,129,refused,24,reported,legacy,False
+2017,12,Unknown Sector,None specified,permits_sector_2017.xlsx,130,refused,8,reported,legacy,False
+2017,12,Service Industry,Service Industry,permits_sector_2017.xlsx,131,refused,21,reported,legacy,False
+2017,12,Sport,Sport,permits_sector_2017.xlsx,132,refused,1,reported,legacy,False
+2018,1,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,4,refused,2,reported,legacy,False
+2018,1,Catering,Catering,permits_sector_2018.xlsx,5,refused,21,reported,legacy,False
+2018,1,Domestic,Domestic,permits_sector_2018.xlsx,6,refused,1,reported,legacy,False
+2018,1,Education,Education,permits_sector_2018.xlsx,7,refused,5,reported,legacy,False
+2018,1,Entertainment,Entertainment,permits_sector_2018.xlsx,8,refused,4,reported,legacy,False
+2018,1,Industry,Industry,permits_sector_2018.xlsx,9,refused,13,reported,legacy,False
+2018,1,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,10,refused,27,reported,legacy,False
+2018,1,Unknown Sector,None specified,permits_sector_2018.xlsx,11,refused,19,reported,legacy,False
+2018,1,Service Industry,Service Industry,permits_sector_2018.xlsx,12,refused,70,reported,legacy,False
+2018,1,Sport,Sport,permits_sector_2018.xlsx,13,refused,0,reported,legacy,False
+2018,2,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,15,refused,0,reported,legacy,False
+2018,2,Catering,Catering,permits_sector_2018.xlsx,16,refused,10,reported,legacy,False
+2018,2,Education,Education,permits_sector_2018.xlsx,17,refused,2,reported,legacy,False
+2018,2,Entertainment,Entertainment,permits_sector_2018.xlsx,18,refused,2,reported,legacy,False
+2018,2,Exchange Agreements,Exchange Agreements,permits_sector_2018.xlsx,19,refused,0,reported,legacy,False
+2018,2,Industry,Industry,permits_sector_2018.xlsx,20,refused,10,reported,legacy,False
+2018,2,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,21,refused,24,reported,legacy,False
+2018,2,Unknown Sector,None specified,permits_sector_2018.xlsx,22,refused,12,reported,legacy,False
+2018,2,Service Industry,Service Industry,permits_sector_2018.xlsx,23,refused,42,reported,legacy,False
+2018,2,Sport,Sport,permits_sector_2018.xlsx,24,refused,0,reported,legacy,False
+2018,3,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,26,refused,1,reported,legacy,False
+2018,3,Catering,Catering,permits_sector_2018.xlsx,27,refused,42,reported,legacy,False
+2018,3,Domestic,Domestic,permits_sector_2018.xlsx,28,refused,0,reported,legacy,False
+2018,3,Education,Education,permits_sector_2018.xlsx,29,refused,3,reported,legacy,False
+2018,3,Entertainment,Entertainment,permits_sector_2018.xlsx,30,refused,0,reported,legacy,False
+2018,3,Industry,Industry,permits_sector_2018.xlsx,31,refused,13,reported,legacy,False
+2018,3,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,32,refused,22,reported,legacy,False
+2018,3,Unknown Sector,None specified,permits_sector_2018.xlsx,33,refused,17,reported,legacy,False
+2018,3,Service Industry,Service Industry,permits_sector_2018.xlsx,34,refused,41,reported,legacy,False
+2018,3,Sport,Sport,permits_sector_2018.xlsx,35,refused,0,reported,legacy,False
+2018,4,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,37,refused,0,reported,legacy,False
+2018,4,Catering,Catering,permits_sector_2018.xlsx,38,refused,9,reported,legacy,False
+2018,4,Education,Education,permits_sector_2018.xlsx,39,refused,2,reported,legacy,False
+2018,4,Entertainment,Entertainment,permits_sector_2018.xlsx,40,refused,1,reported,legacy,False
+2018,4,Exchange Agreements,Exchange Agreements,permits_sector_2018.xlsx,41,refused,0,reported,legacy,False
+2018,4,Industry,Industry,permits_sector_2018.xlsx,42,refused,13,reported,legacy,False
+2018,4,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,43,refused,20,reported,legacy,False
+2018,4,Unknown Sector,None specified,permits_sector_2018.xlsx,44,refused,11,reported,legacy,False
+2018,4,Service Industry,Service Industry,permits_sector_2018.xlsx,45,refused,48,reported,legacy,False
+2018,4,Sport,Sport,permits_sector_2018.xlsx,46,refused,1,reported,legacy,False
+2018,5,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,48,refused,1,reported,legacy,False
+2018,5,Catering,Catering,permits_sector_2018.xlsx,49,refused,1,reported,legacy,False
+2018,5,Domestic,Domestic,permits_sector_2018.xlsx,50,refused,0,reported,legacy,False
+2018,5,Education,Education,permits_sector_2018.xlsx,51,refused,1,reported,legacy,False
+2018,5,Entertainment,Entertainment,permits_sector_2018.xlsx,52,refused,0,reported,legacy,False
+2018,5,Exchange Agreements,Exchange Agreements,permits_sector_2018.xlsx,53,refused,0,reported,legacy,False
+2018,5,Industry,Industry,permits_sector_2018.xlsx,54,refused,8,reported,legacy,False
+2018,5,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,55,refused,12,reported,legacy,False
+2018,5,Unknown Sector,None specified,permits_sector_2018.xlsx,56,refused,13,reported,legacy,False
+2018,5,Service Industry,Service Industry,permits_sector_2018.xlsx,57,refused,39,reported,legacy,False
+2018,5,Sport,Sport,permits_sector_2018.xlsx,58,refused,1,reported,legacy,False
+2018,6,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,60,refused,0,reported,legacy,False
+2018,6,Catering,Catering,permits_sector_2018.xlsx,61,refused,21,reported,legacy,False
+2018,6,Education,Education,permits_sector_2018.xlsx,62,refused,2,reported,legacy,False
+2018,6,Entertainment,Entertainment,permits_sector_2018.xlsx,63,refused,0,reported,legacy,False
+2018,6,Industry,Industry,permits_sector_2018.xlsx,64,refused,3,reported,legacy,False
+2018,6,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,65,refused,22,reported,legacy,False
+2018,6,Unknown Sector,None specified,permits_sector_2018.xlsx,66,refused,14,reported,legacy,False
+2018,6,Service Industry,Service Industry,permits_sector_2018.xlsx,67,refused,31,reported,legacy,False
+2018,6,Sport,Sport,permits_sector_2018.xlsx,68,refused,0,reported,legacy,False
+2018,7,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,70,refused,3,reported,legacy,False
+2018,7,Catering,Catering,permits_sector_2018.xlsx,71,refused,37,reported,legacy,False
+2018,7,Domestic,Domestic,permits_sector_2018.xlsx,72,refused,1,reported,legacy,False
+2018,7,Education,Education,permits_sector_2018.xlsx,73,refused,3,reported,legacy,False
+2018,7,Entertainment,Entertainment,permits_sector_2018.xlsx,74,refused,0,reported,legacy,False
+2018,7,Exchange Agreements,Exchange Agreements,permits_sector_2018.xlsx,75,refused,0,reported,legacy,False
+2018,7,Industry,Industry,permits_sector_2018.xlsx,76,refused,14,reported,legacy,False
+2018,7,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,77,refused,25,reported,legacy,False
+2018,7,Unknown Sector,None specified,permits_sector_2018.xlsx,78,refused,19,reported,legacy,False
+2018,7,Service Industry,Service Industry,permits_sector_2018.xlsx,79,refused,39,reported,legacy,False
+2018,7,Sport,Sport,permits_sector_2018.xlsx,80,refused,3,reported,legacy,False
+2018,8,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,82,refused,2,reported,legacy,False
+2018,8,Catering,Catering,permits_sector_2018.xlsx,83,refused,12,reported,legacy,False
+2018,8,Domestic,Domestic,permits_sector_2018.xlsx,84,refused,0,reported,legacy,False
+2018,8,Education,Education,permits_sector_2018.xlsx,85,refused,1,reported,legacy,False
+2018,8,Entertainment,Entertainment,permits_sector_2018.xlsx,86,refused,0,reported,legacy,False
+2018,8,Exchange Agreements,Exchange Agreements,permits_sector_2018.xlsx,87,refused,0,reported,legacy,False
+2018,8,Industry,Industry,permits_sector_2018.xlsx,88,refused,16,reported,legacy,False
+2018,8,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,89,refused,13,reported,legacy,False
+2018,8,Unknown Sector,None specified,permits_sector_2018.xlsx,90,refused,17,reported,legacy,False
+2018,8,Service Industry,Service Industry,permits_sector_2018.xlsx,91,refused,38,reported,legacy,False
+2018,8,Sport,Sport,permits_sector_2018.xlsx,92,refused,0,reported,legacy,False
+2018,9,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,94,refused,6,reported,legacy,False
+2018,9,Catering,Catering,permits_sector_2018.xlsx,95,refused,6,reported,legacy,False
+2018,9,Education,Education,permits_sector_2018.xlsx,96,refused,1,reported,legacy,False
+2018,9,Entertainment,Entertainment,permits_sector_2018.xlsx,97,refused,2,reported,legacy,False
+2018,9,Exchange Agreements,Exchange Agreements,permits_sector_2018.xlsx,98,refused,0,reported,legacy,False
+2018,9,Industry,Industry,permits_sector_2018.xlsx,99,refused,4,reported,legacy,False
+2018,9,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,100,refused,16,reported,legacy,False
+2018,9,Unknown Sector,None specified,permits_sector_2018.xlsx,101,refused,12,reported,legacy,False
+2018,9,Service Industry,Service Industry,permits_sector_2018.xlsx,102,refused,38,reported,legacy,False
+2018,9,Sport,Sport,permits_sector_2018.xlsx,103,refused,1,reported,legacy,False
+2018,10,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,105,refused,11,reported,legacy,False
+2018,10,Catering,Catering,permits_sector_2018.xlsx,106,refused,3,reported,legacy,False
+2018,10,Education,Education,permits_sector_2018.xlsx,107,refused,5,reported,legacy,False
+2018,10,Entertainment,Entertainment,permits_sector_2018.xlsx,108,refused,0,reported,legacy,False
+2018,10,Industry,Industry,permits_sector_2018.xlsx,109,refused,14,reported,legacy,False
+2018,10,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,110,refused,16,reported,legacy,False
+2018,10,Unknown Sector,None specified,permits_sector_2018.xlsx,111,refused,16,reported,legacy,False
+2018,10,Service Industry,Service Industry,permits_sector_2018.xlsx,112,refused,57,reported,legacy,False
+2018,10,Sport,Sport,permits_sector_2018.xlsx,113,refused,0,reported,legacy,False
+2018,11,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,115,refused,10,reported,legacy,False
+2018,11,Catering,Catering,permits_sector_2018.xlsx,116,refused,20,reported,legacy,False
+2018,11,Education,Education,permits_sector_2018.xlsx,117,refused,9,reported,legacy,False
+2018,11,Entertainment,Entertainment,permits_sector_2018.xlsx,118,refused,1,reported,legacy,False
+2018,11,Exchange Agreements,Exchange Agreements,permits_sector_2018.xlsx,119,refused,0,reported,legacy,False
+2018,11,Industry,Industry,permits_sector_2018.xlsx,120,refused,22,reported,legacy,False
+2018,11,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,121,refused,21,reported,legacy,False
+2018,11,Unknown Sector,None specified,permits_sector_2018.xlsx,122,refused,23,reported,legacy,False
+2018,11,Service Industry,Service Industry,permits_sector_2018.xlsx,123,refused,81,reported,legacy,False
+2018,11,Sport,Sport,permits_sector_2018.xlsx,124,refused,0,reported,legacy,False
+2018,12,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,126,refused,4,reported,legacy,False
+2018,12,Catering,Catering,permits_sector_2018.xlsx,127,refused,14,reported,legacy,False
+2018,12,Education,Education,permits_sector_2018.xlsx,128,refused,2,reported,legacy,False
+2018,12,Entertainment,Entertainment,permits_sector_2018.xlsx,129,refused,1,reported,legacy,False
+2018,12,Exchange Agreements,Exchange Agreements,permits_sector_2018.xlsx,130,refused,0,reported,legacy,False
+2018,12,Industry,Industry,permits_sector_2018.xlsx,131,refused,7,reported,legacy,False
+2018,12,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,132,refused,10,reported,legacy,False
+2018,12,Unknown Sector,None specified,permits_sector_2018.xlsx,133,refused,5,reported,legacy,False
+2018,12,Service Industry,Service Industry,permits_sector_2018.xlsx,134,refused,26,reported,legacy,False
+2018,12,Sport,Sport,permits_sector_2018.xlsx,135,refused,0,reported,legacy,False
+2019,1,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,5,refused,9,reported,legacy,False
+2019,1,Catering,Catering,permits_sector_2019.xlsx,6,refused,12,reported,legacy,False
+2019,1,Education,Education,permits_sector_2019.xlsx,7,refused,2,reported,legacy,False
+2019,1,Entertainment,Entertainment,permits_sector_2019.xlsx,8,refused,0,reported,legacy,False
+2019,1,Exchange Agreements,Exchange Agreements,permits_sector_2019.xlsx,9,refused,0,reported,legacy,False
+2019,1,Industry,Industry,permits_sector_2019.xlsx,10,refused,22,reported,legacy,False
+2019,1,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,11,refused,14,reported,legacy,False
+2019,1,Unknown Sector,None specified,permits_sector_2019.xlsx,12,refused,20,reported,legacy,False
+2019,1,Service Industry,Service Industry,permits_sector_2019.xlsx,13,refused,48,reported,legacy,False
+2019,1,Sport,Sport,permits_sector_2019.xlsx,14,refused,0,reported,legacy,False
+2019,2,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,16,refused,18,reported,legacy,False
+2019,2,Catering,Catering,permits_sector_2019.xlsx,17,refused,19,reported,legacy,False
+2019,2,Education,Education,permits_sector_2019.xlsx,18,refused,0,reported,legacy,False
+2019,2,Entertainment,Entertainment,permits_sector_2019.xlsx,19,refused,0,reported,legacy,False
+2019,2,Industry,Industry,permits_sector_2019.xlsx,20,refused,7,reported,legacy,False
+2019,2,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,21,refused,13,reported,legacy,False
+2019,2,Unknown Sector,None specified,permits_sector_2019.xlsx,22,refused,20,reported,legacy,False
+2019,2,Service Industry,Service Industry,permits_sector_2019.xlsx,23,refused,68,reported,legacy,False
+2019,2,Sport,Sport,permits_sector_2019.xlsx,24,refused,0,reported,legacy,False
+2019,3,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,26,refused,6,reported,legacy,False
+2019,3,Catering,Catering,permits_sector_2019.xlsx,27,refused,18,reported,legacy,False
+2019,3,Education,Education,permits_sector_2019.xlsx,28,refused,0,reported,legacy,False
+2019,3,Entertainment,Entertainment,permits_sector_2019.xlsx,29,refused,0,reported,legacy,False
+2019,3,Exchange Agreements,Exchange Agreements,permits_sector_2019.xlsx,30,refused,0,reported,legacy,False
+2019,3,Industry,Industry,permits_sector_2019.xlsx,31,refused,15,reported,legacy,False
+2019,3,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,32,refused,15,reported,legacy,False
+2019,3,Unknown Sector,None specified,permits_sector_2019.xlsx,33,refused,16,reported,legacy,False
+2019,3,Service Industry,Service Industry,permits_sector_2019.xlsx,34,refused,77,reported,legacy,False
+2019,3,Sport,Sport,permits_sector_2019.xlsx,35,refused,0,reported,legacy,False
+2019,4,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,37,refused,2,reported,legacy,False
+2019,4,Catering,Catering,permits_sector_2019.xlsx,38,refused,12,reported,legacy,False
+2019,4,Domestic,Domestic,permits_sector_2019.xlsx,39,refused,1,reported,legacy,False
+2019,4,Education,Education,permits_sector_2019.xlsx,40,refused,2,reported,legacy,False
+2019,4,Entertainment,Entertainment,permits_sector_2019.xlsx,41,refused,0,reported,legacy,False
+2019,4,Industry,Industry,permits_sector_2019.xlsx,42,refused,12,reported,legacy,False
+2019,4,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,43,refused,6,reported,legacy,False
+2019,4,Unknown Sector,None specified,permits_sector_2019.xlsx,44,refused,12,reported,legacy,False
+2019,4,Service Industry,Service Industry,permits_sector_2019.xlsx,45,refused,29,reported,legacy,False
+2019,4,Sport,Sport,permits_sector_2019.xlsx,46,refused,0,reported,legacy,False
+2019,5,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,48,refused,11,reported,legacy,True
+2019,5,Catering,Catering,permits_sector_2019.xlsx,49,refused,15,reported,legacy,True
+2019,5,Education,Education,permits_sector_2019.xlsx,50,refused,0,reported,legacy,True
+2019,5,Entertainment,Entertainment,permits_sector_2019.xlsx,51,refused,0,reported,legacy,True
+2019,5,Industry,Industry,permits_sector_2019.xlsx,52,refused,14,reported,legacy,True
+2019,5,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,53,refused,7,reported,legacy,True
+2019,5,Unknown Sector,None specified,permits_sector_2019.xlsx,54,refused,5,reported,legacy,True
+2019,5,Service Industry,Service Industry,permits_sector_2019.xlsx,55,refused,48,reported,legacy,True
+2019,5,Sport,Sport,permits_sector_2019.xlsx,56,refused,0,reported,legacy,True
+2019,6,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,58,refused,11,reported,legacy,False
+2019,6,Catering,Catering,permits_sector_2019.xlsx,59,refused,4,reported,legacy,False
+2019,6,Education,Education,permits_sector_2019.xlsx,60,refused,4,reported,legacy,False
+2019,6,Entertainment,Entertainment,permits_sector_2019.xlsx,61,refused,1,reported,legacy,False
+2019,6,Industry,Industry,permits_sector_2019.xlsx,62,refused,5,reported,legacy,False
+2019,6,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,63,refused,12,reported,legacy,False
+2019,6,Unknown Sector,None specified,permits_sector_2019.xlsx,64,refused,9,reported,legacy,False
+2019,6,Service Industry,Service Industry,permits_sector_2019.xlsx,65,refused,30,reported,legacy,False
+2019,6,Sport,Sport,permits_sector_2019.xlsx,66,refused,0,reported,legacy,False
+2019,7,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,68,refused,5,reported,legacy,False
+2019,7,Catering,Catering,permits_sector_2019.xlsx,69,refused,8,reported,legacy,False
+2019,7,Education,Education,permits_sector_2019.xlsx,70,refused,0,reported,legacy,False
+2019,7,Entertainment,Entertainment,permits_sector_2019.xlsx,71,refused,0,reported,legacy,False
+2019,7,Exchange Agreements,Exchange Agreements,permits_sector_2019.xlsx,72,refused,0,reported,legacy,False
+2019,7,Industry,Industry,permits_sector_2019.xlsx,73,refused,11,reported,legacy,False
+2019,7,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,74,refused,13,reported,legacy,False
+2019,7,Unknown Sector,None specified,permits_sector_2019.xlsx,75,refused,14,reported,legacy,False
+2019,7,Service Industry,Service Industry,permits_sector_2019.xlsx,76,refused,57,reported,legacy,False
+2019,7,Sport,Sport,permits_sector_2019.xlsx,77,refused,0,reported,legacy,False
+2019,8,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,79,refused,6,reported,legacy,False
+2019,8,Catering,Catering,permits_sector_2019.xlsx,80,refused,11,reported,legacy,False
+2019,8,Education,Education,permits_sector_2019.xlsx,81,refused,2,reported,legacy,False
+2019,8,Entertainment,Entertainment,permits_sector_2019.xlsx,82,refused,0,reported,legacy,False
+2019,8,Exchange Agreements,Exchange Agreements,permits_sector_2019.xlsx,83,refused,0,reported,legacy,False
+2019,8,Industry,Industry,permits_sector_2019.xlsx,84,refused,16,reported,legacy,False
+2019,8,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,85,refused,6,reported,legacy,False
+2019,8,Unknown Sector,None specified,permits_sector_2019.xlsx,86,refused,10,reported,legacy,False
+2019,8,Service Industry,Service Industry,permits_sector_2019.xlsx,87,refused,58,reported,legacy,False
+2019,8,Sport,Sport,permits_sector_2019.xlsx,88,refused,0,reported,legacy,False
+2019,9,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,90,refused,41,reported,legacy,False
+2019,9,Catering,Catering,permits_sector_2019.xlsx,91,refused,17,reported,legacy,False
+2019,9,Domestic,Domestic,permits_sector_2019.xlsx,92,refused,0,reported,legacy,False
+2019,9,Education,Education,permits_sector_2019.xlsx,93,refused,5,reported,legacy,False
+2019,9,Entertainment,Entertainment,permits_sector_2019.xlsx,94,refused,2,reported,legacy,False
+2019,9,Industry,Industry,permits_sector_2019.xlsx,95,refused,25,reported,legacy,False
+2019,9,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,96,refused,9,reported,legacy,False
+2019,9,Unknown Sector,None specified,permits_sector_2019.xlsx,97,refused,13,reported,legacy,False
+2019,9,Service Industry,Service Industry,permits_sector_2019.xlsx,98,refused,74,reported,legacy,False
+2019,9,Sport,Sport,permits_sector_2019.xlsx,99,refused,0,reported,legacy,False
+2019,10,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,101,refused,6,reported,legacy,False
+2019,10,Catering,Catering,permits_sector_2019.xlsx,102,refused,17,reported,legacy,False
+2019,10,Domestic,Domestic,permits_sector_2019.xlsx,103,refused,1,reported,legacy,False
+2019,10,Education,Education,permits_sector_2019.xlsx,104,refused,3,reported,legacy,False
+2019,10,Entertainment,Entertainment,permits_sector_2019.xlsx,105,refused,1,reported,legacy,False
+2019,10,Industry,Industry,permits_sector_2019.xlsx,106,refused,29,reported,legacy,False
+2019,10,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,107,refused,14,reported,legacy,False
+2019,10,Unknown Sector,None specified,permits_sector_2019.xlsx,108,refused,17,reported,legacy,False
+2019,10,Service Industry,Service Industry,permits_sector_2019.xlsx,109,refused,56,reported,legacy,False
+2019,10,Sport,Sport,permits_sector_2019.xlsx,110,refused,3,reported,legacy,False
+2019,11,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,112,refused,4,reported,legacy,False
+2019,11,Catering,Catering,permits_sector_2019.xlsx,113,refused,11,reported,legacy,False
+2019,11,Domestic,Domestic,permits_sector_2019.xlsx,114,refused,1,reported,legacy,False
+2019,11,Education,Education,permits_sector_2019.xlsx,115,refused,5,reported,legacy,False
+2019,11,Entertainment,Entertainment,permits_sector_2019.xlsx,116,refused,0,reported,legacy,False
+2019,11,Exchange Agreements,Exchange Agreements,permits_sector_2019.xlsx,117,refused,0,reported,legacy,False
+2019,11,Industry,Industry,permits_sector_2019.xlsx,118,refused,20,reported,legacy,False
+2019,11,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,119,refused,10,reported,legacy,False
+2019,11,Unknown Sector,None specified,permits_sector_2019.xlsx,120,refused,12,reported,legacy,False
+2019,11,Service Industry,Service Industry,permits_sector_2019.xlsx,121,refused,67,reported,legacy,False
+2019,11,Sport,Sport,permits_sector_2019.xlsx,122,refused,1,reported,legacy,False
+2019,12,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,124,refused,2,reported,legacy,False
+2019,12,Catering,Catering,permits_sector_2019.xlsx,125,refused,7,reported,legacy,False
+2019,12,Education,Education,permits_sector_2019.xlsx,126,refused,1,reported,legacy,False
+2019,12,Entertainment,Entertainment,permits_sector_2019.xlsx,127,refused,1,reported,legacy,False
+2019,12,Exchange Agreements,Exchange Agreements,permits_sector_2019.xlsx,128,refused,0,reported,legacy,False
+2019,12,Industry,Industry,permits_sector_2019.xlsx,129,refused,13,reported,legacy,False
+2019,12,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,130,refused,4,reported,legacy,False
+2019,12,Unknown Sector,None specified,permits_sector_2019.xlsx,131,refused,0,reported,legacy,False
+2019,12,Service Industry,Service Industry,permits_sector_2019.xlsx,132,refused,32,reported,legacy,False
+2019,12,Sport,Sport,permits_sector_2019.xlsx,133,refused,2,reported,legacy,False
+2017,1,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,4,withdrawn,0,reported,legacy,True
+2017,1,Catering,Catering,permits_sector_2017.xlsx,5,withdrawn,1,reported,legacy,True
+2017,1,Education,Education,permits_sector_2017.xlsx,6,withdrawn,0,reported,legacy,True
+2017,1,Industry,Industry,permits_sector_2017.xlsx,7,withdrawn,0,reported,legacy,True
+2017,1,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,8,withdrawn,20,reported,legacy,True
+2017,1,Unknown Sector,None specified,permits_sector_2017.xlsx,9,withdrawn,1,reported,legacy,True
+2017,1,Service Industry,Service Industry,permits_sector_2017.xlsx,10,withdrawn,5,reported,legacy,True
+2017,2,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,12,withdrawn,0,reported,legacy,False
+2017,2,Catering,Catering,permits_sector_2017.xlsx,13,withdrawn,0,reported,legacy,False
+2017,2,Domestic,Domestic,permits_sector_2017.xlsx,14,withdrawn,0,reported,legacy,False
+2017,2,Education,Education,permits_sector_2017.xlsx,15,withdrawn,0,reported,legacy,False
+2017,2,Entertainment,Entertainment,permits_sector_2017.xlsx,16,withdrawn,0,reported,legacy,False
+2017,2,Exchange Agreements,Exchange Agreements,permits_sector_2017.xlsx,17,withdrawn,0,reported,legacy,False
+2017,2,Industry,Industry,permits_sector_2017.xlsx,18,withdrawn,6,reported,legacy,False
+2017,2,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,19,withdrawn,11,reported,legacy,False
+2017,2,Unknown Sector,None specified,permits_sector_2017.xlsx,20,withdrawn,3,reported,legacy,False
+2017,2,Service Industry,Service Industry,permits_sector_2017.xlsx,21,withdrawn,16,reported,legacy,False
+2017,2,Sport,Sport,permits_sector_2017.xlsx,22,withdrawn,0,reported,legacy,False
+2017,3,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,24,withdrawn,0,reported,legacy,False
+2017,3,Catering,Catering,permits_sector_2017.xlsx,25,withdrawn,0,reported,legacy,False
+2017,3,Domestic,Domestic,permits_sector_2017.xlsx,26,withdrawn,1,reported,legacy,False
+2017,3,Education,Education,permits_sector_2017.xlsx,27,withdrawn,1,reported,legacy,False
+2017,3,Entertainment,Entertainment,permits_sector_2017.xlsx,28,withdrawn,0,reported,legacy,False
+2017,3,Industry,Industry,permits_sector_2017.xlsx,29,withdrawn,3,reported,legacy,False
+2017,3,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,30,withdrawn,10,reported,legacy,False
+2017,3,Unknown Sector,None specified,permits_sector_2017.xlsx,31,withdrawn,1,reported,legacy,False
+2017,3,Service Industry,Service Industry,permits_sector_2017.xlsx,32,withdrawn,10,reported,legacy,False
+2017,3,Sport,Sport,permits_sector_2017.xlsx,33,withdrawn,0,reported,legacy,False
+2017,4,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,35,withdrawn,0,reported,legacy,False
+2017,4,Catering,Catering,permits_sector_2017.xlsx,36,withdrawn,0,reported,legacy,False
+2017,4,Domestic,Domestic,permits_sector_2017.xlsx,37,withdrawn,0,reported,legacy,False
+2017,4,Education,Education,permits_sector_2017.xlsx,38,withdrawn,0,reported,legacy,False
+2017,4,Entertainment,Entertainment,permits_sector_2017.xlsx,39,withdrawn,0,reported,legacy,False
+2017,4,Industry,Industry,permits_sector_2017.xlsx,40,withdrawn,2,reported,legacy,False
+2017,4,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,41,withdrawn,7,reported,legacy,False
+2017,4,Unknown Sector,None specified,permits_sector_2017.xlsx,42,withdrawn,3,reported,legacy,False
+2017,4,Service Industry,Service Industry,permits_sector_2017.xlsx,43,withdrawn,4,reported,legacy,False
+2017,4,Sport,Sport,permits_sector_2017.xlsx,44,withdrawn,0,reported,legacy,False
+2017,5,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,46,withdrawn,0,reported,legacy,False
+2017,5,Catering,Catering,permits_sector_2017.xlsx,47,withdrawn,1,reported,legacy,False
+2017,5,Domestic,Domestic,permits_sector_2017.xlsx,48,withdrawn,0,reported,legacy,False
+2017,5,Education,Education,permits_sector_2017.xlsx,49,withdrawn,0,reported,legacy,False
+2017,5,Entertainment,Entertainment,permits_sector_2017.xlsx,50,withdrawn,0,reported,legacy,False
+2017,5,Industry,Industry,permits_sector_2017.xlsx,51,withdrawn,2,reported,legacy,False
+2017,5,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,52,withdrawn,23,reported,legacy,False
+2017,5,Unknown Sector,None specified,permits_sector_2017.xlsx,53,withdrawn,3,reported,legacy,False
+2017,5,Service Industry,Service Industry,permits_sector_2017.xlsx,54,withdrawn,5,reported,legacy,False
+2017,5,Sport,Sport,permits_sector_2017.xlsx,55,withdrawn,0,reported,legacy,False
+2017,6,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,57,withdrawn,0,reported,legacy,False
+2017,6,Catering,Catering,permits_sector_2017.xlsx,58,withdrawn,0,reported,legacy,False
+2017,6,Education,Education,permits_sector_2017.xlsx,59,withdrawn,0,reported,legacy,False
+2017,6,Entertainment,Entertainment,permits_sector_2017.xlsx,60,withdrawn,0,reported,legacy,False
+2017,6,Exchange Agreements,Exchange Agreements,permits_sector_2017.xlsx,61,withdrawn,0,reported,legacy,False
+2017,6,Industry,Industry,permits_sector_2017.xlsx,62,withdrawn,2,reported,legacy,False
+2017,6,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,63,withdrawn,26,reported,legacy,False
+2017,6,Unknown Sector,None specified,permits_sector_2017.xlsx,64,withdrawn,1,reported,legacy,False
+2017,6,Service Industry,Service Industry,permits_sector_2017.xlsx,65,withdrawn,8,reported,legacy,False
+2017,6,Sport,Sport,permits_sector_2017.xlsx,66,withdrawn,0,reported,legacy,False
+2017,7,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,68,withdrawn,0,reported,legacy,False
+2017,7,Catering,Catering,permits_sector_2017.xlsx,69,withdrawn,2,reported,legacy,False
+2017,7,Education,Education,permits_sector_2017.xlsx,70,withdrawn,0,reported,legacy,False
+2017,7,Entertainment,Entertainment,permits_sector_2017.xlsx,71,withdrawn,0,reported,legacy,False
+2017,7,Exchange Agreements,Exchange Agreements,permits_sector_2017.xlsx,72,withdrawn,0,reported,legacy,False
+2017,7,Industry,Industry,permits_sector_2017.xlsx,73,withdrawn,0,reported,legacy,False
+2017,7,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,74,withdrawn,15,reported,legacy,False
+2017,7,Unknown Sector,None specified,permits_sector_2017.xlsx,75,withdrawn,4,reported,legacy,False
+2017,7,Service Industry,Service Industry,permits_sector_2017.xlsx,76,withdrawn,5,reported,legacy,False
+2017,7,Sport,Sport,permits_sector_2017.xlsx,77,withdrawn,0,reported,legacy,False
+2017,8,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,79,withdrawn,0,reported,legacy,False
+2017,8,Catering,Catering,permits_sector_2017.xlsx,80,withdrawn,2,reported,legacy,False
+2017,8,Education,Education,permits_sector_2017.xlsx,81,withdrawn,0,reported,legacy,False
+2017,8,Entertainment,Entertainment,permits_sector_2017.xlsx,82,withdrawn,0,reported,legacy,False
+2017,8,Exchange Agreements,Exchange Agreements,permits_sector_2017.xlsx,83,withdrawn,0,reported,legacy,False
+2017,8,Industry,Industry,permits_sector_2017.xlsx,84,withdrawn,6,reported,legacy,False
+2017,8,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,85,withdrawn,5,reported,legacy,False
+2017,8,Unknown Sector,None specified,permits_sector_2017.xlsx,86,withdrawn,2,reported,legacy,False
+2017,8,Service Industry,Service Industry,permits_sector_2017.xlsx,87,withdrawn,11,reported,legacy,False
+2017,8,Sport,Sport,permits_sector_2017.xlsx,88,withdrawn,0,reported,legacy,False
+2017,9,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,90,withdrawn,6,reported,legacy,False
+2017,9,Catering,Catering,permits_sector_2017.xlsx,91,withdrawn,1,reported,legacy,False
+2017,9,Education,Education,permits_sector_2017.xlsx,92,withdrawn,0,reported,legacy,False
+2017,9,Entertainment,Entertainment,permits_sector_2017.xlsx,93,withdrawn,0,reported,legacy,False
+2017,9,Exchange Agreements,Exchange Agreements,permits_sector_2017.xlsx,94,withdrawn,0,reported,legacy,False
+2017,9,Industry,Industry,permits_sector_2017.xlsx,95,withdrawn,2,reported,legacy,False
+2017,9,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,96,withdrawn,3,reported,legacy,False
+2017,9,Unknown Sector,None specified,permits_sector_2017.xlsx,97,withdrawn,1,reported,legacy,False
+2017,9,Service Industry,Service Industry,permits_sector_2017.xlsx,98,withdrawn,10,reported,legacy,False
+2017,9,Sport,Sport,permits_sector_2017.xlsx,99,withdrawn,0,reported,legacy,False
+2017,10,Catering,Catering,permits_sector_2017.xlsx,101,withdrawn,2,reported,legacy,True
+2017,10,Education,Education,permits_sector_2017.xlsx,102,withdrawn,2,reported,legacy,True
+2017,10,Entertainment,Entertainment,permits_sector_2017.xlsx,103,withdrawn,1,reported,legacy,True
+2017,10,Exchange Agreements,Exchange Agreements,permits_sector_2017.xlsx,104,withdrawn,0,reported,legacy,True
+2017,10,Industry,Industry,permits_sector_2017.xlsx,105,withdrawn,0,reported,legacy,True
+2017,10,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,106,withdrawn,2,reported,legacy,True
+2017,10,Unknown Sector,None specified,permits_sector_2017.xlsx,107,withdrawn,4,reported,legacy,True
+2017,10,Service Industry,Service Industry,permits_sector_2017.xlsx,108,withdrawn,0,reported,legacy,True
+2017,10,Sport,Sport,permits_sector_2017.xlsx,109,withdrawn,14,reported,legacy,True
+2017,11,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,111,withdrawn,0,reported,legacy,False
+2017,11,Catering,Catering,permits_sector_2017.xlsx,112,withdrawn,0,reported,legacy,False
+2017,11,Education,Education,permits_sector_2017.xlsx,113,withdrawn,0,reported,legacy,False
+2017,11,Entertainment,Entertainment,permits_sector_2017.xlsx,114,withdrawn,0,reported,legacy,False
+2017,11,Exchange Agreements,Exchange Agreements,permits_sector_2017.xlsx,115,withdrawn,0,reported,legacy,False
+2017,11,Industry,Industry,permits_sector_2017.xlsx,116,withdrawn,1,reported,legacy,False
+2017,11,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,117,withdrawn,11,reported,legacy,False
+2017,11,Unknown Sector,None specified,permits_sector_2017.xlsx,118,withdrawn,1,reported,legacy,False
+2017,11,Service Industry,Service Industry,permits_sector_2017.xlsx,119,withdrawn,13,reported,legacy,False
+2017,11,Sport,Sport,permits_sector_2017.xlsx,120,withdrawn,0,reported,legacy,False
+2017,12,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2017.xlsx,122,withdrawn,1,reported,legacy,False
+2017,12,Catering,Catering,permits_sector_2017.xlsx,123,withdrawn,0,reported,legacy,False
+2017,12,Domestic,Domestic,permits_sector_2017.xlsx,124,withdrawn,0,reported,legacy,False
+2017,12,Education,Education,permits_sector_2017.xlsx,125,withdrawn,0,reported,legacy,False
+2017,12,Entertainment,Entertainment,permits_sector_2017.xlsx,126,withdrawn,0,reported,legacy,False
+2017,12,Exchange Agreements,Exchange Agreements,permits_sector_2017.xlsx,127,withdrawn,0,reported,legacy,False
+2017,12,Industry,Industry,permits_sector_2017.xlsx,128,withdrawn,0,reported,legacy,False
+2017,12,Medical & Nursing,Medical & Nursing,permits_sector_2017.xlsx,129,withdrawn,8,reported,legacy,False
+2017,12,Unknown Sector,None specified,permits_sector_2017.xlsx,130,withdrawn,4,reported,legacy,False
+2017,12,Service Industry,Service Industry,permits_sector_2017.xlsx,131,withdrawn,4,reported,legacy,False
+2017,12,Sport,Sport,permits_sector_2017.xlsx,132,withdrawn,1,reported,legacy,False
+2018,1,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,4,withdrawn,1,reported,legacy,False
+2018,1,Catering,Catering,permits_sector_2018.xlsx,5,withdrawn,0,reported,legacy,False
+2018,1,Domestic,Domestic,permits_sector_2018.xlsx,6,withdrawn,0,reported,legacy,False
+2018,1,Education,Education,permits_sector_2018.xlsx,7,withdrawn,0,reported,legacy,False
+2018,1,Entertainment,Entertainment,permits_sector_2018.xlsx,8,withdrawn,0,reported,legacy,False
+2018,1,Industry,Industry,permits_sector_2018.xlsx,9,withdrawn,3,reported,legacy,False
+2018,1,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,10,withdrawn,9,reported,legacy,False
+2018,1,Unknown Sector,None specified,permits_sector_2018.xlsx,11,withdrawn,0,reported,legacy,False
+2018,1,Service Industry,Service Industry,permits_sector_2018.xlsx,12,withdrawn,7,reported,legacy,False
+2018,1,Sport,Sport,permits_sector_2018.xlsx,13,withdrawn,1,reported,legacy,False
+2018,2,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,15,withdrawn,0,reported,legacy,False
+2018,2,Catering,Catering,permits_sector_2018.xlsx,16,withdrawn,0,reported,legacy,False
+2018,2,Education,Education,permits_sector_2018.xlsx,17,withdrawn,1,reported,legacy,False
+2018,2,Entertainment,Entertainment,permits_sector_2018.xlsx,18,withdrawn,0,reported,legacy,False
+2018,2,Exchange Agreements,Exchange Agreements,permits_sector_2018.xlsx,19,withdrawn,0,reported,legacy,False
+2018,2,Industry,Industry,permits_sector_2018.xlsx,20,withdrawn,1,reported,legacy,False
+2018,2,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,21,withdrawn,3,reported,legacy,False
+2018,2,Unknown Sector,None specified,permits_sector_2018.xlsx,22,withdrawn,1,reported,legacy,False
+2018,2,Service Industry,Service Industry,permits_sector_2018.xlsx,23,withdrawn,6,reported,legacy,False
+2018,2,Sport,Sport,permits_sector_2018.xlsx,24,withdrawn,1,reported,legacy,False
+2018,3,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,26,withdrawn,0,reported,legacy,False
+2018,3,Catering,Catering,permits_sector_2018.xlsx,27,withdrawn,0,reported,legacy,False
+2018,3,Domestic,Domestic,permits_sector_2018.xlsx,28,withdrawn,0,reported,legacy,False
+2018,3,Education,Education,permits_sector_2018.xlsx,29,withdrawn,2,reported,legacy,False
+2018,3,Entertainment,Entertainment,permits_sector_2018.xlsx,30,withdrawn,0,reported,legacy,False
+2018,3,Industry,Industry,permits_sector_2018.xlsx,31,withdrawn,0,reported,legacy,False
+2018,3,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,32,withdrawn,4,reported,legacy,False
+2018,3,Unknown Sector,None specified,permits_sector_2018.xlsx,33,withdrawn,0,reported,legacy,False
+2018,3,Service Industry,Service Industry,permits_sector_2018.xlsx,34,withdrawn,3,reported,legacy,False
+2018,3,Sport,Sport,permits_sector_2018.xlsx,35,withdrawn,0,reported,legacy,False
+2018,4,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,37,withdrawn,0,reported,legacy,False
+2018,4,Catering,Catering,permits_sector_2018.xlsx,38,withdrawn,0,reported,legacy,False
+2018,4,Education,Education,permits_sector_2018.xlsx,39,withdrawn,0,reported,legacy,False
+2018,4,Entertainment,Entertainment,permits_sector_2018.xlsx,40,withdrawn,0,reported,legacy,False
+2018,4,Exchange Agreements,Exchange Agreements,permits_sector_2018.xlsx,41,withdrawn,0,reported,legacy,False
+2018,4,Industry,Industry,permits_sector_2018.xlsx,42,withdrawn,1,reported,legacy,False
+2018,4,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,43,withdrawn,10,reported,legacy,False
+2018,4,Unknown Sector,None specified,permits_sector_2018.xlsx,44,withdrawn,1,reported,legacy,False
+2018,4,Service Industry,Service Industry,permits_sector_2018.xlsx,45,withdrawn,13,reported,legacy,False
+2018,4,Sport,Sport,permits_sector_2018.xlsx,46,withdrawn,0,reported,legacy,False
+2018,5,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,48,withdrawn,0,reported,legacy,False
+2018,5,Catering,Catering,permits_sector_2018.xlsx,49,withdrawn,2,reported,legacy,False
+2018,5,Domestic,Domestic,permits_sector_2018.xlsx,50,withdrawn,0,reported,legacy,False
+2018,5,Education,Education,permits_sector_2018.xlsx,51,withdrawn,0,reported,legacy,False
+2018,5,Entertainment,Entertainment,permits_sector_2018.xlsx,52,withdrawn,0,reported,legacy,False
+2018,5,Exchange Agreements,Exchange Agreements,permits_sector_2018.xlsx,53,withdrawn,0,reported,legacy,False
+2018,5,Industry,Industry,permits_sector_2018.xlsx,54,withdrawn,1,reported,legacy,False
+2018,5,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,55,withdrawn,20,reported,legacy,False
+2018,5,Unknown Sector,None specified,permits_sector_2018.xlsx,56,withdrawn,3,reported,legacy,False
+2018,5,Service Industry,Service Industry,permits_sector_2018.xlsx,57,withdrawn,14,reported,legacy,False
+2018,5,Sport,Sport,permits_sector_2018.xlsx,58,withdrawn,0,reported,legacy,False
+2018,6,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,60,withdrawn,0,reported,legacy,False
+2018,6,Catering,Catering,permits_sector_2018.xlsx,61,withdrawn,2,reported,legacy,False
+2018,6,Education,Education,permits_sector_2018.xlsx,62,withdrawn,0,reported,legacy,False
+2018,6,Entertainment,Entertainment,permits_sector_2018.xlsx,63,withdrawn,0,reported,legacy,False
+2018,6,Industry,Industry,permits_sector_2018.xlsx,64,withdrawn,1,reported,legacy,False
+2018,6,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,65,withdrawn,52,reported,legacy,False
+2018,6,Unknown Sector,None specified,permits_sector_2018.xlsx,66,withdrawn,7,reported,legacy,False
+2018,6,Service Industry,Service Industry,permits_sector_2018.xlsx,67,withdrawn,12,reported,legacy,False
+2018,6,Sport,Sport,permits_sector_2018.xlsx,68,withdrawn,0,reported,legacy,False
+2018,7,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,70,withdrawn,0,reported,legacy,False
+2018,7,Catering,Catering,permits_sector_2018.xlsx,71,withdrawn,4,reported,legacy,False
+2018,7,Domestic,Domestic,permits_sector_2018.xlsx,72,withdrawn,0,reported,legacy,False
+2018,7,Education,Education,permits_sector_2018.xlsx,73,withdrawn,0,reported,legacy,False
+2018,7,Entertainment,Entertainment,permits_sector_2018.xlsx,74,withdrawn,0,reported,legacy,False
+2018,7,Exchange Agreements,Exchange Agreements,permits_sector_2018.xlsx,75,withdrawn,0,reported,legacy,False
+2018,7,Industry,Industry,permits_sector_2018.xlsx,76,withdrawn,6,reported,legacy,False
+2018,7,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,77,withdrawn,15,reported,legacy,False
+2018,7,Unknown Sector,None specified,permits_sector_2018.xlsx,78,withdrawn,3,reported,legacy,False
+2018,7,Service Industry,Service Industry,permits_sector_2018.xlsx,79,withdrawn,19,reported,legacy,False
+2018,7,Sport,Sport,permits_sector_2018.xlsx,80,withdrawn,0,reported,legacy,False
+2018,8,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,82,withdrawn,0,reported,legacy,False
+2018,8,Catering,Catering,permits_sector_2018.xlsx,83,withdrawn,2,reported,legacy,False
+2018,8,Domestic,Domestic,permits_sector_2018.xlsx,84,withdrawn,0,reported,legacy,False
+2018,8,Education,Education,permits_sector_2018.xlsx,85,withdrawn,5,reported,legacy,False
+2018,8,Entertainment,Entertainment,permits_sector_2018.xlsx,86,withdrawn,1,reported,legacy,False
+2018,8,Exchange Agreements,Exchange Agreements,permits_sector_2018.xlsx,87,withdrawn,0,reported,legacy,False
+2018,8,Industry,Industry,permits_sector_2018.xlsx,88,withdrawn,16,reported,legacy,False
+2018,8,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,89,withdrawn,7,reported,legacy,False
+2018,8,Unknown Sector,None specified,permits_sector_2018.xlsx,90,withdrawn,10,reported,legacy,False
+2018,8,Service Industry,Service Industry,permits_sector_2018.xlsx,91,withdrawn,36,reported,legacy,False
+2018,8,Sport,Sport,permits_sector_2018.xlsx,92,withdrawn,3,reported,legacy,False
+2018,9,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,94,withdrawn,0,reported,legacy,False
+2018,9,Catering,Catering,permits_sector_2018.xlsx,95,withdrawn,3,reported,legacy,False
+2018,9,Education,Education,permits_sector_2018.xlsx,96,withdrawn,1,reported,legacy,False
+2018,9,Entertainment,Entertainment,permits_sector_2018.xlsx,97,withdrawn,0,reported,legacy,False
+2018,9,Exchange Agreements,Exchange Agreements,permits_sector_2018.xlsx,98,withdrawn,0,reported,legacy,False
+2018,9,Industry,Industry,permits_sector_2018.xlsx,99,withdrawn,1,reported,legacy,False
+2018,9,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,100,withdrawn,7,reported,legacy,False
+2018,9,Unknown Sector,None specified,permits_sector_2018.xlsx,101,withdrawn,6,reported,legacy,False
+2018,9,Service Industry,Service Industry,permits_sector_2018.xlsx,102,withdrawn,13,reported,legacy,False
+2018,9,Sport,Sport,permits_sector_2018.xlsx,103,withdrawn,0,reported,legacy,False
+2018,10,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,105,withdrawn,4,reported,legacy,False
+2018,10,Catering,Catering,permits_sector_2018.xlsx,106,withdrawn,3,reported,legacy,False
+2018,10,Education,Education,permits_sector_2018.xlsx,107,withdrawn,4,reported,legacy,False
+2018,10,Entertainment,Entertainment,permits_sector_2018.xlsx,108,withdrawn,0,reported,legacy,False
+2018,10,Industry,Industry,permits_sector_2018.xlsx,109,withdrawn,5,reported,legacy,False
+2018,10,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,110,withdrawn,16,reported,legacy,False
+2018,10,Unknown Sector,None specified,permits_sector_2018.xlsx,111,withdrawn,15,reported,legacy,False
+2018,10,Service Industry,Service Industry,permits_sector_2018.xlsx,112,withdrawn,25,reported,legacy,False
+2018,10,Sport,Sport,permits_sector_2018.xlsx,113,withdrawn,2,reported,legacy,False
+2018,11,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,115,withdrawn,1,reported,legacy,False
+2018,11,Catering,Catering,permits_sector_2018.xlsx,116,withdrawn,1,reported,legacy,False
+2018,11,Education,Education,permits_sector_2018.xlsx,117,withdrawn,1,reported,legacy,False
+2018,11,Entertainment,Entertainment,permits_sector_2018.xlsx,118,withdrawn,0,reported,legacy,False
+2018,11,Exchange Agreements,Exchange Agreements,permits_sector_2018.xlsx,119,withdrawn,0,reported,legacy,False
+2018,11,Industry,Industry,permits_sector_2018.xlsx,120,withdrawn,6,reported,legacy,False
+2018,11,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,121,withdrawn,25,reported,legacy,False
+2018,11,Unknown Sector,None specified,permits_sector_2018.xlsx,122,withdrawn,10,reported,legacy,False
+2018,11,Service Industry,Service Industry,permits_sector_2018.xlsx,123,withdrawn,26,reported,legacy,False
+2018,11,Sport,Sport,permits_sector_2018.xlsx,124,withdrawn,0,reported,legacy,False
+2018,12,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2018.xlsx,126,withdrawn,14,reported,legacy,False
+2018,12,Catering,Catering,permits_sector_2018.xlsx,127,withdrawn,0,reported,legacy,False
+2018,12,Education,Education,permits_sector_2018.xlsx,128,withdrawn,0,reported,legacy,False
+2018,12,Entertainment,Entertainment,permits_sector_2018.xlsx,129,withdrawn,0,reported,legacy,False
+2018,12,Exchange Agreements,Exchange Agreements,permits_sector_2018.xlsx,130,withdrawn,0,reported,legacy,False
+2018,12,Industry,Industry,permits_sector_2018.xlsx,131,withdrawn,5,reported,legacy,False
+2018,12,Medical & Nursing,Medical & Nursing,permits_sector_2018.xlsx,132,withdrawn,18,reported,legacy,False
+2018,12,Unknown Sector,None specified,permits_sector_2018.xlsx,133,withdrawn,3,reported,legacy,False
+2018,12,Service Industry,Service Industry,permits_sector_2018.xlsx,134,withdrawn,19,reported,legacy,False
+2018,12,Sport,Sport,permits_sector_2018.xlsx,135,withdrawn,0,reported,legacy,False
+2019,1,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,5,withdrawn,5,reported,legacy,False
+2019,1,Catering,Catering,permits_sector_2019.xlsx,6,withdrawn,0,reported,legacy,False
+2019,1,Education,Education,permits_sector_2019.xlsx,7,withdrawn,2,reported,legacy,False
+2019,1,Entertainment,Entertainment,permits_sector_2019.xlsx,8,withdrawn,0,reported,legacy,False
+2019,1,Exchange Agreements,Exchange Agreements,permits_sector_2019.xlsx,9,withdrawn,0,reported,legacy,False
+2019,1,Industry,Industry,permits_sector_2019.xlsx,10,withdrawn,3,reported,legacy,False
+2019,1,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,11,withdrawn,17,reported,legacy,False
+2019,1,Unknown Sector,None specified,permits_sector_2019.xlsx,12,withdrawn,11,reported,legacy,False
+2019,1,Service Industry,Service Industry,permits_sector_2019.xlsx,13,withdrawn,15,reported,legacy,False
+2019,1,Sport,Sport,permits_sector_2019.xlsx,14,withdrawn,0,reported,legacy,False
+2019,2,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,16,withdrawn,9,reported,legacy,False
+2019,2,Catering,Catering,permits_sector_2019.xlsx,17,withdrawn,1,reported,legacy,False
+2019,2,Education,Education,permits_sector_2019.xlsx,18,withdrawn,0,reported,legacy,False
+2019,2,Entertainment,Entertainment,permits_sector_2019.xlsx,19,withdrawn,2,reported,legacy,False
+2019,2,Industry,Industry,permits_sector_2019.xlsx,20,withdrawn,5,reported,legacy,False
+2019,2,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,21,withdrawn,11,reported,legacy,False
+2019,2,Unknown Sector,None specified,permits_sector_2019.xlsx,22,withdrawn,5,reported,legacy,False
+2019,2,Service Industry,Service Industry,permits_sector_2019.xlsx,23,withdrawn,19,reported,legacy,False
+2019,2,Sport,Sport,permits_sector_2019.xlsx,24,withdrawn,0,reported,legacy,False
+2019,3,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,26,withdrawn,5,reported,legacy,False
+2019,3,Catering,Catering,permits_sector_2019.xlsx,27,withdrawn,3,reported,legacy,False
+2019,3,Education,Education,permits_sector_2019.xlsx,28,withdrawn,2,reported,legacy,False
+2019,3,Entertainment,Entertainment,permits_sector_2019.xlsx,29,withdrawn,0,reported,legacy,False
+2019,3,Exchange Agreements,Exchange Agreements,permits_sector_2019.xlsx,30,withdrawn,0,reported,legacy,False
+2019,3,Industry,Industry,permits_sector_2019.xlsx,31,withdrawn,10,reported,legacy,False
+2019,3,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,32,withdrawn,26,reported,legacy,False
+2019,3,Unknown Sector,None specified,permits_sector_2019.xlsx,33,withdrawn,14,reported,legacy,False
+2019,3,Service Industry,Service Industry,permits_sector_2019.xlsx,34,withdrawn,74,reported,legacy,False
+2019,3,Sport,Sport,permits_sector_2019.xlsx,35,withdrawn,0,reported,legacy,False
+2019,4,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,37,withdrawn,1,reported,legacy,False
+2019,4,Catering,Catering,permits_sector_2019.xlsx,38,withdrawn,6,reported,legacy,False
+2019,4,Domestic,Domestic,permits_sector_2019.xlsx,39,withdrawn,0,reported,legacy,False
+2019,4,Education,Education,permits_sector_2019.xlsx,40,withdrawn,3,reported,legacy,False
+2019,4,Entertainment,Entertainment,permits_sector_2019.xlsx,41,withdrawn,0,reported,legacy,False
+2019,4,Industry,Industry,permits_sector_2019.xlsx,42,withdrawn,9,reported,legacy,False
+2019,4,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,43,withdrawn,22,reported,legacy,False
+2019,4,Unknown Sector,None specified,permits_sector_2019.xlsx,44,withdrawn,9,reported,legacy,False
+2019,4,Service Industry,Service Industry,permits_sector_2019.xlsx,45,withdrawn,32,reported,legacy,False
+2019,4,Sport,Sport,permits_sector_2019.xlsx,46,withdrawn,0,reported,legacy,False
+2019,5,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,48,withdrawn,2,reported,legacy,True
+2019,5,Catering,Catering,permits_sector_2019.xlsx,49,withdrawn,2,reported,legacy,True
+2019,5,Education,Education,permits_sector_2019.xlsx,50,withdrawn,0,reported,legacy,True
+2019,5,Entertainment,Entertainment,permits_sector_2019.xlsx,51,withdrawn,0,reported,legacy,True
+2019,5,Industry,Industry,permits_sector_2019.xlsx,52,withdrawn,8,reported,legacy,True
+2019,5,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,53,withdrawn,26,reported,legacy,True
+2019,5,Unknown Sector,None specified,permits_sector_2019.xlsx,54,withdrawn,15,reported,legacy,True
+2019,5,Service Industry,Service Industry,permits_sector_2019.xlsx,55,withdrawn,26,reported,legacy,True
+2019,5,Sport,Sport,permits_sector_2019.xlsx,56,withdrawn,0,reported,legacy,True
+2019,6,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,58,withdrawn,23,reported,legacy,False
+2019,6,Catering,Catering,permits_sector_2019.xlsx,59,withdrawn,4,reported,legacy,False
+2019,6,Education,Education,permits_sector_2019.xlsx,60,withdrawn,1,reported,legacy,False
+2019,6,Entertainment,Entertainment,permits_sector_2019.xlsx,61,withdrawn,0,reported,legacy,False
+2019,6,Industry,Industry,permits_sector_2019.xlsx,62,withdrawn,4,reported,legacy,False
+2019,6,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,63,withdrawn,40,reported,legacy,False
+2019,6,Unknown Sector,None specified,permits_sector_2019.xlsx,64,withdrawn,1,reported,legacy,False
+2019,6,Service Industry,Service Industry,permits_sector_2019.xlsx,65,withdrawn,18,reported,legacy,False
+2019,6,Sport,Sport,permits_sector_2019.xlsx,66,withdrawn,0,reported,legacy,False
+2019,7,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,68,withdrawn,2,reported,legacy,False
+2019,7,Catering,Catering,permits_sector_2019.xlsx,69,withdrawn,1,reported,legacy,False
+2019,7,Education,Education,permits_sector_2019.xlsx,70,withdrawn,1,reported,legacy,False
+2019,7,Entertainment,Entertainment,permits_sector_2019.xlsx,71,withdrawn,0,reported,legacy,False
+2019,7,Exchange Agreements,Exchange Agreements,permits_sector_2019.xlsx,72,withdrawn,0,reported,legacy,False
+2019,7,Industry,Industry,permits_sector_2019.xlsx,73,withdrawn,3,reported,legacy,False
+2019,7,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,74,withdrawn,20,reported,legacy,False
+2019,7,Unknown Sector,None specified,permits_sector_2019.xlsx,75,withdrawn,6,reported,legacy,False
+2019,7,Service Industry,Service Industry,permits_sector_2019.xlsx,76,withdrawn,36,reported,legacy,False
+2019,7,Sport,Sport,permits_sector_2019.xlsx,77,withdrawn,1,reported,legacy,False
+2019,8,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,79,withdrawn,15,reported,legacy,False
+2019,8,Catering,Catering,permits_sector_2019.xlsx,80,withdrawn,2,reported,legacy,False
+2019,8,Education,Education,permits_sector_2019.xlsx,81,withdrawn,1,reported,legacy,False
+2019,8,Entertainment,Entertainment,permits_sector_2019.xlsx,82,withdrawn,0,reported,legacy,False
+2019,8,Exchange Agreements,Exchange Agreements,permits_sector_2019.xlsx,83,withdrawn,0,reported,legacy,False
+2019,8,Industry,Industry,permits_sector_2019.xlsx,84,withdrawn,14,reported,legacy,False
+2019,8,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,85,withdrawn,13,reported,legacy,False
+2019,8,Unknown Sector,None specified,permits_sector_2019.xlsx,86,withdrawn,4,reported,legacy,False
+2019,8,Service Industry,Service Industry,permits_sector_2019.xlsx,87,withdrawn,18,reported,legacy,False
+2019,8,Sport,Sport,permits_sector_2019.xlsx,88,withdrawn,0,reported,legacy,False
+2019,9,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,90,withdrawn,25,reported,legacy,False
+2019,9,Catering,Catering,permits_sector_2019.xlsx,91,withdrawn,2,reported,legacy,False
+2019,9,Domestic,Domestic,permits_sector_2019.xlsx,92,withdrawn,0,reported,legacy,False
+2019,9,Education,Education,permits_sector_2019.xlsx,93,withdrawn,2,reported,legacy,False
+2019,9,Entertainment,Entertainment,permits_sector_2019.xlsx,94,withdrawn,1,reported,legacy,False
+2019,9,Industry,Industry,permits_sector_2019.xlsx,95,withdrawn,4,reported,legacy,False
+2019,9,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,96,withdrawn,9,reported,legacy,False
+2019,9,Unknown Sector,None specified,permits_sector_2019.xlsx,97,withdrawn,6,reported,legacy,False
+2019,9,Service Industry,Service Industry,permits_sector_2019.xlsx,98,withdrawn,27,reported,legacy,False
+2019,9,Sport,Sport,permits_sector_2019.xlsx,99,withdrawn,0,reported,legacy,False
+2019,10,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,101,withdrawn,11,reported,legacy,False
+2019,10,Catering,Catering,permits_sector_2019.xlsx,102,withdrawn,2,reported,legacy,False
+2019,10,Domestic,Domestic,permits_sector_2019.xlsx,103,withdrawn,0,reported,legacy,False
+2019,10,Education,Education,permits_sector_2019.xlsx,104,withdrawn,0,reported,legacy,False
+2019,10,Entertainment,Entertainment,permits_sector_2019.xlsx,105,withdrawn,1,reported,legacy,False
+2019,10,Industry,Industry,permits_sector_2019.xlsx,106,withdrawn,12,reported,legacy,False
+2019,10,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,107,withdrawn,3,reported,legacy,False
+2019,10,Unknown Sector,None specified,permits_sector_2019.xlsx,108,withdrawn,3,reported,legacy,False
+2019,10,Service Industry,Service Industry,permits_sector_2019.xlsx,109,withdrawn,22,reported,legacy,False
+2019,10,Sport,Sport,permits_sector_2019.xlsx,110,withdrawn,0,reported,legacy,False
+2019,11,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,112,withdrawn,4,reported,legacy,False
+2019,11,Catering,Catering,permits_sector_2019.xlsx,113,withdrawn,0,reported,legacy,False
+2019,11,Domestic,Domestic,permits_sector_2019.xlsx,114,withdrawn,0,reported,legacy,False
+2019,11,Education,Education,permits_sector_2019.xlsx,115,withdrawn,0,reported,legacy,False
+2019,11,Entertainment,Entertainment,permits_sector_2019.xlsx,116,withdrawn,0,reported,legacy,False
+2019,11,Exchange Agreements,Exchange Agreements,permits_sector_2019.xlsx,117,withdrawn,0,reported,legacy,False
+2019,11,Industry,Industry,permits_sector_2019.xlsx,118,withdrawn,1,reported,legacy,False
+2019,11,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,119,withdrawn,11,reported,legacy,False
+2019,11,Unknown Sector,None specified,permits_sector_2019.xlsx,120,withdrawn,1,reported,legacy,False
+2019,11,Service Industry,Service Industry,permits_sector_2019.xlsx,121,withdrawn,19,reported,legacy,False
+2019,11,Sport,Sport,permits_sector_2019.xlsx,122,withdrawn,0,reported,legacy,False
+2019,12,Agriculture & Fisheries,Agriculture & Fisheries,permits_sector_2019.xlsx,124,withdrawn,1,reported,legacy,False
+2019,12,Catering,Catering,permits_sector_2019.xlsx,125,withdrawn,3,reported,legacy,False
+2019,12,Education,Education,permits_sector_2019.xlsx,126,withdrawn,0,reported,legacy,False
+2019,12,Entertainment,Entertainment,permits_sector_2019.xlsx,127,withdrawn,1,reported,legacy,False
+2019,12,Exchange Agreements,Exchange Agreements,permits_sector_2019.xlsx,128,withdrawn,0,reported,legacy,False
+2019,12,Industry,Industry,permits_sector_2019.xlsx,129,withdrawn,5,reported,legacy,False
+2019,12,Medical & Nursing,Medical & Nursing,permits_sector_2019.xlsx,130,withdrawn,25,reported,legacy,False
+2019,12,Unknown Sector,None specified,permits_sector_2019.xlsx,131,withdrawn,4,reported,legacy,False
+2019,12,Service Industry,Service Industry,permits_sector_2019.xlsx,132,withdrawn,17,reported,legacy,False
+2019,12,Sport,Sport,permits_sector_2019.xlsx,133,withdrawn,0,reported,legacy,False

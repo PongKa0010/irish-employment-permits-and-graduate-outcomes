@@ -1,0 +1,179 @@
+﻿year,sector,sector_raw,source_file,source_row,reported_total,known_month_sum,missing_months,difference,coverage_end_month,is_partial_year
+2020,J - Information & Communication Activities,J - Information & Communication Activities,permits_sector_2020.xlsx,3,4725,4725,0,0,12,False
+2020,K - Financial & insurance Activities,K - Financial & insurance Activities,permits_sector_2020.xlsx,4,977,977,0,0,12,False
+2020,"C - Manufacture of Computers, Electronics & Optica","C - Manufacture of Computers, Electronics & Optica",permits_sector_2020.xlsx,5,122,122,0,0,12,False
+2020,"A - Agriculture, Forestry & Fishing","A - Agriculture, Forestry & Fishing",permits_sector_2020.xlsx,6,1786,1786,0,0,12,False
+2020,C - All Other Manufacturing,C - All Other Manufacturing,permits_sector_2020.xlsx,7,202,202,0,0,12,False
+2020,C - Manufacture of Chemicals & Pharmaceuticals,C - Manufacture of Chemicals & Pharmaceuticals,permits_sector_2020.xlsx,8,294,294,0,0,12,False
+2020,"C - Manufacture of Food, Drink & Tobacco","C - Manufacture of Food, Drink & Tobacco",permits_sector_2020.xlsx,9,104,104,0,0,12,False
+2020,C - Manufacture of Medical Devices,C - Manufacture of Medical Devices,permits_sector_2020.xlsx,10,63,63,0,0,12,False
+2020,D - Electricity & Gas & Air Conditioning Supply,D - Electricity & Gas & Air Conditioning Supply,permits_sector_2020.xlsx,11,78,78,0,0,12,False
+2020,E - Water Supply - Sewerage Waste Management & Rem,E - Water Supply - Sewerage Waste Management & Rem,permits_sector_2020.xlsx,12,11,11,0,0,12,False
+2020,F - Construction,F - Construction,permits_sector_2020.xlsx,13,616,616,0,0,12,False
+2020,G - Wholesale & Retail Trade,G - Wholesale & Retail Trade,permits_sector_2020.xlsx,14,135,135,0,0,12,False
+2020,H - Transport & Storage,H - Transport & Storage,permits_sector_2020.xlsx,15,143,143,0,0,12,False
+2020,I - Accommodation & Food Services activities,I - Accommodation & Food Services activities,permits_sector_2020.xlsx,16,814,814,0,0,12,False
+2020,"M - All other Professional, Scientific & Technical","M - All other Professional, Scientific & Technical",permits_sector_2020.xlsx,17,88,88,0,0,12,False
+2020,"M - Professional, Scientific&Technical Activities","M - Professional, Scientific&Technical Activities",permits_sector_2020.xlsx,18,65,65,0,0,12,False
+2020,N - Administrative & Support Service Activities,N - Administrative & Support Service Activities,permits_sector_2020.xlsx,19,29,29,0,0,12,False
+2020,P - Education,P - Education,permits_sector_2020.xlsx,20,104,104,0,0,12,False
+2020,Q - Health & Social Work Activities,Q - Health & Social Work Activities,permits_sector_2020.xlsx,21,5197,5197,0,0,12,False
+2020,"R - Arts , Entertainment and Recreation","R - Arts , Entertainment and Recreation",permits_sector_2020.xlsx,22,239,239,0,0,12,False
+2020,S - Other Service activities,S - Other Service activities,permits_sector_2020.xlsx,23,607,607,0,0,12,False
+2020,B - Mining & Quarrying,B - Mining & Quarrying,permits_sector_2020.xlsx,24,9,9,0,0,12,False
+2020,L - Real Estate Activities,L - Real Estate Activities,permits_sector_2020.xlsx,25,7,7,0,0,12,False
+2020,O - Public Administration & Defence,O - Public Administration & Defence,permits_sector_2020.xlsx,26,1,1,0,0,12,False
+2020,T - Domestic- Activities of Households as Employer,T - Domestic- Activities of Households as Employer,permits_sector_2020.xlsx,27,3,3,0,0,12,False
+2021,J - Information & Communication Activities,J - Information & Communication Activities,permits_sector_2021.xlsx,3,4615,4615,0,0,12,False
+2021,K - Financial & insurance Activities,K - Financial & insurance Activities,permits_sector_2021.xlsx,4,1094,1094,0,0,12,False
+2021,"C - Manufacture of Computers, Electronics & Optica","C - Manufacture of Computers, Electronics & Optica",permits_sector_2021.xlsx,5,72,72,0,0,12,False
+2021,"A - Agriculture, Forestry & Fishing","A - Agriculture, Forestry & Fishing",permits_sector_2021.xlsx,6,888,888,0,0,12,False
+2021,C - All Other Manufacturing,C - All Other Manufacturing,permits_sector_2021.xlsx,7,248,248,0,0,12,False
+2021,C - Manufacture of Chemicals & Pharmaceuticals,C - Manufacture of Chemicals & Pharmaceuticals,permits_sector_2021.xlsx,8,274,274,0,0,12,False
+2021,"C - Manufacture of Food, Drink & Tobacco","C - Manufacture of Food, Drink & Tobacco",permits_sector_2021.xlsx,9,111,111,0,0,12,False
+2021,C - Manufacture of Medical Devices,C - Manufacture of Medical Devices,permits_sector_2021.xlsx,10,93,93,0,0,12,False
+2021,D - Electricity & Gas & Air Conditioning Supply,D - Electricity & Gas & Air Conditioning Supply,permits_sector_2021.xlsx,11,86,86,0,0,12,False
+2021,E - Water Supply - Sewerage Waste Management & Rem,E - Water Supply - Sewerage Waste Management & Rem,permits_sector_2021.xlsx,12,12,12,0,0,12,False
+2021,F - Construction,F - Construction,permits_sector_2021.xlsx,13,607,607,0,0,12,False
+2021,G - Wholesale & Retail Trade,G - Wholesale & Retail Trade,permits_sector_2021.xlsx,14,120,120,0,0,12,False
+2021,H - Transport & Storage,H - Transport & Storage,permits_sector_2021.xlsx,15,265,265,0,0,12,False
+2021,I - Accommodation & Food Services activities,I - Accommodation & Food Services activities,permits_sector_2021.xlsx,16,786,786,0,0,12,False
+2021,"M - All other Professional, Scientific & Technical","M - All other Professional, Scientific & Technical",permits_sector_2021.xlsx,17,151,151,0,0,12,False
+2021,"M - Professional, Scientific&Technical Activities","M - Professional, Scientific&Technical Activities",permits_sector_2021.xlsx,18,85,85,0,0,12,False
+2021,N - Administrative & Support Service Activities,N - Administrative & Support Service Activities,permits_sector_2021.xlsx,19,21,21,0,0,12,False
+2021,P - Education,P - Education,permits_sector_2021.xlsx,20,91,91,0,0,12,False
+2021,Q - Health & Social Work Activities,Q - Health & Social Work Activities,permits_sector_2021.xlsx,21,5793,5793,0,0,12,False
+2021,"R - Arts , Entertainment and Recreation","R - Arts , Entertainment and Recreation",permits_sector_2021.xlsx,22,252,252,0,0,12,False
+2021,S - Other Service activities,S - Other Service activities,permits_sector_2021.xlsx,23,595,595,0,0,12,False
+2021,B - Mining & Quarrying,B - Mining & Quarrying,permits_sector_2021.xlsx,24,2,2,0,0,12,False
+2021,L - Real Estate Activities,L - Real Estate Activities,permits_sector_2021.xlsx,25,7,7,0,0,12,False
+2021,O - Public Administration & Defence,O - Public Administration & Defence,permits_sector_2021.xlsx,26,4,4,0,0,12,False
+2021,T - Domestic- Activities of Households as Employer,T - Domestic- Activities of Households as Employer,permits_sector_2021.xlsx,27,3,3,0,0,12,False
+2022,"A - Agriculture, Forestry & Fishing","A - Agriculture, Forestry & Fishing",permits_sector_2022.xlsx,5,4311,4311,0,0,12,False
+2022,B - Mining & Quarrying,B - Mining & Quarrying,permits_sector_2022.xlsx,6,15,15,4,0,12,False
+2022,C - All Other Manufacturing,C - All Other Manufacturing,permits_sector_2022.xlsx,7,701,701,0,0,12,False
+2022,C - Manufacture of Chemicals & Pharmaceuticals,C - Manufacture of Chemicals & Pharmaceuticals,permits_sector_2022.xlsx,8,682,682,0,0,12,False
+2022,"C - Manufacture of Computers, Electronics & Optica","C - Manufacture of Computers, Electronics & Optica",permits_sector_2022.xlsx,9,610,610,0,0,12,False
+2022,"C - Manufacture of Food, Drink & Tobacco","C - Manufacture of Food, Drink & Tobacco",permits_sector_2022.xlsx,10,357,357,0,0,12,False
+2022,C - Manufacture of Medical Devices,C - Manufacture of Medical Devices,permits_sector_2022.xlsx,11,312,312,0,0,12,False
+2022,D - Electricity & Gas & Air Conditioning Supply,D - Electricity & Gas & Air Conditioning Supply,permits_sector_2022.xlsx,12,209,209,0,0,12,False
+2022,E - Water Supply - Sewerage Waste Management & Rem,E - Water Supply - Sewerage Waste Management & Rem,permits_sector_2022.xlsx,13,25,25,1,0,12,False
+2022,F - Construction,F - Construction,permits_sector_2022.xlsx,14,1474,1474,0,0,12,False
+2022,G - Wholesale & Retail Trade,G - Wholesale & Retail Trade,permits_sector_2022.xlsx,15,324,324,0,0,12,False
+2022,H - Transport & Storage,H - Transport & Storage,permits_sector_2022.xlsx,16,512,512,0,0,12,False
+2022,I - Accommodation & Food Services activities,I - Accommodation & Food Services activities,permits_sector_2022.xlsx,17,2720,2720,0,0,12,False
+2022,J - Information & Communication Activities,J - Information & Communication Activities,permits_sector_2022.xlsx,18,10832,10832,0,0,12,False
+2022,K - Financial & insurance Activities,K - Financial & insurance Activities,permits_sector_2022.xlsx,19,3351,3351,0,0,12,False
+2022,L - Real Estate Activities,L - Real Estate Activities,permits_sector_2022.xlsx,20,21,21,1,0,12,False
+2022,"M - All other Professional, Scientific & Technical","M - All other Professional, Scientific & Technical",permits_sector_2022.xlsx,21,1072,1072,0,0,12,False
+2022,"M - Professional, Scientific&Technical Activities","M - Professional, Scientific&Technical Activities",permits_sector_2022.xlsx,22,388,388,0,0,12,False
+2022,N - Administrative & Support Service Activities,N - Administrative & Support Service Activities,permits_sector_2022.xlsx,23,86,86,0,0,12,False
+2022,O - Public Administration & Defence,O - Public Administration & Defence,permits_sector_2022.xlsx,24,41,41,1,0,12,False
+2022,P - Education,P - Education,permits_sector_2022.xlsx,25,207,207,0,0,12,False
+2022,Q - Health & Social Work Activities,Q - Health & Social Work Activities,permits_sector_2022.xlsx,26,9791,9791,0,0,12,False
+2022,"R - Arts , Entertainment and Recreation","R - Arts , Entertainment and Recreation",permits_sector_2022.xlsx,27,340,340,0,0,12,False
+2022,S - Other Service activities,S - Other Service activities,permits_sector_2022.xlsx,28,1572,1572,0,0,12,False
+2022,T - Domestic- Activities of Households as Employer,T - Domestic- Activities of Households as Employer,permits_sector_2022.xlsx,29,2,2,10,0,12,False
+2023,"A - Agriculture, Forestry & Fishing","A - Agriculture, Forestry & Fishing",permits_sector_2023.xlsx,5,1385,1385,0,0,12,False
+2023,B - Mining & Quarrying,B - Mining & Quarrying,permits_sector_2023.xlsx,6,30,30,3,0,12,False
+2023,C - All Other Manufacturing,C - All Other Manufacturing,permits_sector_2023.xlsx,7,766,766,0,0,12,False
+2023,C - Manufacture of Chemicals & Pharmaceuticals,C - Manufacture of Chemicals & Pharmaceuticals,permits_sector_2023.xlsx,8,877,877,0,0,12,False
+2023,"C - Manufacture of Computers, Electronics & Optica","C - Manufacture of Computers, Electronics & Optica",permits_sector_2023.xlsx,9,845,845,0,0,12,False
+2023,"C - Manufacture of Food, Drink & Tobacco","C - Manufacture of Food, Drink & Tobacco",permits_sector_2023.xlsx,10,268,268,0,0,12,False
+2023,C - Manufacture of Medical Devices,C - Manufacture of Medical Devices,permits_sector_2023.xlsx,11,281,281,0,0,12,False
+2023,D - Electricity & Gas & Air Conditioning Supply,D - Electricity & Gas & Air Conditioning Supply,permits_sector_2023.xlsx,12,371,371,0,0,12,False
+2023,E - Water Supply - Sewerage Waste Management & Rem,E - Water Supply - Sewerage Waste Management & Rem,permits_sector_2023.xlsx,13,87,87,0,0,12,False
+2023,F - Construction,F - Construction,permits_sector_2023.xlsx,14,1349,1349,0,0,12,False
+2023,G - Wholesale & Retail Trade,G - Wholesale & Retail Trade,permits_sector_2023.xlsx,15,294,294,0,0,12,False
+2023,H - Transport & Storage,H - Transport & Storage,permits_sector_2023.xlsx,16,907,907,0,0,12,False
+2023,I - Accommodation & Food Services activities,I - Accommodation & Food Services activities,permits_sector_2023.xlsx,17,2606,2606,0,0,12,False
+2023,J - Information & Communication Activities,J - Information & Communication Activities,permits_sector_2023.xlsx,18,5009,5009,0,0,12,False
+2023,K - Financial & insurance Activities,K - Financial & insurance Activities,permits_sector_2023.xlsx,19,2373,2373,0,0,12,False
+2023,L - Real Estate Activities,L - Real Estate Activities,permits_sector_2023.xlsx,20,14,14,3,0,12,False
+2023,"M - All other Professional, Scientific & Technical","M - All other Professional, Scientific & Technical",permits_sector_2023.xlsx,21,1010,1010,0,0,12,False
+2023,"M - Professional, Scientific&Technical Activities","M - Professional, Scientific&Technical Activities",permits_sector_2023.xlsx,22,283,283,0,0,12,False
+2023,N - Administrative & Support Service Activities,N - Administrative & Support Service Activities,permits_sector_2023.xlsx,23,80,80,0,0,12,False
+2023,O - Public Administration & Defence,O - Public Administration & Defence,permits_sector_2023.xlsx,24,15,15,5,0,12,False
+2023,P - Education,P - Education,permits_sector_2023.xlsx,25,246,246,0,0,12,False
+2023,Q - Health & Social Work Activities,Q - Health & Social Work Activities,permits_sector_2023.xlsx,26,10037,10037,0,0,12,False
+2023,"R - Arts , Entertainment and Recreation","R - Arts , Entertainment and Recreation",permits_sector_2023.xlsx,27,336,336,0,0,12,False
+2023,S - Other Service activities,S - Other Service activities,permits_sector_2023.xlsx,28,1511,1511,0,0,12,False
+2023,T - Domestic- Activities of Households as Employer,T - Domestic- Activities of Households as Employer,permits_sector_2023.xlsx,29,1,1,11,0,12,False
+2024,"A - Agriculture, Forestry & Fishing","A - Agriculture, Forestry & Fishing",permits_sector_2024.xlsx,4,3625,3625,0,0,12,False
+2024,B - Mining & Quarrying,B - Mining & Quarrying,permits_sector_2024.xlsx,5,37,37,0,0,12,False
+2024,C - All Other Manufacturing,C - All Other Manufacturing,permits_sector_2024.xlsx,6,981,981,0,0,12,False
+2024,C - Manufacture of Chemicals & Pharmaceuticals,C - Manufacture of Chemicals & Pharmaceuticals,permits_sector_2024.xlsx,7,829,829,0,0,12,False
+2024,"C - Manufacture of Computers, Electronics & Optica","C - Manufacture of Computers, Electronics & Optica",permits_sector_2024.xlsx,8,570,570,0,0,12,False
+2024,"C - Manufacture of Food, Drink & Tobacco","C - Manufacture of Food, Drink & Tobacco",permits_sector_2024.xlsx,9,353,353,0,0,12,False
+2024,C - Manufacture of Medical Devices,C - Manufacture of Medical Devices,permits_sector_2024.xlsx,10,289,289,0,0,12,False
+2024,D - Electricity & Gas & Air Conditioning Supply,D - Electricity & Gas & Air Conditioning Supply,permits_sector_2024.xlsx,11,463,463,0,0,12,False
+2024,E - Water Supply - Sewerage Waste Management & Rem,E - Water Supply - Sewerage Waste Management & Rem,permits_sector_2024.xlsx,12,85,85,0,0,12,False
+2024,E - Water Supply Waste Management & Remedial Activ,E - Water Supply Waste Management & Remedial Activ,permits_sector_2024.xlsx,13,1,1,11,0,12,False
+2024,F - Construction,F - Construction,permits_sector_2024.xlsx,14,1523,1523,0,0,12,False
+2024,G - Wholesale & Retail Trade,G - Wholesale & Retail Trade,permits_sector_2024.xlsx,15,441,441,0,0,12,False
+2024,H - Transport & Storage,H - Transport & Storage,permits_sector_2024.xlsx,16,1282,1282,0,0,12,False
+2024,I - Accommodation & Food Services activities,I - Accommodation & Food Services activities,permits_sector_2024.xlsx,17,3358,3358,0,0,12,False
+2024,J - Information & Communication Activities,J - Information & Communication Activities,permits_sector_2024.xlsx,18,6788,6788,0,0,12,False
+2024,K - Financial & insurance Activities,K - Financial & insurance Activities,permits_sector_2024.xlsx,19,2318,2318,0,0,12,False
+2024,L - Real Estate Activities,L - Real Estate Activities,permits_sector_2024.xlsx,20,24,24,2,0,12,False
+2024,"M - All other Professional, Scientific & Technical","M - All other Professional, Scientific & Technical",permits_sector_2024.xlsx,21,806,806,0,0,12,False
+2024,"M - Professional, Scientific&Technical Activities","M - Professional, Scientific&Technical Activities",permits_sector_2024.xlsx,22,286,286,0,0,12,False
+2024,N - Administrative & Support Service Activities,N - Administrative & Support Service Activities,permits_sector_2024.xlsx,23,89,89,0,0,12,False
+2024,O - Public Administration & Defence,O - Public Administration & Defence,permits_sector_2024.xlsx,24,23,23,4,0,12,False
+2024,P - Education,P - Education,permits_sector_2024.xlsx,25,357,357,0,0,12,False
+2024,Q - Health & Social Work Activities,Q - Health & Social Work Activities,permits_sector_2024.xlsx,26,12501,12501,0,0,12,False
+2024,"R - Arts , Entertainment and Recreation","R - Arts , Entertainment and Recreation",permits_sector_2024.xlsx,27,586,586,0,0,12,False
+2024,S - Other Service activities,S - Other Service activities,permits_sector_2024.xlsx,28,1772,1772,0,0,12,False
+2024,T - Domestic- Activities of Households as Employer,T - Domestic- Activities of Households as Employer,permits_sector_2024.xlsx,29,3,3,10,0,12,False
+2025,Unknown Sector,No Sector Entered ,permits_sector_2025.xlsx,2,186,186,7,0,12,False
+2025,"A - Agriculture, Forestry & Fishing","A - Agriculture, Forestry & Fishing",permits_sector_2025.xlsx,3,1915,1915,0,0,12,False
+2025,B - Mining & Quarrying,B - Mining & Quarrying,permits_sector_2025.xlsx,4,98,98,1,0,12,False
+2025,C - All Other Manufacturing,C - All Other Manufacturing,permits_sector_2025.xlsx,5,1292,1292,0,0,12,False
+2025,C - Manufacture of Chemicals & Pharmaceuticals,C - Manufacture of Chemicals & Pharmaceuticals,permits_sector_2025.xlsx,6,600,600,0,0,12,False
+2025,"C - Manufacture of Computers, Electronics & Optical Equipment","C - Manufacture of Computers, Electronics & Optical Equipment",permits_sector_2025.xlsx,7,431,431,0,0,12,False
+2025,"C - Manufacture of Food, Drink & Tobacco","C - Manufacture of Food, Drink & Tobacco",permits_sector_2025.xlsx,8,496,496,0,0,12,False
+2025,C - Manufacture of Medical Devices,C - Manufacture of Medical Devices,permits_sector_2025.xlsx,9,286,286,0,0,12,False
+2025,D - Electricity & Gas & Air Conditioning Supply,D - Electricity & Gas & Air Conditioning Supply,permits_sector_2025.xlsx,10,342,342,0,0,12,False
+2025,E - Water Supply - Sewerage Waste Management & Remedial Activities,E - Water Supply - Sewerage Waste Management & Remedial Activities,permits_sector_2025.xlsx,11,86,86,0,0,12,False
+2025,F - Construction,F - Construction,permits_sector_2025.xlsx,12,2031,2031,0,0,12,False
+2025,G - Wholesale & Retail Trade,G - Wholesale & Retail Trade,permits_sector_2025.xlsx,13,622,622,0,0,12,False
+2025,H - Transport & Storage,H - Transport & Storage,permits_sector_2025.xlsx,14,1363,1363,0,0,12,False
+2025,I - Accommodation & Food Services Activities,I - Accommodation & Food Services Activities,permits_sector_2025.xlsx,15,3499,3499,0,0,12,False
+2025,J - Information & Communication Activities,J - Information & Communication Activities,permits_sector_2025.xlsx,16,3630,3630,0,0,12,False
+2025,K - Financial & Insurance Activities,K - Financial & Insurance Activities,permits_sector_2025.xlsx,17,1424,1424,0,0,12,False
+2025,L - Real Estate Activities,L - Real Estate Activities,permits_sector_2025.xlsx,18,40,40,0,0,12,False
+2025,"M - All other Professional, Scientific & Technical Activities","M - All other Professional, Scientific & Technical Activities",permits_sector_2025.xlsx,19,690,690,0,0,12,False
+2025,"M - Professional, Scientific & Technical Activities of Head Offices, Management Consultancy Services","M - Professional, Scientific & Technical Activities of Head Offices, Management Consultancy Services",permits_sector_2025.xlsx,20,765,765,0,0,12,False
+2025,N - Administrative & Support Service Activities,N - Administrative & Support Service Activities,permits_sector_2025.xlsx,21,94,94,0,0,12,False
+2025,O - Public Administration & Defence,O - Public Administration & Defence,permits_sector_2025.xlsx,22,54,54,0,0,12,False
+2025,P - Education,P - Education,permits_sector_2025.xlsx,23,464,464,0,0,12,False
+2025,Q - Health & Social Work Activities,Q - Health & Social Work Activities,permits_sector_2025.xlsx,24,7948,7948,0,0,12,False
+2025,"R - Arts, Entertainment and Recreation","R - Arts, Entertainment and Recreation",permits_sector_2025.xlsx,25,593,593,0,0,12,False
+2025,S - Other Service Activities,S - Other Service Activities,permits_sector_2025.xlsx,26,2087,2087,0,0,12,False
+2025,T - Domestic - Activities of Households as Employers,T - Domestic - Activities of Households as Employers,permits_sector_2025.xlsx,27,8,8,6,0,12,False
+2026,Unknown Sector,No Sector Entered,permits_sector_2026.xlsx,2,6,6,8,0,9,True
+2026,"A - Agriculture, Forestry & Fishing","A - Agriculture, Forestry & Fishing",permits_sector_2026.xlsx,3,1959,1959,0,0,9,True
+2026,B - Mining & Quarrying,B - Mining & Quarrying,permits_sector_2026.xlsx,4,121,121,0,0,9,True
+2026,C - All Other Manufacturing,C - All Other Manufacturing,permits_sector_2026.xlsx,5,1383,1383,0,0,9,True
+2026,C - Manufacture of Chemicals & Pharmaceuticals,C - Manufacture of Chemicals & Pharmaceuticals,permits_sector_2026.xlsx,6,425,425,0,0,9,True
+2026,"C - Manufacture of Computers, Electronics & Optical Equipment","C - Manufacture of Computers, Electronics & Optical Equipment",permits_sector_2026.xlsx,7,340,340,0,0,9,True
+2026,"C - Manufacture of Food, Drink & Tobacco","C - Manufacture of Food, Drink & Tobacco",permits_sector_2026.xlsx,8,878,878,0,0,9,True
+2026,C - Manufacture of Medical Devices,C - Manufacture of Medical Devices,permits_sector_2026.xlsx,9,182,182,0,0,9,True
+2026,D - Electricity & Gas & Air Conditioning Supply,D - Electricity & Gas & Air Conditioning Supply,permits_sector_2026.xlsx,10,312,312,0,0,9,True
+2026,E - Water Supply - Sewerage Waste Management & Remedial Activities,E - Water Supply - Sewerage Waste Management & Remedial Activities,permits_sector_2026.xlsx,11,81,81,0,0,9,True
+2026,F - Construction,F - Construction,permits_sector_2026.xlsx,12,2014,2014,0,0,9,True
+2026,G - Wholesale & Retail Trade,G - Wholesale & Retail Trade,permits_sector_2026.xlsx,13,656,656,0,0,9,True
+2026,H - Transport & Storage,H - Transport & Storage,permits_sector_2026.xlsx,14,1480,1480,0,0,9,True
+2026,I - Accommodation & Food Services Activities,I - Accommodation & Food Services Activities,permits_sector_2026.xlsx,15,3091,3091,0,0,9,True
+2026,J - Information & Communication Activities,J - Information & Communication Activities,permits_sector_2026.xlsx,16,2963,2963,0,0,9,True
+2026,K - Financial & Insurance Activities,K - Financial & Insurance Activities,permits_sector_2026.xlsx,17,1188,1188,0,0,9,True
+2026,L - Real Estate Activities,L - Real Estate Activities,permits_sector_2026.xlsx,18,33,33,1,0,9,True
+2026,"M - All other Professional, Scientific & Technical Activities","M - All other Professional, Scientific & Technical Activities",permits_sector_2026.xlsx,19,972,972,0,0,9,True
+2026,"M - Professional, Scientific & Technical Activities of Head Offices, Management Consultancy Services","M - Professional, Scientific & Technical Activities of Head Offices, Management Consultancy Services",permits_sector_2026.xlsx,20,663,663,0,0,9,True
+2026,N - Administrative & Support Service Activities,N - Administrative & Support Service Activities,permits_sector_2026.xlsx,21,161,161,0,0,9,True
+2026,O - Public Administration & Defence,O - Public Administration & Defence,permits_sector_2026.xlsx,22,24,24,1,0,9,True
+2026,P - Education,P - Education,permits_sector_2026.xlsx,23,388,388,0,0,9,True
+2026,Q - Health & Social Work Activities,Q - Health & Social Work Activities,permits_sector_2026.xlsx,24,8037,8037,0,0,9,True
+2026,"R - Arts, Entertainment and Recreation","R - Arts, Entertainment and Recreation",permits_sector_2026.xlsx,25,433,433,0,0,9,True
+2026,S - Other Service Activities,S - Other Service Activities,permits_sector_2026.xlsx,26,2192,2192,0,0,9,True
+2026,T - Domestic - Activities of Households as Employers,T - Domestic - Activities of Households as Employers,permits_sector_2026.xlsx,27,7,7,4,0,9,True

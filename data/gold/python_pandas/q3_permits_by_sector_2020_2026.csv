@@ -1,0 +1,143 @@
+year,nace_code,sector,permits,share_pct,is_partial_year
+2020,A,"Agriculture, forestry and fishing",1786,10.88,False
+2020,B,Mining and quarrying,9,0.05,False
+2020,C,Manufacturing,785,4.78,False
+2020,D,Electricity and gas,78,0.48,False
+2020,E,Water and waste,11,0.07,False
+2020,F,Construction,616,3.75,False
+2020,G,Wholesale and retail,135,0.82,False
+2020,H,Transport and storage,143,0.87,False
+2020,I,Accommodation and food,814,4.96,False
+2020,J,Information and communication,4725,28.78,False
+2020,K,Financial and insurance,977,5.95,False
+2020,L,Real estate,7,0.04,False
+2020,M,"Professional, scientific and technical",153,0.93,False
+2020,N,Administrative and support,29,0.18,False
+2020,O,Public administration and defence,1,0.01,False
+2020,P,Education,104,0.63,False
+2020,Q,Health and social work,5197,31.65,False
+2020,R,Arts and recreation,239,1.46,False
+2020,S,Other services,607,3.7,False
+2020,T,Households as employers,3,0.02,False
+2021,A,"Agriculture, forestry and fishing",888,5.46,False
+2021,B,Mining and quarrying,2,0.01,False
+2021,C,Manufacturing,798,4.9,False
+2021,D,Electricity and gas,86,0.53,False
+2021,E,Water and waste,12,0.07,False
+2021,F,Construction,607,3.73,False
+2021,G,Wholesale and retail,120,0.74,False
+2021,H,Transport and storage,265,1.63,False
+2021,I,Accommodation and food,786,4.83,False
+2021,J,Information and communication,4615,28.36,False
+2021,K,Financial and insurance,1094,6.72,False
+2021,L,Real estate,7,0.04,False
+2021,M,"Professional, scientific and technical",236,1.45,False
+2021,N,Administrative and support,21,0.13,False
+2021,O,Public administration and defence,4,0.02,False
+2021,P,Education,91,0.56,False
+2021,Q,Health and social work,5793,35.59,False
+2021,R,Arts and recreation,252,1.55,False
+2021,S,Other services,595,3.66,False
+2021,T,Households as employers,3,0.02,False
+2022,A,"Agriculture, forestry and fishing",4311,10.79,False
+2022,B,Mining and quarrying,15,0.04,False
+2022,C,Manufacturing,2662,6.66,False
+2022,D,Electricity and gas,209,0.52,False
+2022,E,Water and waste,25,0.06,False
+2022,F,Construction,1474,3.69,False
+2022,G,Wholesale and retail,324,0.81,False
+2022,H,Transport and storage,512,1.28,False
+2022,I,Accommodation and food,2720,6.81,False
+2022,J,Information and communication,10832,27.11,False
+2022,K,Financial and insurance,3351,8.39,False
+2022,L,Real estate,21,0.05,False
+2022,M,"Professional, scientific and technical",1460,3.65,False
+2022,N,Administrative and support,86,0.22,False
+2022,O,Public administration and defence,41,0.1,False
+2022,P,Education,207,0.52,False
+2022,Q,Health and social work,9791,24.51,False
+2022,R,Arts and recreation,340,0.85,False
+2022,S,Other services,1572,3.93,False
+2022,T,Households as employers,2,0.01,False
+2023,A,"Agriculture, forestry and fishing",1385,4.47,False
+2023,B,Mining and quarrying,30,0.1,False
+2023,C,Manufacturing,3037,9.8,False
+2023,D,Electricity and gas,371,1.2,False
+2023,E,Water and waste,87,0.28,False
+2023,F,Construction,1349,4.35,False
+2023,G,Wholesale and retail,294,0.95,False
+2023,H,Transport and storage,907,2.93,False
+2023,I,Accommodation and food,2606,8.41,False
+2023,J,Information and communication,5009,16.17,False
+2023,K,Financial and insurance,2373,7.66,False
+2023,L,Real estate,14,0.05,False
+2023,M,"Professional, scientific and technical",1293,4.17,False
+2023,N,Administrative and support,80,0.26,False
+2023,O,Public administration and defence,15,0.05,False
+2023,P,Education,246,0.79,False
+2023,Q,Health and social work,10037,32.4,False
+2023,R,Arts and recreation,336,1.08,False
+2023,S,Other services,1511,4.88,False
+2023,T,Households as employers,1,0.0,False
+2024,A,"Agriculture, forestry and fishing",3625,9.2,False
+2024,B,Mining and quarrying,37,0.09,False
+2024,C,Manufacturing,3022,7.67,False
+2024,D,Electricity and gas,463,1.18,False
+2024,E,Water and waste,86,0.22,False
+2024,F,Construction,1523,3.87,False
+2024,G,Wholesale and retail,441,1.12,False
+2024,H,Transport and storage,1282,3.25,False
+2024,I,Accommodation and food,3358,8.53,False
+2024,J,Information and communication,6788,17.23,False
+2024,K,Financial and insurance,2318,5.88,False
+2024,L,Real estate,24,0.06,False
+2024,M,"Professional, scientific and technical",1092,2.77,False
+2024,N,Administrative and support,89,0.23,False
+2024,O,Public administration and defence,23,0.06,False
+2024,P,Education,357,0.91,False
+2024,Q,Health and social work,12501,31.74,False
+2024,R,Arts and recreation,586,1.49,False
+2024,S,Other services,1772,4.5,False
+2024,T,Households as employers,3,0.01,False
+2025,A,"Agriculture, forestry and fishing",1915,6.17,False
+2025,B,Mining and quarrying,98,0.32,False
+2025,C,Manufacturing,3105,10.0,False
+2025,D,Electricity and gas,342,1.1,False
+2025,E,Water and waste,86,0.28,False
+2025,F,Construction,2031,6.54,False
+2025,G,Wholesale and retail,622,2.0,False
+2025,H,Transport and storage,1363,4.39,False
+2025,I,Accommodation and food,3499,11.27,False
+2025,J,Information and communication,3630,11.69,False
+2025,K,Financial and insurance,1424,4.59,False
+2025,L,Real estate,40,0.13,False
+2025,M,"Professional, scientific and technical",1455,4.69,False
+2025,N,Administrative and support,94,0.3,False
+2025,O,Public administration and defence,54,0.17,False
+2025,P,Education,464,1.49,False
+2025,Q,Health and social work,7948,25.6,False
+2025,R,Arts and recreation,593,1.91,False
+2025,S,Other services,2087,6.72,False
+2025,T,Households as employers,8,0.03,False
+2025,Unknown,Unknown sector,186,0.6,False
+2026,A,"Agriculture, forestry and fishing",1959,6.53,True
+2026,B,Mining and quarrying,121,0.4,True
+2026,C,Manufacturing,3208,10.7,True
+2026,D,Electricity and gas,312,1.04,True
+2026,E,Water and waste,81,0.27,True
+2026,F,Construction,2014,6.72,True
+2026,G,Wholesale and retail,656,2.19,True
+2026,H,Transport and storage,1480,4.94,True
+2026,I,Accommodation and food,3091,10.31,True
+2026,J,Information and communication,2963,9.88,True
+2026,K,Financial and insurance,1188,3.96,True
+2026,L,Real estate,33,0.11,True
+2026,M,"Professional, scientific and technical",1635,5.45,True
+2026,N,Administrative and support,161,0.54,True
+2026,O,Public administration and defence,24,0.08,True
+2026,P,Education,388,1.29,True
+2026,Q,Health and social work,8037,26.8,True
+2026,R,Arts and recreation,433,1.44,True
+2026,S,Other services,2192,7.31,True
+2026,T,Households as employers,7,0.02,True
+2026,Unknown,Unknown sector,6,0.02,True

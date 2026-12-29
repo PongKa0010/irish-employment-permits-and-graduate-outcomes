@@ -1,0 +1,16 @@
+﻿year,month,source_file,source_row,measure,reported_total,month_total_sum,difference
+2017,0,permits_sector_2017.xlsx,2,new,9401,9394,-7
+2018,0,permits_sector_2018.xlsx,2,new,11305,11304,-1
+2019,0,permits_sector_2019.xlsx,3,new,14163,14167,4
+2017,0,permits_sector_2017.xlsx,2,renewal,1960,1960,0
+2018,0,permits_sector_2018.xlsx,2,renewal,2093,2094,1
+2019,0,permits_sector_2019.xlsx,3,renewal,2220,2221,1
+2017,0,permits_sector_2017.xlsx,2,issued,11361,11354,-7
+2018,0,permits_sector_2018.xlsx,2,issued,13398,13398,0
+2019,0,permits_sector_2019.xlsx,3,issued,16383,16388,5
+2017,0,permits_sector_2017.xlsx,2,refused,1458,1484,26
+2018,0,permits_sector_2018.xlsx,2,refused,1247,1384,137
+2019,0,permits_sector_2019.xlsx,3,refused,1364,1414,50
+2017,0,permits_sector_2017.xlsx,2,withdrawn,319,320,1
+2018,0,permits_sector_2018.xlsx,2,withdrawn,542,543,1
+2019,0,permits_sector_2019.xlsx,3,withdrawn,848,850,2
